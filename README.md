@@ -41,7 +41,11 @@ missing content; they do not certify official syllabus coverage.
 The NEET `chapter-index-neet-reviewed-order.review.json` and
 `chapter-index-neet-exemplar-reviewed-order.review.json` snapshots include
 source-hashed chapter-order manifests and the newly available Class 12 p-block
-PDF. Its title and Exemplar association are still unresolved.
+PDF. Their Class 12 p-block title and Exemplar association remain unresolved.
+The newer `chapter-index-neet-class12-lech107-20261129.review.json` records
+the reviewed p-block title and `leep507` association for all three languages.
+It uses `ncert-exemplar-map-lech107-20261129.review.json`; its primary assets
+still have stale or unverified source provenance.
 
 ## NCERT Exemplar associations
 
