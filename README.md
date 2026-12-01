@@ -11,8 +11,8 @@ shared index understands both layouts; existing assets do not need moving.
 
 ## Offline chapter index
 
-`chapter-index.json` is a generated snapshot, not another editable source
-catalog. Rebuild to a **new filename** with
+A chapter index is a generated snapshot, not another editable source
+catalog. Build to a **new filename** with
 [`academic_content_pipeline.chapter_index`](../academic-content-pipeline/README.md#shared-chapter-sources-and-offline-index),
 then review the diff before replacing a versioned snapshot. It includes all
 recognized source chapters, even when titles or generated assets are missing,
@@ -28,33 +28,32 @@ saved XML checksums. Missing files, checksum drift, incomplete counts and
 placeholders are surfaced as readiness issues. The index does not rewrite
 question types/grades or modify existing generated assets.
 
-The Moodle repository's
-[course generator](../bosonance-moodle-site/scripts/course-template-generator/README.md)
+The CLI repository's
+[course generator](https://github.com/tuhinkhanrah/bosonance-moodle-cli/blob/main/scripts/course-template-generator/README.md)
 consumes the index to produce reviewable YAML drafts.
 
-The three `chapter-index-*-syllabus.review.json` snapshots index
+Earlier `chapter-index-*-syllabus.review.json` snapshots indexed
 the JEE Main, JEE Advanced and WBJEE source trees, including their separate
-`workflow-fixtures` fixtures. Select `syllabus` explicitly when
-generating proposals. These snapshots record title-only placeholders and
-missing content; they do not certify official syllabus coverage.
+`workflow-fixtures` fixtures. Select `syllabus` explicitly when generating
+proposals. Those snapshots recorded title-only placeholders and missing
+content; they did not certify official syllabus coverage.
 
-The NEET `chapter-index-neet-reviewed-order.review.json` and
-`chapter-index-neet-exemplar-reviewed-order.review.json` snapshots include
+The earlier NEET `chapter-index-neet-reviewed-order.review.json` and
+`chapter-index-neet-exemplar-reviewed-order.review.json` snapshots included
 source-hashed chapter-order manifests and the newly available Class 12 p-block
-PDF. Their Class 12 p-block title and Exemplar association remain unresolved.
-The newer `chapter-index-neet-class12-lech107-20261129.review.json` records
-the reviewed p-block title and `leep507` association for all three languages.
-It uses `ncert-exemplar-map-lech107-20261129.review.json`; its primary assets
-still have stale or unverified source provenance.
+PDF but left its title and Exemplar association unresolved. A later
+`chapter-index-neet-class12-lech107-20261129.review.json` included the reviewed
+title and `leep507` association. These generated snapshots are not present in
+this checkout; regenerate and review them before use.
 
 ## NCERT Exemplar associations
 
-[`ncert-exemplar-map.json`](./ncert-exemplar-map.json) is the resolved,
-source-hashed snapshot of the
-[maintained crosswalk](../competitive-exams-chapters/ncert-exemplar-crosswalk.yaml):
-80 current `ncert` chapter sources are matched, including the confirmed Class 11
-p-block NEET supplement. All 97 Exemplar PDFs are accounted for; 17 have
-no standalone counterpart in the selected textbook source set.
+The resolved, source-hashed Exemplar map is generated from the
+[maintained crosswalk](../competitive-exams-chapters/ncert-exemplar-crosswalk.yaml).
+The earlier resolved snapshot matched 80 `ncert` chapter sources, including
+the Class 11 p-block supplement, and accounted for all 97 Exemplar PDFs.
+The maintained crosswalk now also includes the Class 12 p-block association;
+regenerate the map to verify the current source set.
 
 Chapter source paths are relative to `competitive-exams-chapters`; Exemplar
 source paths are relative to
@@ -65,14 +64,12 @@ Rebuild to a new filename, review differences, and then replace the snapshot.
 This file is not an Exemplar XML inventory or an executable quiz-import plan.
 Different language-specific question counts do not affect associations.
 The `ncert` source set may intentionally contain old NCERT supplements required
-by NEET. The Class 12 p-block PDF is present but its Exemplar mapping remains
-unresolved; absence from newer textbooks is not itself a syllabus-exclusion rule.
+by NEET; absence from newer textbooks is not itself a syllabus-exclusion rule.
 
-[`chapter-index-exemplar.json`](./chapter-index-exemplar.json) extends the
-chapter inventory with mapped Exemplar XML/checkpoint references for each
-language. It currently contains 240 ready Exemplar inventories across 80
-`ncert` chapters. The original `chapter-index.json` remains a separate older
-snapshot; reviewed proposals are not overwritten automatically.
+An Exemplar-enabled index extends the chapter inventory with mapped
+XML/checkpoint references for each language. The earlier map and index
+snapshots are not included in this checkout; regenerate and review them before
+running the course generator. Existing proposals are not overwritten.
 
 In the extended index, Exemplar PDF references are relative to the input
 `question-papers-vault/ncert-exemplar-question-bank` root, and XML/checkpoint
