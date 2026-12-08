@@ -1,12 +1,12 @@
 ![img-0.jpeg](img-0.jpeg)
 
-# Chapter Three# CURRENT ELECTRICITY
+# Chapter Three## CURRENT ELECTRICITY
 
-## 3.1 INTRODUCTION
+### 3.1 INTRODUCTION
 
 In Chapter 1, all charges whether free or bound, were considered to be at rest. Charges in motion constitute an electric current. Such currents occur naturally in many situations. Lightning is one such phenomenon in which charges flow from the clouds to the earth through the atmosphere, sometimes with disastrous results. The flow of charges in lightning is not steady, but in our everyday life we see many devices where charges flow in a steady manner, like water flowing smoothly in a river. A torch and a cell-driven clock are examples of such devices. In the present chapter, we shall study some of the basic laws concerning steady electric currents.
 
-## 3.2 ELECTRIC CURRENT
+### 3.2 ELECTRIC CURRENT
 
 Imagine a small area held normal to the direction of flow of charges. Both the positive and the negative charges may flow forward and backward across the area. In a given time interval $t$, let $q_+$ be the net amount (i.e., forward *minus* backward) of positive charge that flows in the forward direction across the area. Similarly, let $q_-$ be the net amount of negative charge flowing across the area in the forward direction. The net amount of charge flowing across the area in the forward direction in the time interval $t$, then, is $q = q_+ - q_-$. This is proportional to $t$ for steady current
 
@@ -63,7 +63,7 @@ V \propto I
 
 where the constant of proportionality R is called the resistance of the conductor. The SI units of resistance is ohm, and is denoted by the symbol  \( \Omega \) . The resistance R not only depends on the material of the conductor but also on the dimensions of the conductor. The dependence of R on the dimensions of the conductor can easily be determined as follows.
 
-Consider a conductor satisfying Eq. (3.3) to be in the form of a slab of length l and cross sectional area A [Fig. 3.2(a)]. Imagine placing two such identical slabs side by side [Fig. 3.2(b)], so that the length of the combination is 2l. The current flowing through the combination is the same as that flowing through either of the slabs. If V is the potential difference across the ends of the first slab, then V is also the potential difference across the ends of the second slab since the second slab is
+Consider a conductor satisfying Eq. (3.3) to be in the form of a slab of length \( l \) and cross sectional area \( A \) [Fig. 3.2(a)]. Imagine placing two such identical slabs side by side [Fig. 3.2(b)], so that the length of the combination is \( 2l \). The current flowing through the combination is the same as that flowing through either of the slabs. If \( V \) is the potential difference across the ends of the first slab, then \( V \) is also the potential difference across the ends of the second slab since the second slab is
 
 ![img-1.jpeg](img-1.jpeg)
 
@@ -449,7 +449,7 @@ In a time interval $\Delta t$, an amount of charge $\Delta Q = I \Delta t$ trave
 
 $\Delta U_{\text{pot}} =$ Final potential energy – Initial potential energy
 
-$$\begin{array}{l} = \Delta Q [(V(B) - V(A))] = -\Delta Q V \\ = -I V \Delta t < 0 \tag{3.28} \end{array}$$
+$$\begin{array}{l} = \Delta Q [(V(B) - V(A))] = -\Delta Q V \\ = -I V \Delta t < 0 \end{array} \tag{3.28}$$
 
 If charges moved without collisions through the conductor, their kinetic energy would also change so that the total energy is unchanged. Conservation of total energy would then imply that,
 
@@ -547,11 +547,7 @@ Thus, emf \(\varepsilon\) is the potential difference between the positive and n
 If however R is finite, I is not zero. In that case the potential difference between P and N is
 
 \[
-V = V _ {+} + V _ {-} - I r
-\]
-
-\[
-= \varepsilon - I r \tag {3.38}
+\begin{array}{l} V = V _ {+} + V _ {-} - I r \\ = \varepsilon - I r \tag {3.38} \\ \end{array}
 \]
 
 Note the negative sign in the expression \((I r)\) for the potential difference between A and B. This is because the current \(I\) flows from B to A in the electrolyte.

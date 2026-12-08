@@ -208,7 +208,7 @@ physiological functions are regulated by hormones. On the basis of their chemica
 - (iii) **iodothyronines** (thyroid hormones)
 - (iv) **amino-acid derivatives** (e.g., epinephrine).
 
-Hormones which interact with membrane-bound receptors normally do not enter the target cell, but generate second messengers (e.g., cyclic AMP, IP₃, Ca²⁺ etc) which in turn regulate cellular metabolism (Figure 19.5a). Hormones which interact with intracellular receptors (e.g., steroid hormones, iodothyronines, etc.) mostly regulate gene expression or chromosome function by the interaction of hormone-receptor complex with the genome. Cumulative biochemical actions result in physiological and developmental effects (Figure 19.5b).
+Hormones which interact with membrane-bound receptors normally do not enter the target cell, but generate second messengers (e.g., cyclic AMP, IP₃, Ca++ etc) which in turn regulate cellular metabolism (Figure 19.5a). Hormones which interact with intracellular receptors (e.g., steroid hormones, iodothyronines, etc.) mostly regulate gene expression or chromosome function by the interaction of hormone-receptor complex with the genome. Cumulative biochemical actions result in physiological and developmental effects (Figure 19.5b).
 
 ![img-6.jpeg](img-6.jpeg)
 

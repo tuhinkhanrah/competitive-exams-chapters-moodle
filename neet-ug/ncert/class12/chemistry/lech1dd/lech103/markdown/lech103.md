@@ -167,11 +167,15 @@ $$
 $$
 
 $$
-\begin{array}{l}
-\text{At } t = 250 \text{ s} \quad r_{\mathrm{inst}} = 1.22 \times 10^{-4} \text{ mol L}^{-1} \text{ s}^{-1} \\
-t = 350 \text{ s} \quad r_{\mathrm{inst}} = 1.0 \times 10^{-4} \text{ mol L}^{-1} \text{ s}^{-1} \\
+\text{At } t = 250 \text{ s} \quad r_{\mathrm{inst}} = 1.22 \times 10^{-4} \text{ mol L}^{-1} \text{ s}^{-1}
+$$
+
+$$
+t = 350 \text{ s} \quad r_{\mathrm{inst}} = 1.0 \times 10^{-4} \text{ mol L}^{-1} \text{ s}^{-1}
+$$
+
+$$
 t = 450 \text{ s} \quad r_{\mathrm{inst}} = 6.4 \times 10^{-5} \text{ mol L}^{-1} \text{ s}^{-1}
-\end{array}
 $$
 
 Now consider a reaction
@@ -189,7 +193,7 @@ $$
 i.e., rate of disappearance of any of the reactants is same as the rate of appearance of the products. But in the following reaction, two moles of HI decompose to produce one mole each of $\mathrm{H}_2$ and $\mathrm{I}_2$.
 
 $$
-2\mathrm{HI}(\mathrm{g}) \rightarrow \mathrm{H}_2(\mathrm{g}) + \mathrm{I}_2(\mathrm{g})
+2\mathrm{HI(g)} \rightarrow \mathrm{H}_2(\mathrm{g}) + \mathrm{I}_2(\mathrm{g})
 $$
 
 For expressing the rate of such a reaction where stoichiometric coefficients of reactants or products are not equal to one, rate of disappearance of any of the reactants or the rate of appearance of products is divided by their respective stoichiometric coefficients. Since rate of consumption of HI is twice the rate of formation of $\mathrm{H}_2$ or $\mathrm{I}_2$, to make them equal, the term $\Delta[\mathrm{HI}]$ is divided by 2. The rate of this reaction is given by
@@ -201,7 +205,7 @@ $$
 Similarly, for the reaction
 
 $$
-5 \mathrm{Br}^-(\mathrm{aq}) + \mathrm{BrO}_3^-(\mathrm{aq}) + 6 \mathrm{H}^+(\mathrm{aq}) \rightarrow 3 \mathrm{Br}_2(\mathrm{aq}) + 3 \mathrm{H}_2\mathrm{O}(\mathrm{l})
+5\,\mathrm{Br}^-(\mathrm{aq}) + \mathrm{BrO}_3^-(\mathrm{aq}) + 6\,\mathrm{H}^+(\mathrm{aq}) \rightarrow 3\,\mathrm{Br}_2(\mathrm{aq}) + 3\,\mathrm{H}_2\mathrm{O}(\mathrm{l})
 $$
 
 $$
@@ -218,7 +222,7 @@ Reprint 2026-27
 
 # Example 3.2
 
-The decomposition of  \( N_{2}O_{5} \)  in  \( CCl_{4} \)  at 318K has been studied by monitoring the concentration of  \( N_{2}O_{5} \)  in the solution. Initially the concentration of  \( N_{2}O_{5} \)  is 2.33 mol L \( ^{-1} \)  and after 184 minutes, it is reduced to 2.08 mol L \( ^{-1} \) . The reaction takes place according to the equation
+The decomposition of  \( N_{2}O_{5} \)  in  \( CCl_{4} \)  at 318K has been studied by monitoring the concentration of  \( N_{2}O_{5} \)  in the solution. Initially the concentration of  \( N_{2}O_{5} \)  is 2.33 mol  \( L^{-1} \)  and after 184 minutes, it is reduced to 2.08 mol  \( L^{-1} \) . The reaction takes place according to the equation
 
 \[
 2 \mathrm{N} _ {2} \mathrm{O} _ {5} (\mathrm{g}) \rightarrow 4 \mathrm{NO} _ {2} (\mathrm{g}) + \mathrm{O} _ {2} (\mathrm{g})
@@ -249,7 +253,7 @@ It may be remembered that
 # Intext Questions
 
 3.1 For the reaction  \( R \rightarrow P \) , the concentration of a reactant changes from 0.03M to 0.02M in 25 minutes. Calculate the average rate of reaction using units of time both in minutes and seconds.
-3.2 In a reaction,  \( 2A \rightarrow \)  Products, the concentration of A decreases from 0.5 mol L \( ^{-1} \)  to 0.4 mol L \( ^{-1} \)  in 10 minutes. Calculate the rate during this interval?
+3.2 In a reaction,  \( 2A \rightarrow \)  Products, the concentration of A decreases from 0.5 mol  \( L^{-1} \)  to 0.4 mol  \( L^{-1} \)  in 10 minutes. Calculate the rate during this interval?
 
 ### 3.2 Factors Influencing Rate of a Reaction
 
@@ -938,37 +942,31 @@ Reprint 2026-27
 
 The order of a reaction is sometimes altered by conditions. There are many reactions which obey first order rate law although they are higher order reactions. Consider the hydrolysis of ethyl acetate which is a chemical reaction between ethyl acetate and water. In reality, it is a second order reaction and concentration of both ethyl acetate and water affect the rate of the reaction. But water is taken in large excess for hydrolysis, therefore, concentration of water is not altered much during the reaction. Thus, the rate of reaction is affected by concentration of ethyl acetate only. For example, during the hydrolysis of 0.01 mol of ethyl acetate with 10 mol of water, amounts of the reactants and products at the beginning $(t = 0)$ and completion $(t)$ of the reaction are given as under.
 
-$$
-\begin{array}{c c c c c}
-\mathrm{CH_3COOC_2H_5} + \mathrm{H_2O} & \xrightarrow{\mathrm{H^+}} & \mathrm{CH_3COOH} + \mathrm{C_2H_5OH} \\
-t = 0 & 0.01 \text{ mol} & 10 \text{ mol} & 0 \text{ mol} & 0 \text{ mol} \\
-t & 0 \text{ mol} & 9.99 \text{ mol} & 0.01 \text{ mol} & 0.01 \text{ mol}
-\end{array}
-$$
+|   | $\mathrm{CH_3COOC_2H_5}$ | $+\mathrm{H_2O}$ | $\xrightarrow{\mathrm{H^+}}$ | $\mathrm{CH_3COOH}$ | $+\mathrm{C_2H_5OH}$  |
+| --- | --- | --- | --- | --- | --- |
+|  $t = 0$ | 0.01 mol | 10 mol |  | 0 mol | 0 mol  |
+|  $t$ | 0 mol | 9.99 mol |  | 0.01 mol | 0.01 mol  |
 
 The concentration of water does not get altered much during the course of the reaction. So, the reaction behaves as first order reaction. Such reactions are called **pseudo first order reactions**.
 
 Inversion of cane sugar is another pseudo first order reaction.
 
 $$
-\begin{array}{c c c c c}
-\mathrm{C_{12}H_{22}O_{11}} + \mathrm{H_2O} & \xrightarrow{\mathrm{H^+}} & \mathrm{C_6H_{12}O_6} + \mathrm{C_6H_{12}O_6} \\
-\text{Cane sugar} & & \text{Glucose} & \text{Fructose}
-\end{array}
+\begin{array}{c c c c c} \mathrm {C} _ {1 2} \mathrm {H} _ {2 2} \mathrm {O} _ {1 1} & + & \mathrm {H} _ {2} \mathrm {O} & \xrightarrow {\mathrm {H} ^ {+}} & \mathrm {C} _ {6} \mathrm {H} _ {1 2} \mathrm {O} _ {6} & + & \mathrm {C} _ {6} \mathrm {H} _ {1 2} \mathrm {O} _ {6} \\ \text {Cane sugar} & & & & \text {Glucose} & & \text {Fructose} \end{array}
 $$
 
 $$
-\text{Rate} = k \left[ \mathrm{C_{12}H_{22}O_{11}} \right]
+\mathrm {Rate} = k \left[ \mathrm {C} _ {1 2} \mathrm {H} _ {2 2} \mathrm {O} _ {1 1} \right]
 $$
 
 ## *Intext Questions*
 
-3.5 A first order reaction has a rate constant \(1.15 \times 10^{-3} \, \text{s}^{-1}\). How long will \(5 \, \text{g}\) of this reactant take to reduce to \(3 \, \text{g}\)?
+3.5 A first order reaction has a rate constant \(1.15 \times 10^{-3} \mathrm{~s}^{-1}\). How long will \(5 \mathrm{~g}\) of this reactant take to reduce to \(3 \mathrm{~g}\)?
 3.6 Time required to decompose \(\mathrm{SO}_2\mathrm{Cl}_2\) to half of its initial amount is 60 minutes. If the decomposition is a first order reaction, calculate the rate constant of the reaction.
 
 ## 3.4 *Temperature Dependence of the Rate of a Reaction*
 
-Most of the chemical reactions are accelerated by increase in temperature. For example, in decomposition of $\mathrm{N_2O_5}$, the time taken for half of the original amount of material to decompose is 12 min at $50^{\circ}\mathrm{C}$, 5 h at $25^{\circ}\mathrm{C}$ and 10 days at $0^{\circ}\mathrm{C}$. You also know that in a mixture of potassium permanganate $(\mathrm{KMnO_4})$ and oxalic acid $(\mathrm{H_2C_2O_4})$, potassium permanganate gets decolourised faster at a higher temperature than that at a lower temperature.
+Most of the chemical reactions are accelerated by increase in temperature. For example, in decomposition of $\mathrm{N}_2\mathrm{O}_5$, the time taken for half of the original amount of material to decompose is 12 min at $50^{\circ}\mathrm{C}$, 5 h at $25^{\circ}\mathrm{C}$ and 10 days at $0^{\circ}\mathrm{C}$. You also know that in a mixture of potassium permanganate $(\mathrm{KMnO}_4)$ and oxalic acid $(\mathrm{H}_2\mathrm{C}_2\mathrm{O}_4)$, potassium permanganate gets decolourised faster at a higher temperature than that at a lower temperature.
 
 It has been found that **for a chemical reaction with rise in temperature by $10^{\circ}$, the rate constant is nearly doubled.**
 
@@ -981,10 +979,8 @@ Chemistry
 Reprint 2026-27
 
 $$
-k = A e ^ {- E _ {a} / R T}
+k = A e ^ {- E _ {a} / R T} \tag {3.18}
 $$
-
-(3.18)
 
 where $A$ is the Arrhenius factor or the **frequency factor**. It is also called pre-exponential factor. It is a constant specific to a particular reaction. $R$ is gas constant and $E_{\mathrm{a}}$ is activation energy measured in joules/mole $(\mathrm{J} \, \mathrm{mol}^{-1})$.
 
@@ -1286,7 +1282,7 @@ If the pressure is measured in bar and time in minutes, then what are the units 
 
 |  t/s | 0 | 30 | 60 | 90  |
 | --- | --- | --- | --- | --- |
-|  [A]/ mol L^{-1} | 0.55 | 0.31 | 0.17 | 0.085  |
+|  [A]/ mol L-1 | 0.55 | 0.31 | 0.17 | 0.085  |
 
 Calculate the average rate of reaction between the time interval 30 to 60 seconds.
 
@@ -1390,7 +1386,7 @@ $$
 \mathrm{SO}_2\mathrm{Cl}_2(\mathrm{g}) \rightarrow \mathrm{SO}_2(\mathrm{g}) + \mathrm{Cl}_2(\mathrm{g})
 $$
 
-|  Experiment | Time/s⁻¹ | Total pressure/atm  |
+|  Experiment | Time/s^{-1} | Total pressure/atm  |
 | --- | --- | --- |
 |  1 | 0 | 0.5  |
 |  2 | 100 | 0.6  |
@@ -1401,7 +1397,7 @@ Calculate the rate of the reaction when total pressure is 0.65 atm.
 
 |  T/°C | 0 | 20 | 40 | 60 | 80  |
 | --- | --- | --- | --- | --- | --- |
-|  10⁵ × k/s⁻¹ | 0.0787 | 1.70 | 25.7 | 178 | 2140  |
+|  10^{5} × k/s^{-1} | 0.0787 | 1.70 | 25.7 | 178 | 2140  |
 
 Draw a graph between $\ln k$ and $1/T$ and calculate the values of $A$ and $E_a$. Predict the rate constant at $30^\circ$ and $50^\circ\mathrm{C}$.
 

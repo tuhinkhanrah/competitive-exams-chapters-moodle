@@ -166,11 +166,15 @@ Since the magnitude of a null vector is zero, its direction cannot be specified.
 The null vector also results when we multiply a vector $\mathbf{A}$ by the number zero. The main properties of $\mathbf{0}$ are:
 
 $$
-\begin{array}{l}
-\mathbf{A} + \mathbf{0} = \mathbf{A} \\
-\lambda \mathbf{0} = \mathbf{0} \\
+\mathbf{A} + \mathbf{0} = \mathbf{A}
+$$
+
+$$
+\lambda \mathbf{0} = \mathbf{0}
+$$
+
+$$
 0 \mathbf{A} = \mathbf{0} \tag{3.4}
-\end{array}
 $$
 
 What is the physical meaning of a zero vector? Consider the position and displacement vectors in a plane as shown in Fig. 3.1(a). Now suppose that an object which is at P at time $t$, moves to P' and then comes back to P. Then, what is its displacement? Since the initial and final positions coincide, the displacement is a "null vector".
@@ -251,17 +255,11 @@ But since OQ is parallel to a, and QP is parallel to b, we can write :
 \mathbf {O Q} = \lambda \mathbf {a}, \text {   and   } \mathbf {Q P} = \mu \mathbf {b} \tag {3.7}
 \]
 
-where \(\lambda\) and \(\mu\) are real numbers.
+where  \( \lambda \)  and  \( \mu \)  are real numbers.
 
 Therefore, \(\mathbf{A} = \lambda \mathbf{a} + \mu \mathbf{b}\) (3.8)
 
 ![img-18.jpeg](img-18.jpeg)
-
-(a)
-
-![img-19.jpeg](img-19.jpeg)
-
-(b)
 
 Fig. 3.8 (a) Two non-colinear vectors a and b. (b) Resolving a vector A in terms of vectors a and b.
 
@@ -303,9 +301,11 @@ $$
 
 where $A_{x}$ and $A_{y}$ are real numbers.
 
-Thus, $\mathbf{A} = A_x\hat{\mathbf{i}} +A_y\hat{\mathbf{j}}$ (3.12)
+$$
+\text {Thus}, \quad \mathbf {A} = A _ {x} \hat {\mathbf {i}} + A _ {y} \hat {\mathbf {j}} \tag {3.12}
+$$
 
-This is represented in Fig. 3.9(c). The quantities $A_{x}$ and $A_{y}$ are called $x$-, and $y$-components of the vector $\mathbf{A}$. Note that $A_{x}$ is itself not a vector, but $A_{x}\hat{\mathbf{i}}$ is a vector, and so is $A_{y}\hat{\mathbf{j}}$. Using simple trigonometry, we can express $A_{x}$ and $A_{y}$ in terms of the magnitude of $\mathbf{A}$ and the angle $\theta$ it makes with the $x$-axis:
+This is represented in Fig. 3.9(c). The quantities $A_{x}$ and $A_{y}$ are called $x$-, and $y$-components of the vector $\mathbf{A}$. Note that $A_{x}$ is itself not a vector, but $A_{x} \hat{\mathbf{i}}$ is a vector, and so is $A_{y} \hat{\mathbf{j}}$. Using simple trigonometry, we can express $A_{x}$ and $A_{y}$ in terms of the magnitude of $\mathbf{A}$ and the angle $\theta$ it makes with the $x$-axis:
 
 $$
 \begin{array}{l} A _ {x} = A \cos \theta \\ A _ {y} = A \sin \theta \end{array} \tag {3.13}
@@ -324,15 +324,19 @@ $$
 \begin{array}{l} A _ {x} ^ {2} + A _ {y} ^ {2} = A ^ {2} \cos^ {2} \theta + A ^ {2} \sin^ {2} \theta \\ = A ^ {2} \end{array}
 $$
 
-Or, $A = \sqrt{A_x^2 + A_y^2}$ (3.14)
+$$
+\text {Or}, \quad A = \sqrt {A _ {x} ^ {2} + A _ {y} ^ {2}} \tag {3.14}
+$$
 
-And $\tan \theta = \frac{A_y}{A_x}$, $\theta = \tan^{-1}\frac{A_y}{A_x}$ (3.15)
+$$
+\tan \theta = \frac {A _ {y}}{A _ {x}}, \quad \theta = \tan^ {- 1} \frac {A _ {y}}{A _ {x}} \tag {3.15}
+$$
+
+![img-19.jpeg](img-19.jpeg)
 
 ![img-20.jpeg](img-20.jpeg)
 
 ![img-21.jpeg](img-21.jpeg)
-
-![img-22.jpeg](img-22.jpeg)
 
 Fig. 3.9 (a) Unit vectors $\hat{\mathbf{i}}$, $\hat{\mathbf{j}}$ and $\hat{\mathbf{k}}$ lie along the $x$-, $y$-, and $z$-axes. (b) A vector $\mathbf{A}$ is resolved into its components $A_x$ and $A_y$ along $x$-, and $y$-axes. (c) $\mathbf{A}_1$ and $\mathbf{A}_2$ expressed in terms of $\hat{\mathbf{i}}$ and $\hat{\mathbf{j}}$.
 
@@ -344,7 +348,7 @@ MOTION IN A PLANE
 
 So far we have considered a vector lying in an x-y plane. The same procedure can be used to resolve a general vector A into three components along x-, y-, and z-axes in three dimensions. If  \( \alpha \) ,  \( \beta \) , and  \( \gamma \)  are the angles* between A and the x-, y-, and z-axes, respectively [Fig. 3.9(d)], we have
 
-![img-23.jpeg](img-23.jpeg)
+![img-22.jpeg](img-22.jpeg)
 
 Fig. 3.9 (d) A vector \(\mathbf{A}\) resolved into components along \(x\)-, \(y\)-, and \(z\)-axes
 
@@ -380,7 +384,7 @@ Although the graphical method of adding vectors helps us in visualising the vect
 \mathbf {B} = B _ {x} \hat {\mathbf {i}} + B _ {y} \hat {\mathbf {j}}
 \]
 
-Let R be their sum. We have
+Let \(\mathbf{R}\) be their sum. We have
 
 \[
 \mathbf {R} = \mathbf {A} + \mathbf {B}
@@ -464,7 +468,7 @@ Reprint 2026-27
 
 PHYSICS
 
-![img-24.jpeg](img-24.jpeg)
+![img-23.jpeg](img-23.jpeg)
 
 Fig. 3.10
 
@@ -536,7 +540,7 @@ Example 3.3 A motorboat is racing towards north at $25\mathrm{km / h}$ and the w
 
 Answer The vector $\mathbf{v}_{\mathrm{b}}$ representing the velocity of the motorboat and the vector $\mathbf{v}_{\mathrm{c}}$ representing the water current are shown in Fig. 3.11 in directions specified by the problem. Using the parallelogram method of addition, the resultant $\mathbf{R}$ is obtained in the direction shown in the figure.
 
-![img-25.jpeg](img-25.jpeg)
+![img-24.jpeg](img-24.jpeg)
 
 Fig. 3.11
 
@@ -584,11 +588,11 @@ The position vector r of a particle P located in a plane with reference to the o
 
 where x and y are components of r along x-, and y- axes or simply they are the coordinates of the object.
 
-![img-26.jpeg](img-26.jpeg)
+![img-25.jpeg](img-25.jpeg)
 
 (a)
 
-![img-27.jpeg](img-27.jpeg)
+![img-26.jpeg](img-26.jpeg)
 
 (b)
 
@@ -628,19 +632,19 @@ Since  \( \overline{v}=\frac{\Delta r}{\Delta t} \) , the direction of the avera
 
 The meaning of the limiting process can be easily understood with the help of Fig 3.13(a) to (d). In these figures, the thick line represents the path of an object, which is at P at time t.  \( P_{1} \) ,  \( P_{2} \)  and  \( P_{3} \)  represent the positions of the object after times  \( \Delta t_{1}, \Delta t_{2} \) , and  \( \Delta t_{3} \) .  \( \Delta r_{1} \) ,  \( \Delta r_{2} \) , and  \( \Delta r_{3} \)  are the displacements of the object in times  \( \Delta t_{1}, \Delta t_{2} \) , and
 
-![img-28.jpeg](img-28.jpeg)
+![img-27.jpeg](img-27.jpeg)
 
 (a)
 
-![img-29.jpeg](img-29.jpeg)
+![img-28.jpeg](img-28.jpeg)
 
 (b)
 
-![img-30.jpeg](img-30.jpeg)
+![img-29.jpeg](img-29.jpeg)
 
 (c)
 
-![img-31.jpeg](img-31.jpeg)
+![img-30.jpeg](img-30.jpeg)
 
 (d)
 
@@ -690,7 +694,7 @@ $$
 
 Or, $\overline{\mathbf{a}} = a_{x}\hat{\mathbf{i}} +a_{y}\hat{\mathbf{j}}.$ (3.31b)
 
-![img-32.jpeg](img-32.jpeg)
+![img-31.jpeg](img-31.jpeg)
 
 Fig. 3.14 The components $v_{x}$ and $v_{y}$ of velocity $\mathbf{v}$ and the angle $\theta$ it makes with $x$-axis. Note that $v_{x} \equiv v \cos \theta$, $v_{y} \equiv v \sin \theta$.
 
@@ -724,19 +728,19 @@ MOTION IN A PLANE
 
 37
 
-![img-33.jpeg](img-33.jpeg)
+![img-32.jpeg](img-32.jpeg)
 
 (a)
 
-![img-34.jpeg](img-34.jpeg)
+![img-33.jpeg](img-33.jpeg)
 
 (b)
 
-![img-35.jpeg](img-35.jpeg)
+![img-34.jpeg](img-34.jpeg)
 
 (c)
 
-![img-36.jpeg](img-36.jpeg)
+![img-35.jpeg](img-35.jpeg)
 
 (d)
 
@@ -860,7 +864,7 @@ MOTION IN A PLANE
 
 39
 
-![img-37.jpeg](img-37.jpeg)
+![img-36.jpeg](img-36.jpeg)
 
 Fig 3.16 Motion of an object projected with velocity $v_o$ at angle $\theta_o$.
 
@@ -892,7 +896,7 @@ $$y = (\tan \theta_o) x - \frac{g}{2 (v_o \cos \theta_o)^2} x^2$$ (3.39)
 
 Now, since $g$, $\theta_o$ and $v_o$ are constants, Eq. (3.39) is of the form $y = ax + bx^2$, in which $a$ and $b$ are constants. This is the equation of a parabola, i.e. the path of the projectile is a parabola (Fig. 3.17).
 
-![img-38.jpeg](img-38.jpeg)
+![img-37.jpeg](img-37.jpeg)
 
 Fig. 3.17 The path of a projectile is a parabola.
 
@@ -1028,15 +1032,15 @@ MOTION IN A PLANE
 
 41
 
-![img-39.jpeg](img-39.jpeg)
+![img-38.jpeg](img-38.jpeg)
 
 (a)
 
-![img-40.jpeg](img-40.jpeg)
+![img-39.jpeg](img-39.jpeg)
 
 (b)
 
-![img-41.jpeg](img-41.jpeg)
+![img-40.jpeg](img-40.jpeg)
 
 (c)
 
@@ -1104,7 +1108,7 @@ We have another way of describing the velocity and the acceleration of an object
 \omega = \frac {\Delta \theta}{\Delta t} \tag {3.44}
 \]
 
-Now, if the distance travelled by the object during the time  \( \Delta t \)  is  \( \Delta s \) , i.e.  \( PP' \)  is  \( \Delta s \) , then :
+Now, if the distance travelled by the object during the time \(\Delta t\) is \(\Delta s\), i.e. \(PP'\) is \(\Delta s\), then:
 
 \[
 v = \frac {\Delta s}{\Delta t}
@@ -1148,7 +1152,7 @@ v = 2 \pi R v
 a _ {c} = 4 \pi^ {2} v ^ {2} R \tag {3.48}
 \]
 
-Example 3.9 An insect trapped in a circular groove of radius \(12\mathrm{cm}\) moves along the groove steadily and completes 7 revolutions in \(100~s\). (a) What is the angular speed, and the linear speed of the motion? (b) Is the acceleration vector a constant vector? What is its magnitude?
+Example 3.9 An insect trapped in a circular groove of radius 12 cm moves along the groove steadily and completes 7 revolutions in 100 s. (a) What is the angular speed, and the linear speed of the motion? (b) Is the acceleration vector a constant vector? What is its magnitude?
 
 Answer This is an example of uniform circular motion. Here \( R = 12 \, \mathrm{cm} \). The angular speed \( \omega \) is given by
 
@@ -1264,7 +1268,7 @@ Reprint 2026-27
 
 PHYSICS
 
-$\mathbf{v} = \lim_{\Delta t \to 0} \frac{\Delta \mathbf{r}}{\Delta t} = \frac{d\mathbf{r}}{dt}$. It can be written in unit vector notation as:
+$$\mathbf{v} = \lim_{\Delta t \to 0} \frac{\Delta \mathbf{r}}{\Delta t} = \frac{d\mathbf{r}}{dt}.$$ It can be written in unit vector notation as :
 
 $$\mathbf{v} = v_x \hat{\mathbf{i}} + v_y \hat{\mathbf{j}} + v_z \hat{\mathbf{k}} \quad \text{where} \quad v_x = \frac{dx}{dt}, v_y = \frac{dy}{dt}, v_z = \frac{dz}{dt}$$
 
@@ -1272,13 +1276,13 @@ When position of an object is plotted on a coordinate system, $\mathbf{v}$ is al
 
 14. If the velocity of an object changes from $\mathbf{v}$ to $\mathbf{v}'$ in time $\Delta t$, then its average acceleration
 
-is given by: $\overline{\mathbf{a}} = \frac{\mathbf{v} - \mathbf{v}'}{\Delta t} = \frac{\Delta \mathbf{v}}{\Delta t}$
+is given by: $$\overline{\mathbf{a}} = \frac{\mathbf{v} - \mathbf{v}'}{\Delta t} = \frac{\Delta \mathbf{v}}{\Delta t}$$
 
-The acceleration $\mathbf{a}$ at any time $t$ is the limiting value of $\overline{\mathbf{a}}$ as $\Delta t \to 0$:
+The acceleration $\mathbf{a}$ at any time $t$ is the limiting value of $\overline{\mathbf{a}}$ as $\Delta t \to 0$ :
 
 $$\mathbf{a} = \lim_{\Delta t \to 0} \frac{\Delta \mathbf{v}}{\Delta t} = \frac{d\mathbf{v}}{dt}$$
 
-In component form, we have: $\mathbf{a} = a_x \hat{\mathbf{i}} + a_y \hat{\mathbf{j}} + a_z \hat{\mathbf{k}}$
+In component form, we have : $\mathbf{a} = a_x \hat{\mathbf{i}} + a_y \hat{\mathbf{j}} + a_z \hat{\mathbf{k}}$
 
 where, $a_x = \frac{dv_x}{dt}$, $a_y = \frac{dv_y}{dt}$, $a_z = \frac{dv_z}{dt}$
 
@@ -1286,13 +1290,13 @@ where, $a_x = \frac{dv_x}{dt}$, $a_y = \frac{dv_y}{dt}$, $a_z = \frac{dv_z}{dt}$
 
 $$\mathbf{r} = \mathbf{r}_o + \mathbf{v}_o t + \frac{1}{2} \mathbf{a} t^2$$
 
-and its velocity is given by:
+and its velocity is given by :
 
 $$\mathbf{v} = \mathbf{v}_o + \mathbf{a} t$$
 
 where $\mathbf{v}_o$ is the velocity at time $t = 0$
 
-In component form:
+In component form :
 
 $$x = x_o + v_{ox} t + \frac{1}{2} a_x t^2$$
 
@@ -1304,7 +1308,7 @@ $$v_y = v_{oy} + a_y t$$
 
 Motion in a plane can be treated as superposition of two separate simultaneous one-dimensional motions along two perpendicular directions
 
-16. An object that is in flight after being projected is called a projectile. If an object is projected with initial velocity $\mathbf{v}_o$ making an angle $\theta_o$ with $x$-axis and if we assume its initial position to coincide with the origin of the coordinate system, then the position and velocity of the projectile at time $t$ are given by:
+16. An object that is in flight after being projected is called a projectile. If an object is projected with initial velocity $\mathbf{v}_o$ making an angle $\theta_o$ with $x$-axis and if we assume its initial position to coincide with the origin of the coordinate system, then the position and velocity of the projectile at time $t$ are given by :
 
 $$\dot{x} = (v_o \cos \theta_o) t$$
 
@@ -1314,11 +1318,11 @@ $$v_x = v_{ox} = v_o \cos \theta_o$$
 
 $$v_y = v_o \sin \theta_o - g t$$
 
-The path of a projectile is parabolic and is given by:
+The path of a projectile is parabolic and is given by :
 
 $$y = (\tan \theta_o) x - \frac{g x^2}{2 (v_o \cos \theta_o)^2}$$
 
-The maximum height that a projectile attains is:
+The maximum height that a projectile attains is :
 
 Reprint 2026-27
 
@@ -1403,7 +1407,7 @@ When does the equality sign above apply?
 (c) The magnitude of a can never be greater than the sum of the magnitudes of b, c, and d,
 (d) \(\mathbf{b} + \mathbf{c}\) must lie in the plane of a and d if a and d are not collinear, and in the line of a and d, if they are collinear?
 
-![img-42.jpeg](img-42.jpeg)
+![img-41.jpeg](img-41.jpeg)
 
 Fig. 3.19
 
@@ -1411,7 +1415,7 @@ Fig. 3.19
 
 3.9 A cyclist starts from the centre O of a circular park of radius 1 km, reaches the edge P of the park, then cycles along the circumference, and returns to the centre along QO as shown in Fig. 3.20. If the round trip takes 10 min, what is the (a) net displacement, (b) average velocity, and (c) average speed of the cyclist ?
 
-![img-43.jpeg](img-43.jpeg)
+![img-42.jpeg](img-42.jpeg)
 
 Fig. 3.20
 
@@ -1450,22 +1454,30 @@ where t is in seconds and the coefficients have the proper units for r to be in 
 
 3.20 For any arbitrary motion in space, which of the following relations are true :
 
-(a) \(\mathbf{v}_{\mathrm{average}} = (1 / 2)(\mathbf{v}(t_1) + \mathbf{v}(t_2))\)
-(b) \(\mathbf{v}_{\mathrm{average}} = [\mathbf{r}(t_2) - \mathbf{r}(t_1)] / (t_2 - t_1)\)
-(c) \(\mathbf{v}(t) = \mathbf{v}(0) + \mathbf{a}t\)
-(d) \(\mathbf{r}(t) = \mathbf{r}(0) + \mathbf{v}(0)t + (1 / 2)\mathbf{a}t^2\)
-(e) \(\mathbf{a}_{\mathrm{average}} = [\mathbf{v}(t_2) - \mathbf{v}(t_1)] / (t_2 - t_1)\)
+(a) v_average = (1/2) (v(t_1) + v(t_2))
 
-(The 'average' stands for average of the quantity over the time interval t₁ to t₂)
+(b) v_average = [r(t_2) - r(t_1)] / (t_2 - t_1)
+
+(c) v(t) = v(0) + a t
+
+(d) r(t) = r(0) + v(0) t + (1/2) a t²
+
+(e) a_average = [v(t_2) - v(t_1)] / (t_2 - t_1)
+
+(The 'average' stands for average of the quantity over the time interval t_1 to t_2)
 
 3.21 Read each statement below carefully and state, with reasons and examples, if it is true or false :
 
 A scalar quantity is one that
 
 (a) is conserved in a process
+
 (b) can never take negative values
+
 (c) must be dimensionless
+
 (d) does not vary from one point to another in space
+
 (e) has the same value for observers with different orientations of axes.
 
 3.22 An aircraft is flying at a height of 3400 m above the ground. If the angle subtended at a ground observation point by the aircraft positions 10.0 s a part is 30°, wat is the speed of the aircraft ?

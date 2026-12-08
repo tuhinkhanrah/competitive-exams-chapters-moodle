@@ -532,7 +532,7 @@ The haloalkanes are very slightly soluble in water. In order to dissolve haloalk
 
 # 6.7 Chemical Reactions
 
-# 6.7.1 Reactions of Haloalkanes
+## 6.7.1 Reactions of Haloalkanes
 
 The reactions of haloalkanes may be divided into the following categories:
 
@@ -540,7 +540,7 @@ The reactions of haloalkanes may be divided into the following categories:
 2. Elimination reactions
 3. Reaction with metals.
 
-# (1) Nucleophilic substitution reactions
+### (1) Nucleophilic substitution reactions
 
 You have learnt in Class XI that nucleophiles are electron rich species. Therefore, they attack at that part of the substrate molecule which is electron deficient. The reaction in which a nucleophile replaces
 
@@ -559,7 +559,7 @@ It is one of the most useful classes of organic reactions of alkyl halides in wh
 Table 6.4: Nucleophilic Substitution of Alkyl Halides (R-X)
 
 $$
-\mathrm{R}-\mathrm{X}+\mathrm{Nu}^{-} \rightarrow \mathrm{R}-\mathrm{Nu}+\mathrm{X}^{-}
+\mathrm{R} - \mathrm{X} + \mathrm{Nu}^{-} \rightarrow \mathrm{R} - \mathrm{Nu} + \mathrm{X}^{-}
 $$
 
 |  Reagent | Nucleophile (Nu⁻) | Substitution product R-Nu | Class of main product  |
@@ -597,9 +597,9 @@ carbon atom resulting in alkyl cyanides and through nitrogen atom leading to iso
 
 Mechanism: This reaction has been found to proceed by two different mechanisms which are described below:
 
-(a) Substitution nucleophilic bimolecular (Sₙ2)
+(a) Substitution nucleophilic bimolecular ($S_N2$)
 
-The reaction between CH₃Cl and hydroxide ion to yield methanol and chloride ion follows a second order kinetics, i.e., the rate depends upon the concentration of both the reactants.
+The reaction between $\mathrm{CH_3Cl}$ and hydroxide ion to yield methanol and chloride ion follows a second order kinetics, i.e., the rate depends upon the concentration of both the reactants.
 
 ![img-36.jpeg](img-36.jpeg)
 
@@ -611,9 +611,9 @@ The above reaction can be represented diagrammatically as shown in Fig. 6.2.
 
 Fig. 6.2: Red ball represents the incoming hydroxide ion and green ball represents the outgoing halide ion
 
-In the year 1937, Edward Davies Hughes and Sir Christopher Ingold proposed a mechanism for an Sₙ2 reaction.
+In the year 1937, Edward Davies Hughes and Sir Christopher Ingold proposed a mechanism for an $S_N2$ reaction.
 
-It depicts a bimolecular nucleophilic substitution (Sₙ2) reaction; the incoming nucleophile interacts with alkyl halide causing the carbon-halide bond to break and a new bond is formed between carbon and attacking nucleophile. Here it is C-O bond formed between C and -OH. These two processes take place simultaneously in a
+It depicts a bimolecular nucleophilic substitution ($S_N2$) reaction; the incoming nucleophile interacts with alkyl halide causing the carbon-halide bond to break and a new bond is formed between carbon and attacking nucleophile. Here it is C-O bond formed between C and -OH. These two processes take place simultaneously in a
 
 171 Haloalkanes and Haloarenes
 
@@ -656,7 +656,7 @@ Fig.6.3: Steric effects in \( S_{N}2 \) reaction. The relative rate of \( S_{N}2
 It occurs in two steps. In step I, the polarised C—Br bond undergoes slow cleavage to produce a carbocation and a bromide ion. The carbocation thus formed is then attacked by nucleophile in step II to complete the substitution reaction.
 
 \[
-\begin{array}{c} \text {(CH} _ {3}) _ {3} \text {CBr} \xlongequal {\text {step I}} \\ \text {H} _ {3} \text {C} \xrightarrow {\text {H} _ {3} \text {C}} \text {CH} _ {3} + \text {Br} ^ {\ominus} \\ \text {H} _ {3} \text {C} \xrightarrow {\text {H} _ {3}} \text {CH} _ {3} + \text {OH} \xrightarrow {\text {step II}} \text {(CH} _ {3}) _ {3} \text {COH} \end{array}
+\begin{array}{c} \text {(CH} _ {3}) _ {3} \text {CBr} \xlongequal {\text {step I}} \\ \text {H} _ {3} \text {C} \xrightarrow {\text {CH} _ {3}} \text {CH} _ {3} + \text {Br} ^ {\ominus} \\ \text {H} _ {3} \text {C} \xrightarrow {\text {CH} _ {3}} \text {CH} _ {3} + \text {OH} \xrightarrow {\text {step II}} \text {(CH} _ {3}) _ {3} \text {COH} \end{array}
 \]
 
 173 Haloalkanes and Haloarenes
@@ -679,11 +679,7 @@ Example 6.6
 
 ![img-42.jpeg](img-42.jpeg)
 
-![img-43.jpeg](img-43.jpeg)
-
-It is primary halide and therefore undergoes $\mathrm{S_N2}$ reaction faster.
-
-Solution
+$\mathrm{CH_2Cl}$ It is primary halide and therefore undergoes $\mathrm{S_N2}$ reaction faster.
 
 As iodine is a better leaving group because of its large size, it will be released at a faster rate in the presence of incoming nucleophile.
 
@@ -694,9 +690,7 @@ Example 6.7
 (i) The four isomeric bromobutanes
 (ii) \(\mathrm{C_6H_5CH_2Br}\), \(\mathrm{C_6H_5CH(C_6H_5)Br}\), \(\mathrm{C_6H_5CH(CH_3)Br}\), \(\mathrm{C_6H_5C(CH_3)(C_6H_5)Br}\)
 
-Chemistry
-
-174
+Chemistry 174
 
 Reprint 2026-27
 
@@ -734,7 +728,7 @@ two types of crystals. Dutch scientist, J. Van't Hoff and French scientist, C. L
 
 The symmetry and asymmetry are also observed in many day to day
 
-![img-44.jpeg](img-44.jpeg)
+![img-43.jpeg](img-43.jpeg)
 
 Fig 6.4: Some common examples of chiral and achiral objects
 
@@ -744,7 +738,7 @@ The above test of molecular chirality can be applied to organic molecules by con
 
 two simple molecules propan-2-ol (Fig.6.5) and butan-2-ol (Fig.6.6) and their mirror images.
 
-![img-45.jpeg](img-45.jpeg)
+![img-44.jpeg](img-44.jpeg)
 
 Fig 6.5: B is mirror image of A; B is rotated by $180^{\circ}$ and C is obtained; C is superimposable on A.
 
@@ -754,15 +748,15 @@ Chemistry 176
 
 Reprint 2026-27
 
-![img-46.jpeg](img-46.jpeg)
+![img-45.jpeg](img-45.jpeg)
 
 Fig 6.6: $E$ is mirror image of $D$ ; $E$ is rotated by $180^{\circ}$ to get $F$ and $F$ is non superimposable on its mirror image $D$ .
 
-![img-47.jpeg](img-47.jpeg)
+![img-46.jpeg](img-46.jpeg)
 
 Fig. 6.7: A chiral molecule and its mirror image
 
-Butan-2-ol has four different groups attached to the tetrahedral carbon and as expected is chiral. Some common examples of chiral molecules such as 2-chlorobutane, 2, 3-dihydroxypropanal, (OHC-CHOH-CH$_2$OH), bromochloro-iodomethane (BrClCHI), 2-bromopropanoic acid (H$_3$C-CHBr-COOH), etc.
+Butan-2-ol has four different groups attached to the tetrahedral carbon and as expected is chiral. Some common examples of chiral molecules such as 2-chlorobutane, 2, 3-dihydroxypropanal, (OHC-CHOH-CH₂OH), bromochloro-iodomethane (BrClCHI), 2-bromopropanoic acid (H₃C-CHBr-COOH), etc.
 
 The stereoisomers related to each other as non-superimposable mirror images are called enantiomers (Fig. 6.7). A and B in Fig. 6.5 and D and E in Fig. 6.6 are enantiomers.
 
@@ -776,6 +770,8 @@ A mixture containing two enantiomers in equal proportions will have zero optical
 
 Identify chiral and achiral molecules in each of the following pair of compounds. (Wedge and Dash representations according to Class XI.
 
+![img-47.jpeg](img-47.jpeg)
+
 ![img-48.jpeg](img-48.jpeg)
 
 ![img-49.jpeg](img-49.jpeg)
@@ -786,21 +782,19 @@ Identify chiral and achiral molecules in each of the following pair of compounds
 
 ![img-52.jpeg](img-52.jpeg)
 
-![img-53.jpeg](img-53.jpeg)
-
 177 Haloalkanes and Haloarenes
 
 Reprint 2026-27
 
 (i)
 
-![img-54.jpeg](img-54.jpeg)
+![img-53.jpeg](img-53.jpeg)
 
 (ii)
 
-![img-55.jpeg](img-55.jpeg)
+![img-54.jpeg](img-54.jpeg)
 
-![img-56.jpeg](img-56.jpeg)
+![img-55.jpeg](img-55.jpeg)
 
 Solution
 
@@ -808,7 +802,7 @@ Solution
 
 In general, if during a reaction, no bond to the stereocentre is broken, the product will have the same general configuration of groups around the stereocentre as that of reactant. Such a reaction is said to proceed with retention of the configuration. Consider as an example, the reaction that takes place when $(-)$-2-methylbutan-1-ol is heated with concentrated hydrochloric acid.
 
-![img-57.jpeg](img-57.jpeg)
+![img-56.jpeg](img-56.jpeg)
 
 (-)-2-Methylbutan-1-ol
 
@@ -818,7 +812,7 @@ It is important to note that configuration at a symmetric centre in the reactant
 
 (iv) *Inversion, retention and racemisation*: There are three outcomes for a reaction at an asymmetric carbon atom, when a bond directly linked to an asymmetric carbon atom is broken. Consider the replacement of a group X by Y in the following reaction;
 
-![img-58.jpeg](img-58.jpeg)
+![img-57.jpeg](img-57.jpeg)
 
 If (A) is the only compound obtained, the process is called retention of configuration. Note that configuration has been rotated in A.
 
@@ -844,7 +838,7 @@ Thus, $\mathrm{S_N2}$ reactions of optically active halides are accompanied by i
 
 In case of optically active alkyl halides, $\mathrm{S_N1}$ reactions are accompanied by racemisation. Can you think of the reason why it happens? Actually the carbocation formed in the slow step being $sp^2$ hybridised is planar (achiral). The attack of the nucleophile may be accomplished from either side of the plane of carbocation resulting in a mixture of products, one having the same configuration (the $-\mathrm{OH}$
 
-![img-59.jpeg](img-59.jpeg)
+![img-58.jpeg](img-58.jpeg)
 
 # Location of $\alpha$ and $\beta$ carbon in a molecule
 
@@ -860,7 +854,7 @@ attaching on the same position as halide ion) and the other having opposite conf
 
 When a haloalkane with $\beta$-hydrogen atom is heated with alcoholic solution of potassium hydroxide, there is elimination of hydrogen atom from $\beta$-carbon and a halogen atom from the $\alpha$-carbon atom.
 
-![img-60.jpeg](img-60.jpeg)
+![img-59.jpeg](img-59.jpeg)
 
 B=Base; X=Leaving group
 
@@ -872,25 +866,25 @@ As a result, an alkene is formed as a product. Since $\beta$-hydrogen atom is in
 
 If there is possibility of formation of more than one alkene due to the availability of more than one $\beta$-hydrogen atoms, usually one alkene is formed as the major product. These form part of a pattern first observed by Russian chemist, Alexander Zaitsev (also pronounced as Saytzeff) who in 1875 formulated a rule which can be summarised as "in dehydrohalogenation reactions, the preferred product is that alkene which has the greater number of alkyl groups attached to the doubly bonded carbon atoms." Thus, 2-bromopentane gives pent-2-ene as the major product.
 
+![img-60.jpeg](img-60.jpeg)
+
+# Elimination versus substitution
+
+A chemical reaction is the result of competition; it is a race that is won by the fastest runner. A collection of molecules tend to do, by and large, what is easiest for them. An alkyl halide with $\beta$-hydrogen atoms when reacted with a base or a nucleophile has two competing routes: substitution ($S_N1$ and $S_N2$) and elimination. Which route will be taken up depends upon the nature of alkyl halide, strength and size of base/nucleophile and reaction conditions. Thus, a bulkier nucleophile will prefer to act as a base and abstracts a proton rather than approach a tetravalent carbon atom (steric reasons) and vice versa. Similarly, a primary alkyl halide will prefer a $S_N2$ reaction, a secondary halide- $S_N2$ or elimination depending upon the strength of base/nucleophile and a tertiary halide- $S_N1$ or elimination depending upon the stability of carbocation or the more substituted alkene.
+
 ![img-61.jpeg](img-61.jpeg)
-
-## Elimination versus substitution
-
-A chemical reaction is the result of competition; it is a race that is won by the fastest runner. A collection of molecules tend to do, by and large, what is easiest for them. An alkyl halide with $\beta$-hydrogen atoms when reacted with a base or a nucleophile has two competing routes: substitution ($S_N1$ and $S_N2$) and elimination. Which route will be taken up depends upon the nature of alkyl halide, strength and size of base/nucleophile and reaction conditions. Thus, a bulkier nucleophile will prefer to act as a base and abstracts a proton rather than approach a tetravalent carbon atom (steric reasons) and *vice versa*. Similarly, a primary alkyl halide will prefer a $S_N2$ reaction, a secondary halide- $S_N2$ or elimination depending upon the strength of base/nucleophile and a tertiary halide- $S_N1$ or elimination depending upon the stability of carbocation or the more substituted alkene.
-
-![img-62.jpeg](img-62.jpeg)
 
 Elimination
 
 vs
 
-![img-63.jpeg](img-63.jpeg)
+![img-62.jpeg](img-62.jpeg)
 
 Substitution
 
 ### 3. Reaction with metals
 
-Most organic chlorides, bromides and iodides react with certain metals to give compounds containing carbon-metal bonds. Such compounds are known as **organo-metallic compounds**. An important class of organo-metallic compounds discovered by Victor Grignard in 1900 is alkyl magnesium halide, $\mathrm{RMgX}$, referred as **Grignard Reagents**. These reagents are obtained by the reaction of haloalkanes with magnesium metal in dry ether.
+Most organic chlorides, bromides and iodides react with certain metals to give compounds containing carbon-metal bonds. Such compounds are known as organo-metallic compounds. An important class of organo-metallic compounds discovered by Victor Grignard in 1900 is alkyl magnesium halide, $\mathrm{RMgX}$, referred as Grignard Reagents. These reagents are obtained by the reaction of haloalkanes with magnesium metal in dry ether.
 
 $$
 \mathrm{CH_3CH_2Br} + \mathrm{Mg} \xrightarrow{\text{dry ether}} \mathrm{CH_3CH_2MgBr}
@@ -902,7 +896,7 @@ Chemistry 180
 
 Reprint 2026-27
 
-![img-64.jpeg](img-64.jpeg)
+![img-63.jpeg](img-63.jpeg)
 
 Victor Grignard had a strange start in academic life for a chemist - he took a maths degree. When he eventually switched to chemistry, it was not to the mathematical province of physical chemistry but to organic chemistry. While attempting to find an efficient catalyst for the process of methylation, he noted that Zn in diethyl ether had been used for this purpose and wondered whether the Mg/ether combination might be successful. Grignard reagents were first reported in 1900 and Grignard used this work for his doctoral thesis in 1901. In 1910, Grignard obtained a professorship at the University of Nancy and in 1912, he was awarded the Nobel prize for Chemistry which he shared with Paul Sabatier who had made advances in nickel catalysed hydrogenation.
 
@@ -930,7 +924,7 @@ Aryl halides are extremely less reactive towards nucleophilic substitution react
 
 (i) Resonance effect : In haloarenes, the electron pairs on halogen atom are in conjugation with π-electrons of the ring and the following resonating structures are possible.
 
-![img-65.jpeg](img-65.jpeg)
+![img-64.jpeg](img-64.jpeg)
 
 C—Cl bond acquires a partial double bond character due to resonance. As a result, the bond cleavage in haloarene is difficult than haloalkane and therefore, they are less reactive towards nucleophilic substitution reaction.
 
@@ -940,9 +934,9 @@ Reprint 2026-27
 
 (ii) Difference in hybridisation of carbon atom in C—X bond: In haloalkane, the carbon atom attached to halogen is $sp^3$ hybridised while in case of haloarene, the carbon atom attached to halogen is $sp^2$-hybridised.
 
-![img-66.jpeg](img-66.jpeg)
+![img-65.jpeg](img-65.jpeg)
 
-![img-67.jpeg](img-67.jpeg)
+![img-66.jpeg](img-66.jpeg)
 
 The $sp^2$ hybridised carbon with a greater $s$-character is more electronegative and can hold the electron pair of C—X bond more tightly than $sp^3$-hybridised carbon in haloalkane with less $s$-character. Thus, C—Cl bond length in haloalkane is 177pm while in haloarene is 169 pm. Since it is difficult to break a shorter bond than a longer bond, therefore, haloarenes are less reactive than haloalkanes towards nucleophilic substitution reaction.
 
@@ -953,21 +947,29 @@ The $sp^2$ hybridised carbon with a greater $s$-character is more electronegativ
 
 Chlorobenzene can be converted into phenol by heating in aqueous sodium hydroxide solution at a temperature of 623K and a pressure of 300 atmospheres.
 
-![img-68.jpeg](img-68.jpeg)
+![img-67.jpeg](img-67.jpeg)
 
 The presence of an electron withdrawing group ($-\mathrm{NO}_2$) at *ortho*- and *para*-positions increases the reactivity of haloarenes.
 
-![img-69.jpeg](img-69.jpeg)
+![img-68.jpeg](img-68.jpeg)
 
 Chemistry 182
 
 Reprint 2026-27
 
-![img-70.jpeg](img-70.jpeg)
+![img-69.jpeg](img-69.jpeg)
 
 The effect is pronounced when (-NO₂) group is introduced at *ortho*- and *para*- positions. However, no effect on reactivity of haloarenes is observed by the presence of electron withdrawing group at *meta*-position. Mechanism of the reaction is as depicted:
 
+![img-70.jpeg](img-70.jpeg)
+
 ![img-71.jpeg](img-71.jpeg)
+
+![img-72.jpeg](img-72.jpeg)
+
+![img-73.jpeg](img-73.jpeg)
+
+![img-74.jpeg](img-74.jpeg)
 
 Can you think why does NO₂ group show its effect only at *ortho*- and *para*- positions and not at *meta*- position?
 
@@ -981,21 +983,21 @@ Reprint 2026-27
 
 Haloarenes undergo the usual electrophilic reactions of the benzene ring such as halogenation, nitration, sulphonation and Friedel-Crafts reactions. Halogen atom besides being slightly deactivating is *o*, *p*-directing; therefore, further substitution occurs at *ortho*- and *para*-positions with respect to the halogen atom. The *o*, *p*-directing influence of halogen atom can be easily understood if we consider the resonating structures of halobenzene as shown:
 
-![img-72.jpeg](img-72.jpeg)
+![img-75.jpeg](img-75.jpeg)
 
 Due to resonance, the electron density increases more at *ortho*- and *para*-positions than at *meta*-positions. Further, the halogen atom because of its –I effect has some tendency to withdraw electrons from the benzene ring. As a result, the ring gets somewhat deactivated as compared to benzene and hence the electrophilic substitution reactions in haloarenes occur slowly and require more drastic conditions as compared to those in benzene.
 
 (i) Halogenation
 
-![img-73.jpeg](img-73.jpeg)
+![img-76.jpeg](img-76.jpeg)
 
 (ii) Nitration
 
-![img-74.jpeg](img-74.jpeg)
+![img-77.jpeg](img-77.jpeg)
 
 (iii) Sulphonation
 
-![img-75.jpeg](img-75.jpeg)
+![img-78.jpeg](img-78.jpeg)
 
 Chemistry 184
 
@@ -1003,9 +1005,9 @@ Reprint 2026-27
 
 (iv) Friedel-Crafts reaction
 
-![img-76.jpeg](img-76.jpeg)
+![img-79.jpeg](img-79.jpeg)
 
-![img-77.jpeg](img-77.jpeg)
+![img-80.jpeg](img-80.jpeg)
 
 ### Example 6.9
 
@@ -1015,7 +1017,7 @@ Although chlorine is an electron withdrawing group, yet it is ortho-, para- dire
 
 Chlorine withdraws electrons through inductive effect and releases electrons through resonance. Through inductive effect, chlorine destabilises the intermediate carbocation formed during the electrophilic substitution.
 
-![img-78.jpeg](img-78.jpeg)
+![img-81.jpeg](img-81.jpeg)
 
 Resonance effect stabilises the intermediate carbocation
 
@@ -1033,29 +1035,29 @@ Reprint 2026-27
 
 A mixture of an alkyl halide and aryl halide gives an alkylarene when treated with sodium in dry ether and is called Wurtz-Fittig reaction.
 
-![img-79.jpeg](img-79.jpeg)
+![img-82.jpeg](img-82.jpeg)
 
 #### Fittig reaction
 
 Aryl halides also give analogous compounds when treated with sodium in dry ether, in which two aryl groups are joined together. It is called Fittig reaction.
 
-![img-80.jpeg](img-80.jpeg)
+![img-83.jpeg](img-83.jpeg)
 
-Intext Questions
+#### *Intext Questions*
 
 6.7 Which alkyl halide from the following pairs would you expect to react more rapidly by an $S_N2$ mechanism? Explain your answer.
 
-![img-81.jpeg](img-81.jpeg)
+![img-84.jpeg](img-84.jpeg)
 
-![img-82.jpeg](img-82.jpeg)
+![img-85.jpeg](img-85.jpeg)
 
 6.8 In the following pairs of halogen compounds, which compound undergoes faster $S_N1$ reaction?
 
-![img-83.jpeg](img-83.jpeg)
+![img-86.jpeg](img-86.jpeg)
 
 6.9 Identify A, B, C, D, E, R and $R^1$ in the following:
 
-![img-84.jpeg](img-84.jpeg)
+![img-87.jpeg](img-87.jpeg)
 
 Chemistry 186
 
@@ -1098,7 +1100,7 @@ The chlorofluorocarbon compounds of methane and ethane are collectively known as
 
 DDT, the first chlorinated organic insecticides, was originally prepared in 1873, but it was not until 1939 that Paul Muller of Geigy Pharmaceuticals in Switzerland discovered the effectiveness of DDT as an insecticide. Paul Muller was awarded the Nobel Prize in Medicine and Physiology in 1948 for this discovery. The use of DDT increased enormously on a worldwide basis after World War II, primarily because of its effectiveness against the mosquito that spreads malaria and lice that carry typhus. However, problems related to extensive use of DDT began to appear in the late 1940s. Many species of insects developed resistance to DDT, and it was also discovered to have a high toxicity towards fish. The chemical stability of DDT and its fat solubility compounded the problem. DDT is not metabolised very rapidly by animals; instead, it is deposited and stored in the fatty tissues. If ingestion continues at a steady rate, DDT builds up within the animal over time. The use of DDT was banned in the United States in 1973, although it is still in use in some other parts of the world.
 
-![img-85.jpeg](img-85.jpeg)
+![img-88.jpeg](img-88.jpeg)
 
 ### Summary
 
@@ -1268,13 +1270,13 @@ Reprint 2026-27
 
 (ii)
 
-![img-86.jpeg](img-86.jpeg)
+![img-89.jpeg](img-89.jpeg)
 
 (iv) $\mathrm{BrCH_2CH = CHCH_2Br}$
 
 (v)
 
-![img-87.jpeg](img-87.jpeg)
+![img-90.jpeg](img-90.jpeg)
 
 6.2 (i) $\mathrm{H_2SO_4}$ cannot be used along with KI in the conversion of an alcohol to an alkyl iodide as it converts KI to corresponding acid, HI which is then oxidised by it to $\mathrm{I_2}$.
 
@@ -1308,11 +1310,7 @@ Similarly the equivalent hydrogens are grouped as a, b, c and d. Thus, four isom
 
 (ii)
 
-![img-88.jpeg](img-88.jpeg)
-
 (iii)
-
-![img-89.jpeg](img-89.jpeg)
 
 (iv)
 
@@ -1346,27 +1344,21 @@ The presence of methyl group closer to the halide group will increase the steric
 
 6.8
 
-![img-90.jpeg](img-90.jpeg)
+(i)
 
 Tertiary halide reacts faster than secondary halide because of the greater stability of tert-carbocation.
 
 (ii)
 
-![img-91.jpeg](img-91.jpeg)
-
 Because of greater stability of secondary carbocation than primary.
 
 6.9
 
-![img-92.jpeg](img-92.jpeg)
+A = MgBr B =
 
-$$
-\mathrm {C} = \mathrm {R M g B r} \quad \mathrm {R} = \mathrm {C H} _ {3} \mathrm {C H C H} _ {3}
-$$
+$\mathrm{C} = \mathrm{RMgBr}$ $\mathrm{R} = \mathrm{CH}_3\mathrm{CHCH}_3$
 
-$$
-\begin{array}{c c c} \mathrm {C H} _ {3} & \mathrm {C H} _ {3} & \mathrm {C H} _ {3} \\ \mathrm {R} ^ {1} = \mathrm {H} _ {3} \mathrm {C} - \mathrm {C} & \mathrm {D} = \mathrm {H} _ {3} \mathrm {C} - \mathrm {C} - \mathrm {M g X} & \mathrm {E} = \mathrm {H} _ {3} \mathrm {C} - \mathrm {C} - \mathrm {H} \\ \mathrm {C H} _ {3} & \mathrm {C H} _ {3} & \mathrm {C H} _ {3} \end{array}
-$$
+$\mathrm{R}^{1} = \mathrm{H}_{3}\mathrm{C}-\mathrm{C}$ $\mathrm{D} = \mathrm{H}_{3}\mathrm{C}-\mathrm{C}-\mathrm{MgX}$ $\mathrm{E} = \mathrm{H}_{3}\mathrm{C}-\mathrm{C}-\mathrm{H}$
 
 Chemistry
 

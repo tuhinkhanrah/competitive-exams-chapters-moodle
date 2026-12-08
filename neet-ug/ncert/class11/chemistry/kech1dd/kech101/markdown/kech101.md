@@ -50,7 +50,7 @@ In ancient India, chemistry was called *Rasayan Shastra*, *Rastantra*, *Ras Kriy
 
 Copper metallurgy in India dates back to the beginning of chalcolithic cultures in the subcontinent. There are much archeological evidences to support the view that technologies for extraction of copper and iron were developed indigenously.
 
-According to *Rigveda*, tanning of leather and dying of cotton were practised during 1000–400 BCE. The golden gloss of the black polished ware of northern India could not be replicated and is still a chemical mystery. These wares indicate the mastery with which kiln temperatures could be controlled. Kautilya’s *Arthashastra* describes the production of salt from sea.
+According to *Rigveda*, tanning of leather and dying of cotton were practised during 1000–400 BCE. The golden gloss of the black polished ware of northern India could not be replicated and is still a chemical mystery. These wares indicate the mastery with which kiln temperatures could be controlled. Kautilya's *Arthashastra* describes the production of salt from sea.
 
 A vast number of statements and material described in the ancient Vedic literature can
 
@@ -62,7 +62,7 @@ Nagarjuna was a great Indian scientist. He was a reputed chemist, an alchemist a
 
 *Chakrapani* discovered mercury sulphide. The credit for inventing soap also goes to him. He used mustard oil and some alkalies as ingredients for making soap. Indians began making soaps in the 18th century CE. Oil of *Eranda* and seeds of *Mahua* plant and calcium carbonate were used for making soap.
 
-The paintings found on the walls of Ajanta and Ellora, which look fresh even after ages, testify to a high level of science achieved in ancient India. Varāhmihir’s *Brihat Samhita* is a sort of encyclopaedia, which was composed in the sixth century CE. It informs about the preparation of glutinous material to be applied on walls and roofs of houses and temples. It was prepared entirely from extracts of various plants, fruits, seeds and barks, which were concentrated by boiling, and then, treated with various resins. It will be interesting to test such materials scientifically and assess them for use.
+The paintings found on the walls of Ajanta and Ellora, which look fresh even after ages, testify to a high level of science achieved in ancient India. Varāhmihir's *Brihat Samhita* is a sort of encyclopaedia, which was composed in the sixth century CE. It informs about the preparation of glutinous material to be applied on walls and roofs of houses and temples. It was prepared entirely from extracts of various plants, fruits, seeds and barks, which were concentrated by boiling, and then, treated with various resins. It will be interesting to test such materials scientifically and assess them for use.
 
 Reprint 2026-27
 
@@ -399,19 +399,19 @@ CHEMISTRY
 
 These two operations follow the same rules which are there for exponential numbers, i.e.
 
-$$\begin{array}{l} (5.6 \times 10^5) \times (6.9 \times 10^8) = (5.6 \times 6.9)(10^{5+8}) \\ = (5.6 \times 6.9) \times 10^{13} \\ = 38.64 \times 10^{13} \\ = 3.864 \times 10^{14} \end{array}$$
+$$\begin{array}{l} (5.6 \times 10^{5}) \times (6.9 \times 10^{8}) = (5.6 \times 6.9)(10^{5+8}) \\ = (5.6 \times 6.9) \times 10^{13} \\ = 38.64 \times 10^{13} \\ = 3.864 \times 10^{14} \end{array}$$
 
 $$\begin{array}{l} (9.8 \times 10^{-2}) \times (2.5 \times 10^{-6}) = (9.8 \times 2.5)(10^{-2+(-6)}) \\ = (9.8 \times 2.5)(10^{-2-6}) \\ = 24.50 \times 10^{-8} \\ = 2.450 \times 10^{-7} \end{array}$$
 
-$$\begin{array}{l} \frac{2.7 \times 10^{-3}}{5.5 \times 10^4} = (2.7 + 5.5)(10^{-3-4}) = 0.4909 \times 10^{-7} \\ = 4.909 \times 10^{-8} \end{array}$$
+$$\begin{array}{l} \frac{2.7 \times 10^{-3}}{5.5 \times 10^{4}} = (2.7 + 5.5)(10^{-3-4}) = 0.4909 \times 10^{-7} \\ = 4.909 \times 10^{-8} \end{array}$$
 
 ### Addition and Subtraction
 
 For these two operations, first the numbers are written in such a way that they have the same exponent. After that, the coefficients (digit terms) are added or subtracted as the case may be.
 
-Thus, for adding $6.65 \times 10^4$ and $8.95 \times 10^3$, exponent is made same for both the numbers. Thus, we get $(6.65 \times 10^4) + (0.895 \times 10^4)$
+Thus, for adding $6.65 \times 10^{4}$ and $8.95 \times 10^{3}$, exponent is made same for both the numbers. Thus, we get $(6.65 \times 10^{4}) + (0.895 \times 10^{4})$
 
-Then, these numbers can be added as follows $(6.65 + 0.895) \times 10^4 = 7.545 \times 10^4$
+Then, these numbers can be added as follows $(6.65 + 0.895) \times 10^{4} = 7.545 \times 10^{4}$
 
 Similarly, the subtraction of two numbers can be done as shown below:
 
@@ -430,7 +430,7 @@ There are certain rules for determining the number of significant figures. These
 (1) All non-zero digits are significant. For example in 285 cm, there are three significant figures and in 0.25 mL, there are two significant figures.
 (2) Zeros preceding to first non-zero digit are not significant. Such zero indicates the position of decimal point. Thus, 0.03 has one significant figure and 0.0052 has two significant figures.
 (3) Zeros between two non-zero digits are significant. Thus, 2.005 has four significant figures.
-(4) Zeros at the end or right of a number are significant, provided they are on the right side of the decimal point. For example, 0.200 g has three significant figures. But, if otherwise, the terminal zeros are not significant if there is no decimal point. For example, 100 has only one significant figure, but 100 has three significant figures and 100.0 has four significant figures. Such numbers are better represented in scientific notation. We can express the number 100 as $1 \times 10^2$ for one significant figure, $1.0 \times 10^2$ for two significant figures and $1.00 \times 10^2$ for three significant figures.
+(4) Zeros at the end or right of a number are significant, provided they are on the right side of the decimal point. For example, 0.200 g has three significant figures. But, if otherwise, the terminal zeros are not significant if there is no decimal point. For example, 100 has only one significant figure, but 100 has three significant figures and 100.0 has four significant figures. Such numbers are better represented in scientific notation. We can express the number 100 as $1 \times 10^{2}$ for one significant figure, $1.0 \times 10^{2}$ for two significant figures and $1.00 \times 10^{2}$ for three significant figures.
 
 Reprint 2026-27
 
@@ -534,9 +534,7 @@ $$\left( \frac{1 \text{ m}}{100 \text{ cm}} \right)^3 \Rightarrow \frac{1 \text{
 
 Now 2 L = 2 × 1000 cm$^3$
 
-The above is multiplied by the unit factor
-
-$$2 \times 1000 \text{ cm}^3 \times \frac{1 \text{ m}^3}{10^6 \text{ cm}^3} = \frac{2 \text{ m}^3}{10^3} = 2 \times 10^{-3} \text{ m}^3$$
+The above is multiplied by the unit factor $2 \times 1000 \text{ cm}^3 \times \frac{1 \text{ m}^3}{10^6 \text{ cm}^3} = \frac{2 \text{ m}^3}{10^3} = 2 \times 10^{-3} \text{ m}^3$
 
 ## Example
 
@@ -554,7 +552,7 @@ $$\text{or } \frac{1 \text{ h}}{60 \text{ min}} = 1 = \frac{60 \text{ min}}{1 \t
 
 so, for converting 2 days to seconds,
 
-i.e., 2 days — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — —
+i.e., 2 days - - - - - = - - - - seconds
 
 The unit factors can be multiplied in series in one step only as follows:
 
@@ -900,9 +898,7 @@ CH₂Cl is, thus, the empirical formula of the above compound.
 
 ### Step 5. Writing molecular formula
 
-(a) Determine empirical formula mass by adding the atomic masses of various atoms present in the empirical formula.
-
-For CH₂Cl, empirical formula mass is 12.01 + (2 × 1.008) + 35.453 = 49.48 g
+(a) Determine empirical formula mass by adding the atomic masses of various atoms present in the empirical formula. For CH₂Cl, empirical formula mass is 12.01 + (2 × 1.008) + 35.453 = 49.48 g
 
 (b) Divide Molar mass by empirical formula mass
 
@@ -1032,85 +1028,84 @@ Reprint 2026-27
 
 CHEMISTRY
 
-### Problem 1.3
+# Problem 1.3
 
 Calculate the amount of water (g) produced by the combustion of 16 g of methane.
 
-#### Solution
+# Solution
 
 The balanced equation for the combustion of methane is :
 
-$$\text{CH}_4(\text{g}) + 2\text{O}_2(\text{g}) \rightarrow \text{CO}_2(\text{g}) + 2\text{H}_2\text{O}(\text{g})$$
+$$\mathrm{CH}_{4}(\mathrm{g}) + 2\mathrm{O}_{2}(\mathrm{g}) \rightarrow \mathrm{CO}_{2}(\mathrm{g}) + 2\mathrm{H}_{2}\mathrm{O}(\mathrm{g})$$
 
-(i) 16 g of $\text{CH}_4$ corresponds to one mole.
+(i) \(16\mathrm{g}\) of \(\mathrm{CH}_4\) corresponds to one mole.
+(ii) From the above equation, 1 mol of \(\mathrm{CH}_4(\mathrm{g})\) gives 2 mol of \(\mathrm{H}_2\mathrm{O}(\mathrm{g})\)
 
-(ii) From the above equation, 1 mol of $\text{CH}_4(\text{g})$ gives 2 mol of $\text{H}_2\text{O}(\text{g})$.
+$$\begin{array}{l} 2 \mathrm{~mol} \text { of water }\left(\mathrm{H}_{2} \mathrm{O}\right)=2 \times(2+16) \\ =2 \times 18=36 \mathrm{~g} \end{array}$$
 
-$$\begin{aligned} 2 \text{ mol of water } (\text{H}_2\text{O}) &= 2 \times (2+16) \\ &= 2 \times 18 = 36 \text{ g} \end{aligned}$$
+$$1 \mathrm{~mol} \mathrm{H}_{2} \mathrm{O}=18 \mathrm{~g} \mathrm{H}_{2} \mathrm{O} \Rightarrow \frac{18 \mathrm{~g} \mathrm{H}_{2} \mathrm{O}}{1 \mathrm{~mol} \mathrm{H}_{2} \mathrm{O}}=1$$
 
-$$1 \text{ mol } \text{H}_2\text{O} = 18 \text{ g } \text{H}_2\text{O} \Rightarrow \frac{18 \text{ g } \text{H}_2\text{O}}{1 \text{ mol } \text{H}_2\text{O}} = 1$$
+$$\begin{array}{l} \text { Hence, } 2 \mathrm{~mol} \mathrm{H}_{2} \mathrm{O} \times \frac{18 \mathrm{~g} \mathrm{H}_{2} \mathrm{O}}{1 \mathrm{~mol} \mathrm{H}_{2} \mathrm{O}} \\ =2 \times 18 \mathrm{~g} \mathrm{H}_{2} \mathrm{O}=36 \mathrm{~g} \mathrm{H}_{2} \mathrm{O} \end{array}$$
 
-$$\begin{aligned} \text{Hence, } 2 \text{ mol } \text{H}_2\text{O} \times \frac{18 \text{ g } \text{H}_2\text{O}}{1 \text{ mol } \text{H}_2\text{O}} \\ = 2 \times 18 \text{ g } \text{H}_2\text{O} = 36 \text{ g } \text{H}_2\text{O} \end{aligned}$$
+# Problem 1.4
 
-### Problem 1.4
+How many moles of methane are required to produce 22g CO₂ (g) after combustion?
 
-How many moles of methane are required to produce 22g $\text{CO}_2(\text{g})$ after combustion?
-
-#### Solution
+# Solution
 
 According to the chemical equation,
 
-$$\text{CH}_4(\text{g}) + 2\text{O}_2(\text{g}) \rightarrow \text{CO}_2(\text{g}) + 2\text{H}_2\text{O}(\text{g})$$
+$$\mathrm{CH}_{4}(\mathrm{g}) + 2\mathrm{O}_{2}(\mathrm{g}) \rightarrow \mathrm{CO}_{2}(\mathrm{g}) + 2\mathrm{H}_{2}\mathrm{O}(\mathrm{g})$$
 
-44g $\text{CO}_2(\text{g})$ is obtained from 16 g $\text{CH}_4(\text{g})$.
+44g CO₂ (g) is obtained from 16 g CH₄ (g).
 
-[∴ 1 mol $\text{CO}_2(\text{g})$ is obtained from 1 mol of $\text{CH}_4(\text{g})$]
+[∴ 1 mol CO₂(g) is obtained from 1 mol of CH₄(g)]
 
-Number of moles of $\text{CO}_2(\text{g})$
+Number of moles of CO₂ (g)
 
-$$\begin{aligned} &= 22 \text{ g } \text{CO}_2(\text{g}) \times \frac{1 \text{ mol } \text{CO}_2(\text{g})}{44 \text{ g } \text{CO}_2(\text{g})} \\ &= 0.5 \text{ mol } \text{CO}_2(\text{g}) \end{aligned}$$
+$$\begin{array}{l} =22 \mathrm{~g} \mathrm{CO}_{2}(\mathrm{g}) \times \frac{1 \mathrm{~mol} \mathrm{CO}_{2}(\mathrm{g})}{44 \mathrm{~g} \mathrm{CO}_{2}(\mathrm{g})} \\ =0.5 \mathrm{~mol} \mathrm{CO}_{2}(\mathrm{g}) \end{array}$$
 
-Hence, 0.5 mol $\text{CO}_2(\text{g})$ would be obtained from 0.5 mol $\text{CH}_4(\text{g})$ or 0.5 mol of $\text{CH}_4(\text{g})$ would be required to produce 22 g $\text{CO}_2(\text{g})$.
+Hence, 0.5 mol CO₂ (g) would be obtained from 0.5 mol CH₄ (g) or 0.5 mol of CH₄ (g) would be required to produce 22 g CO₂ (g).
 
-### Problem 1.5
+# Problem 1.5
 
-50.0 kg of $\text{N}_2(\text{g})$ and 10.0 kg of $\text{H}_2(\text{g})$ are mixed to produce $\text{NH}_3(\text{g})$. Calculate the amount of $\text{NH}_3(\text{g})$ formed. Identify
+50.0 kg of N₂ (g) and 10.0 kg of H₂ (g) are mixed to produce NH₃ (g). Calculate the amount of NH₃ (g) formed. Identify
 
-the limiting reagent in the production of $\text{NH}_3$ in this situation.
+the limiting reagent in the production of NH₃ in this situation.
 
-#### Solution
+# Solution
 
 A balanced equation for the above reaction is written as follows :
 
-$$\text{N}_2(\text{g}) + 3\text{H}_2(\text{g}) \rightleftharpoons 2 \text{ NH}_3(\text{g})$$
+$$\mathrm{N}_{2}(\mathrm{g})+3 \mathrm{H}_{2}(\mathrm{g}) \rightleftharpoons 2 \mathrm{NH}_{3}(\mathrm{g})$$
 
 Calculation of moles :
 
-Number of moles of $\text{N}_2$
+Number of moles of N₂
 
-$$\begin{aligned} &= 50.0 \text{ kg } \text{N}_2 \times \frac{1000 \text{ g } \text{N}_2}{1 \text{ kg } \text{N}_2} \times \frac{1 \text{ mol } \text{N}_2}{28.0 \text{ g } \text{N}_2} \\ &= 17.86 \times 10^2 \text{ mol} \end{aligned}$$
+$$\begin{array}{l} =50.0 \mathrm{~kg} \mathrm{N}_{2} \times \frac{1000 \mathrm{~g} \mathrm{N}_{2}}{1 \mathrm{~kg} \mathrm{N}_{2}} \times \frac{1 \mathrm{~mol} \mathrm{N}_{2}}{28.0 \mathrm{~g} \mathrm{N}_{2}} \\ =17.86 \times 10^{2} \mathrm{~mol} \end{array}$$
 
-Number of moles of $\text{H}_2$
+Number of moles of H₂
 
-$$\begin{aligned} &= 10.00 \text{ kg } \text{H}_2 \times \frac{1000 \text{ g } \text{H}_2}{1 \text{ kg } \text{H}_2} \times \frac{1 \text{ mol } \text{H}_2}{2.016 \text{ g } \text{H}_2} \\ &= 4.96 \times 10^3 \text{ mol} \end{aligned}$$
+$$\begin{array}{l} =10.00 \mathrm{~kg} \mathrm{H}_{2} \times \frac{1000 \mathrm{~g} \mathrm{H}_{2}}{1 \mathrm{~kg} \mathrm{H}_{2}} \times \frac{1 \mathrm{~mol} \mathrm{H}_{2}}{2.016 \mathrm{~g} \mathrm{H}_{2}} \\ =4.96 \times 10^{3} \mathrm{~mol} \end{array}$$
 
-According to the above equation, 1 mol $\text{N}_2(\text{g})$ requires 3 mol $\text{H}_2(\text{g})$, for the reaction. Hence, for $17.86 \times 10^2$ mol of $\text{N}_2$, the moles of $\text{H}_2(\text{g})$ required would be
+According to the above equation, 1 mol N₂ (g) requires 3 mol H₂ (g), for the reaction. Hence, for 17.86×10² mol of N₂, the moles of H₂ (g) required would be
 
-$$\begin{aligned} &17.86 \times 10^2 \text{ mol } \text{N}_2 \times \frac{3 \text{ mol } \text{H}_2(\text{g})}{1 \text{ mol } \text{N}_2(\text{g})} \\ &= 5.36 \times 10^3 \text{ mol } \text{H}_2 \end{aligned}$$
+$$\begin{array}{l} 17.86 \times 10^{2} \mathrm{~mol} \mathrm{N}_{2} \times \frac{3 \mathrm{~mol} \mathrm{H}_{2}(\mathrm{g})}{1 \mathrm{~mol} \mathrm{N}_{2}(\mathrm{g})} \\ =5.36 \times 10^{3} \mathrm{~mol} \mathrm{H}_{2} \end{array}$$
 
-But we have only $4.96 \times 10^3$ mol $\text{H}_2$. Hence, dihydrogen is the limiting reagent in this case. So, $\text{NH}_3(\text{g})$ would be formed only from that amount of available dihydrogen *i.e.*, $4.96 \times 10^3$ mol
+But we have only 4.96×10³ mol H₂. Hence, dihydrogen is the limiting reagent in this case. So, NH₃(g) would be formed only from that amount of available dihydrogen i.e., 4.96 × 10³ mol
 
-Since 3 mol $\text{H}_2(\text{g})$ gives 2 mol $\text{NH}_3(\text{g})$
+Since 3 mol H₂(g) gives 2 mol NH₃(g)
 
-$$\begin{aligned} &4.96 \times 10^3 \text{ mol } \text{H}_2(\text{g}) \times \frac{2 \text{ mol } \text{NH}_3(\text{g})}{3 \text{ mol } \text{H}_2(\text{g})} \\ &= 3.30 \times 10^3 \text{ mol } \text{NH}_3(\text{g}) \end{aligned}$$
+$$\begin{array}{l} 4.96 \times 10^{3} \mathrm{~mol} \mathrm{H}_{2}(\mathrm{g}) \times \frac{2 \mathrm{~mol} \mathrm{NH}_{3}(\mathrm{g})}{3 \mathrm{~mol} \mathrm{H}_{2}(\mathrm{g})} \\ =3.30 \times 10^{3} \mathrm{~mol} \mathrm{NH}_{3}(\mathrm{g}) \end{array}$$
 
-$3.30 \times 10^3$ mol $\text{NH}_3(\text{g})$ is obtained.
+3.30 × 10³ mol NH₃ (g) is obtained.
 
 If they are to be converted to grams, it is done as follows :
 
-$$1 \text{ mol } \text{NH}_3(\text{g}) = 17.0 \text{ g } \text{NH}_3(\text{g})$$
+$$1 \mathrm{~mol} \mathrm{NH}_{3}(\mathrm{g})=17.0 \mathrm{~g} \mathrm{NH}_{3}(\mathrm{g})$$
 
-$$3.30 \times 10^3 \text{ mol } \text{NH}_3(\text{g}) \times \frac{17.0 \text{ g } \text{NH}_3(\text{g})}{1 \text{ mol } \text{NH}_3(\text{g})}$$
+$$3.30 \times 10^{3} \mathrm{~mol} \mathrm{NH}_{3}(\mathrm{g}) \times \frac{17.0 \mathrm{~g} \mathrm{NH}_{3}(\mathrm{g})}{1 \mathrm{~mol} \mathrm{NH}_{3}(\mathrm{g})}$$
 
 Reprint 2026-27
 

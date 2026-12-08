@@ -280,7 +280,7 @@ and vein clearing, dwarfing and stunted growth.
 
 **Viroids** : In 1971, T.O. Diener discovered a new infectious agent that was smaller than viruses and caused potato spindle tuber disease. It was found to be a free RNA; it lacked the protein coat that is found in viruses, hence the name viroid. The RNA of the viroid was of low molecular weight.
 
-**Prions** : In modern medicine certain infectious neurological diseases were found to be transmitted by an agent consisting of abnormally folded protein. The agent was similar in size to viruses. These agents were called prions. The most notable diseases caused by prions are bovine spongiform encephalopathy (BSE) commonly called mad cow disease in cattle and its analogous variant Creutzfeldt–Jacob disease (CJD) in humans.
+**Prions** : In modern medicine certain infectious neurological diseases were found to be transmitted by an agent consisting of abnormally folded protein. The agent was similar in size to viruses. These agents were called prions. The most notable diseases caused by prions are bovine spongiform encephalopathy (BSE) commonly called mad cow disease in cattle and its analogous variant Creutzfeldt-Jacob disease (CJD) in humans.
 
 **Lichens** : Lichens are symbiotic associations i.e. mutually useful associations, between algae and fungi. The algal component is known as **phycobiont** and fungal component as **mycobiont**, which are autotrophic and heterotrophic, respectively. Algae prepare food for fungi and fungi provide shelter and absorb mineral nutrients and water for its partner. So close is their association that if one saw a lichen in nature one would never imagine that they had two different organisms within them. Lichens
 

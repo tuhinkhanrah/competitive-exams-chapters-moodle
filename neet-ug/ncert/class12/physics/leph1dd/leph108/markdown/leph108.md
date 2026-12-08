@@ -20,27 +20,23 @@ Physics
 
 James Clerk Maxwell (1831 - 1879) Born in Edinburgh, Scotland, was among the greatest physicists of the nineteenth century. He derived the thermal velocity distribution of molecules in a gas and was among the first to obtain reliable estimates of molecular parameters from measurable quantities like viscosity, etc. Maxwell's greatest achievement was the unification of the laws of electricity and magnetism (discovered by Coulomb, Oersted, Ampere and Faraday) into a consistent set of equations now called Maxwell's equations. From these he arrived at the most important conclusion that light is an electromagnetic wave. Interestingly, Maxwell did not agree with the idea (strongly suggested by the Faraday's laws of electrolysis) that electricity was particulate in nature.
 
-the speed of light( \( 3 \times 10^{8} \) m/s), obtained from optical measurements. This led to the remarkable conclusion that light is an electromagnetic wave. Maxwell's work thus unified the domain of electricity, magnetism and light. Hertz, in 1885, experimentally demonstrated the existence of electromagnetic waves. Its technological use by Marconi and others led in due course to the revolution in communication that we are witnessing today.
+the speed of light( 3 ×10⁸ m/s), obtained from optical measurements. This led to the remarkable conclusion that light is an electromagnetic wave. Maxwell's work thus unified the domain of electricity, magnetism and light. Hertz, in 1885, experimentally demonstrated the existence of electromagnetic waves. Its technological use by Marconi and others led in due course to the revolution in communication that we are witnessing today.
 
-In this chapter, we first discuss the need for displacement current and its consequences. Then we present a descriptive account of electromagnetic waves. The broad spectrum of electromagnetic waves, stretching from  \( \gamma \)  rays (wavelength  \( \sim10^{-12} \)  m) to long radio waves (wavelength  \( \sim10^{6} \)  m) is described.
+In this chapter, we first discuss the need for displacement current and its consequences. Then we present a descriptive account of electromagnetic waves. The broad spectrum of electromagnetic waves, stretching from γ rays (wavelength ~10⁻¹² m) to long radio waves (wavelength ~10⁶ m) is described.
 
-### 8.2 DISPLACEMENT CURRENT
+## 8.2 DISPLACEMENT CURRENT
 
 We have seen in Chapter 4 that an electrical current produces a magnetic field around it. Maxwell showed that for logical consistency, a changing electric field must also produce a magnetic field. This effect is of great importance because it explains the existence of radio waves, gamma rays and visible light, as well as all other forms of electromagnetic waves.
 
 To see how a changing electric field gives rise to a magnetic field, let us consider the process of charging of a capacitor and apply Ampere's circuital law given by (Chapter 4)
 
-\[
-\mathbf {j} \mathbf {B} \cdot \mathrm{d} \mathbf {l} = \mu_ {0} i (t) \tag {8.1}
-\]
+$$\oint \mathbf{B} \cdot d\mathbf{l} = \mu_0 i(t) \tag{8.1}$$
 
-to find magnetic field at a point outside the capacitor. Figure 8.1(a) shows a parallel plate capacitor C which is a part of circuit through which a time-dependent current  \( i(t) \)  flows. Let us find the magnetic field at a point such as P, in a region outside the parallel plate capacitor. For this, we consider a plane circular loop of radius r whose plane is perpendicular to the direction of the current-carrying wire, and which is centred symmetrically with respect to the wire [Fig. 8.1(a)]. From symmetry, the magnetic field is directed along the circumference of the circular loop and is the same in magnitude at all points on the loop so that if B is the magnitude of the field, the left side of Eq. (8.1) is  \( B(2\pi r) \) . So we have
+to find magnetic field at a point outside the capacitor. Figure 8.1(a) shows a parallel plate capacitor C which is a part of circuit through which a time-dependent current i(t) flows. Let us find the magnetic field at a point such as P, in a region outside the parallel plate capacitor. For this, we consider a plane circular loop of radius r whose plane is perpendicular to the direction of the current-carrying wire, and which is centred symmetrically with respect to the wire [Fig. 8.1(a)]. From symmetry, the magnetic field is directed along the circumference of the circular loop and is the same in magnitude at all points on the loop so that if B is the magnitude of the field, the left side of Eq. (8.1) is B(2πr). So we have
 
-\[
-B (2 \pi r) = \mu_ {0} i (t) \tag {8.2}
-\]
+$$B(2\pi r) = \mu_0 i(t) \tag{8.2}$$
 
-JAMES CLERK MAXWELL (1831-1879)
+JAMES CLERK MAXWELL (1831–1879)
 
 202
 
@@ -169,17 +165,23 @@ At around the same time, Guglielmo Marconi in Italy followed Hertz's work and su
 
 It can be shown from Maxwell's equations that electric and magnetic fields in an electromagnetic wave are perpendicular to each other, and to the direction of propagation. It appears reasonable, say from our discussion of the displacement current. Consider Fig. 8.2. The electric field inside the plates of the capacitor is directed perpendicular to the plates. The magnetic field this gives rise to via the displacement current is along the perimeter of a circle parallel to the capacitor plates. So B and E are perpendicular in this case. This is a general feature.
 
-In Fig. 8.3, we show a typical example of a plane electromagnetic wave propagating along the z direction (the fields are shown as a function of the z coordinate, at a given time t). The electric field $E_x$ is along the x-axis, and varies sinusoidally with z, at a given time. The magnetic field $B_y$ is along the y-axis, and again varies sinusoidally with z. The electric and magnetic fields $E_x$
+In Fig. 8.3, we show a typical example of a plane electromagnetic wave propagating along the z direction (the fields are shown as a function of the z coordinate, at a given time t). The electric field  \( E_{x} \)  is along the x-axis, and varies sinusoidally with z, at a given time. The magnetic field  \( B_{y} \)  is along the y-axis, and again varies sinusoidally with z. The electric and magnetic fields  \( E_{x} \)
 
-and $B_y$ are perpendicular to each other, and to the direction z of propagation. We can write $E_x$ and $B_y$ as follows:
+and  \( B_{y} \)  are perpendicular to each other, and to the direction z of propagation. We can write  \( E_{x} \)  and  \( B_{y} \)  as follows:
 
-$$E_x = E_0 \sin (kz - \omega t) \quad [8.7(a)]$$
+\[
+E _ {x} = E _ {0} \sin (k z - \omega t) \quad [ 8. 7 (\mathrm{a}) ]
+\]
 
-$$B_y = B_0 \sin (kz - \omega t) \quad [8.7(b)]$$
+\[
+B _ {y} = B _ {0} \sin (k z - \omega t) \quad [ 8. 7 (\mathrm{b}) ]
+\]
 
-Here k is related to the wave length $\lambda$ of the wave by the usual equation
+Here k is related to the wave length  \( \lambda \)  of the wave by the usual equation
 
-$$k = \frac{2\pi}{\lambda} \tag{8.8}$$
+\[
+k = \frac {2 \pi}{\lambda} \tag {8.8}
+\]
 
 206
 
@@ -243,7 +245,7 @@ To find the direction, we note that E is along y-direction and the wave propagat
 
 Example 8.2
 
-Example 8.2 The magnetic field in a plane electromagnetic wave is given by \( B_y = (2 \times 10^{-7}) \, \mathrm{T} \sin (0.5 \times 10^3 x + 1.5 \times 10^{14} t) \).
+Example 8.2 The magnetic field in a plane electromagnetic wave is given by \( \mathrm{B_y} = (2\times 10^{-7})\mathrm{T}\sin (0.5\times 10^{3}x + 1.5\times 10^{14}t) \).
 
 (a) What is the wavelength and frequency of the wave?
 (b) Write an expression for the electric field.
@@ -370,7 +372,9 @@ $$= B _ { 0 } \sin \left[ 2 \pi \left( \frac { z } { \lambda } - \nu t \right) \
 
 They are related by $E _ { 0 } / B _ { 0 } = c$.
 
-5. The speed $c$ of electromagnetic wave in vacuum is related to $\mu _ { 0 }$ and $\varepsilon _ { 0 }$ (the free space permeability and permittivity constants) as follows: $c = 1 / \sqrt { \mu _ { 0 } \varepsilon _ { 0 } }$. The value of $c$ equals the speed of light obtained from optical measurements.
+5. The speed $c$ of electromagnetic wave in vacuum is related to $\mu _ { 0 }$ and $\varepsilon _ { 0 }$ (the free space permeability and permittivity constants) as follows:
+
+$c = 1 / \sqrt { \mu _ { 0 } \varepsilon _ { 0 } }$. The value of $c$ equals the speed of light obtained from optical measurements.
 
 Light is an electromagnetic wave; $c$ is, therefore, also the speed of light. Electromagnetic waves other than light also have the same velocity $c$ in free space.
 

@@ -480,7 +480,7 @@ The name of such branched chain alkyl group is placed in parenthesis while namin
 
 5-(2,2-Dimethylpropyl)nonane
 
-**Cyclic Compounds:** A saturated monocyclic compound is named by prefixing '*cyclo*' to the corresponding straight chain alkane. If side chains are present, then the rules given above are applied. Names of some cyclic compounds are given below.
+**Cyclic Compounds:** A saturated monocyclic compound is named by prefixing 'cyclo' to the corresponding straight chain alkane. If side chains are present, then the rules given above are applied. Names of some cyclic compounds are given below.
 
 ![img-46.jpeg](img-46.jpeg)
 
@@ -791,7 +791,7 @@ Reprint 2026-27
 
 CHEMISTRY
 
-atoms. Each bond may be represented as $\mathrm{C}(sp^2)-\mathrm{H}(1s)$ sigma bond. The remaining carbon orbital is perpendicular to the molecular plane and contains no electrons. [Fig. 8.3(a)].
+atoms. Each bond may be represented as $\mathrm{C}(sp^2) - \mathrm{H}(1s)$ sigma bond. The remaining carbon orbital is perpendicular to the molecular plane and contains no electrons. [Fig. 8.3(a)].
 
 ![img-75.jpeg](img-75.jpeg)
 
@@ -800,10 +800,10 @@ Fig. 8.3(a) Shape of methyl carbocation
 The heterolytic cleavage can also give a species in which carbon gets the shared pair of electrons. For example, when group Z attached to the carbon leaves without
 
 $$
-\mathrm{CH_3} \longrightarrow \mathrm{Z} \longrightarrow \mathrm{H_3C:} + \mathrm{Z}^+
+\mathrm {C H} _ {3} \xrightarrow {\text {C H}} \mathrm {Z} \longrightarrow \mathrm {H} _ {3} \mathrm {C} ^ {-} + \mathrm {Z} ^ {+}
 $$
 
-electron pair, the methyl anion $\left(\mathrm{H_3C:}\right)$ is formed. Such a carbon species carrying a negative charge on carbon atom is called *carbanion*. Carbon in carbanion is generally $\mathrm{sp}^3$ hybridised and its structure is distorted tetrahedron as shown in Fig. 8.3(b).
+electron pair, the methyl anion $\left(\mathrm{H}_{3}\mathrm{C}^{-}\right)$ is formed. Such a carbon species carrying a negative charge on carbon atom is called *carbanion*. Carbon in carbanion is generally $\mathrm{sp}^3$ hybridised and its structure is distorted tetrahedron as shown in Fig. 8.3(b).
 
 ![img-76.jpeg](img-76.jpeg)
 
@@ -816,22 +816,13 @@ In **homolytic cleavage**, one of the electrons of the shared pair in a covalent
 curved arrow. Such cleavage results in the formation of neutral species (atom or group) which contains an unpaired electron. These species are called *free radicals*. Like carbocations and carbanions, free radicals are also very reactive. A homolytic cleavage can be shown as:
 
 $$
-\begin{array}{c}
-\mathrm{R} \xrightarrow{\mathrm{A}} \mathrm{X} \xrightarrow{\text{Heat or Light}} \mathrm{R} + \mathrm{X} \\
-\text{Alkyl} \\
-\text{free radical}
-\end{array}
+\begin{array}{c} \overleftarrow {\mathrm {R}} \xrightarrow {\text {Heat or Light}} \quad \dot {\mathrm {R}} \quad + \quad \dot {\mathrm {X}} \\ \text {Alkyl} \\ \text {free radical} \end{array}
 $$
 
 Alkyl radicals are classified as *primary*, *secondary*, or *tertiary*. Alkyl radical stability increases as we proceed from primary to tertiary:
 
 $$
-\begin{array}{c}
-\mathrm{C} \mathrm{H_3} < \mathrm{C} \mathrm{H_2CH_3} < \mathrm{C} \mathrm{H(CH_3)_2} < \mathrm{C} \mathrm{(CH_3)_3} \\
-\text{Methyl} \quad \text{Ethyl} \quad \text{Isopropyl} \quad \text{Tert-butyl} \\
-\text{free} \quad \text{free} \quad \text{free} \quad \text{free} \\
-\text{radical} \quad \text{radical} \quad \text{radical} \quad \text{radical}
-\end{array}
+\begin{array}{c c c c} \dot {\mathrm {C}} \mathrm {H} _ {3} <   \dot {\mathrm {C}} \mathrm {H} _ {2} \mathrm {C H} _ {3} <   \dot {\mathrm {C}} \mathrm {H} (\mathrm {C H} _ {3}) _ {2} <   \dot {\mathrm {C}} (\mathrm {C H} _ {3}) _ {1} \\ \text {Methyl} & \text {Ethyl} & \text {Isopropyl} & \text {Tert-butyl} \\ \text {free} & \text {free} & \text {free} & \text {free} \\ \text {radical} & \text {radical} & \text {radical} & \text {radical} \end{array}
 $$
 
 Organic reactions, which proceed by homolytic fission are called *free radical* or *homopolar* or *nonpolar* reactions.
@@ -840,7 +831,7 @@ Organic reactions, which proceed by homolytic fission are called *free radical* 
 
 Ions are generally not formed in the reactions of organic compounds. Molecules as such participate in the reaction. It is convenient to name one reagent as substrate and other as reagent. In general, a molecule whose carbon is involved in new bond formation is called substrate and the other one is called reagent. When carbon-carbon bond is formed, the choice of naming the reactants as substrate and reagent is arbitrary and depends on molecule under observation. Example:
 
-(i) $\mathrm{CH_2 = CH_2 + Br_2 \rightarrow BrCH_2 - CH_2Br}$ Substrate Reagent Product
+(i) $\mathrm{CH}_2 = \mathrm{CH}_2 + \mathrm{Br}_2 \rightarrow \mathrm{BrCH}_2 - \mathrm{CH}_2\mathrm{Br}$ Substrate Reagent Product
 
 ![img-77.jpeg](img-77.jpeg)
 
@@ -912,14 +903,14 @@ notation. It shows how changes in bonding occur due to electronic redistribution
 
 Presentation of shifting of electron pair is given below :
 
-(i) \(\triangle \widehat{\gamma} -\longleftrightarrow -\gamma =\) from \(\pi\) bond to adjacent bond position
-(ii) \(\widehat{\mathbb{Y}} -\longleftrightarrow -\ddot{\gamma} -\) from \(\pi\) bond to adjacent atom
-(iii) \(-\widehat{\ddot{\gamma}}\longleftrightarrow -\gamma =\) from atom to adjacent bond position
+(i) \(\triangle \bigvee \rightarrow -\gamma =\) from \(\pi\) bond to adjacent bond position
+(ii) \(\equiv \bigvee_{-} \longleftrightarrow -\dot{\gamma} -\) from \(\pi\) bond to adjacent atom
+(iii) \(-\dot{\gamma} \longleftrightarrow -\gamma =\) from atom to adjacent bond position
 
 Movement of single electron is indicated by a single barbed 'fish hooks' (i.e. half headed curved arrow). For example, in transfer of hydroxide ion giving ethanol and in the dissociation of chloromethane, the movement of electron using curved arrows can be depicted as follows:
 
 $$
-\begin{array}{l} \mathrm {H O} ^ {-} + \mathrm {C H} _ {3} ^ {-} - \mathrm {B r} ^ {-} \longrightarrow \mathrm {C H} _ {3} \mathrm {O H} +: \mathrm {B r} ^ {-} \\ \mathrm {C H} _ {3} ^ {-} \mathrm {C l} \longrightarrow \dot {\mathrm {C H}} _ {3} + \dot {\mathrm {C l}} \\ \end{array}
+\begin{array}{l} \mathrm {H O} _ {2} ^ {\cdot -} + \mathrm {C H} _ {3} ^ {\cdot -} \mathrm {B r} ^ {\cdot -} \longrightarrow \mathrm {C H} _ {3} \mathrm {O H} +: \mathrm {B r} ^ {\cdot -} \\ \mathrm {C H} _ {3} ^ {\cdot -} \mathrm {C l} \longrightarrow \dot {\mathrm {C H}} _ {3} + \dot {\mathrm {C l}} \\ \end{array}
 $$
 
 ## 8.7.4 Electron Displacement Effects in Covalent Bonds
@@ -1023,7 +1014,7 @@ Stability: $\mathrm{I} > \mathrm{II} > \mathrm{III}$
 Explain why the following two structures, I and II cannot be the major contributors to the real structure of $\mathrm{CH}_3\mathrm{COOCH}_3$.
 
 $$
-\begin{array}{c} \text {I} \\ \text {I} \end{array} \begin{array}{c} \text {O}: \\ \text {O} - \text {O} - \text {C H} _ {3} \\ \text {I} \end{array} \longleftrightarrow \begin{array}{c} \text {O}: \\ \text {O} - \text {O} - \text {C H} _ {3} \\ \text {I} \end{array}
+\begin{array}{c} \text {O}: \\ \text {C H} _ {3} - \text {C} - \text {O} - \text {C H} _ {3} \\ \text {I} \end{array} \longleftrightarrow \begin{array}{c} \text {O}: \\ \text {C H} _ {3} - \text {C} = \text {O} - \text {C H} _ {3} \\ \text {I I} \end{array}
 $$
 
 # Solution
@@ -1071,7 +1062,7 @@ $$
 \text{(attacking reagent)} \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \text{H}
 $$
 
-(ii) Negative Electromeric Effect (-E effect) In this effect the $\pi$ - electrons of the multiple bond are transferred to that atom to which the attacking reagent does not get attached. For example:
+(ii) Negative Electromeric Effect (-E effect) In this effect the $\pi$-electrons of the multiple bond are transferred to that atom to which the attacking reagent does not get attached. For example:
 
 $$
 >\mathrm{C}=\widehat{\mathrm{C}}<+\overline{\mathrm{CN}} \longrightarrow >\mathrm{C}-\overline{\mathrm{C}}< \\
@@ -1300,7 +1291,9 @@ Fig.8.11 Column chromatography. Different stages of separation of components of 
 
 The glass plate is then placed in a closed jar containing the eluant (Fig. 8.12a). As the eluant rises up the plate, the components of the mixture move up along with the eluant to different distances depending on their degree of adsorption and separation takes place. The relative adsorption of each component of the mixture is expressed in terms of its **retardation factor** i.e. **R**$_{f}$ **value** (Fig.8.12 b).
 
-$R_{f} =$ Distance moved by the substance from base line (x) Distance moved by the solvent from base line (y)
+$R_{f} =$ Distance moved by the substance from base line (x)
+
+Distance moved by the solvent from base line (y)
 
 ![img-92.jpeg](img-92.jpeg)
 
@@ -1635,7 +1628,7 @@ $$
 \text{Percentage of nitrogen} = \frac{14 \times 20 \times 100}{1000 \times 0.5} = 56.0\%
 $$
 
-## 8.10.3 Halogens
+### 8.10.3 Halogens
 
 **Carius method:** A known mass of an organic compound is heated with fuming nitric acid in the presence of silver nitrate contained in a hard glass tube known as Carius tube, (Fig.8.17)
 
@@ -1665,11 +1658,11 @@ $$
 = \frac{\text{atomic mass of X} \times \text{m}_1\text{g}}{\text{molecular mass of AgX}}
 $$
 
-## Problem 8.23
+### Problem 8.23
 
 In Carius method of estimation of halogen, 0.15 g of an organic compound gave 0.12 g of AgBr. Find out the percentage of bromine in the compound.
 
-## Solution
+### Solution
 
 Molar mass of AgBr = 108 + 80 = 188 g mol⁻¹
 
@@ -1681,7 +1674,7 @@ $$
 \text{Percentage of bromine} = \frac{80 \times 0.12 \times 100}{188 \times 0.15} = 34.04\%
 $$
 
-## 8.10.4 Sulphur
+### 8.10.4 Sulphur
 
 A known mass of an organic compound is heated in a Carius tube with sodium peroxide or fuming nitric acid. Sulphur present in the compound is oxidised to sulphuric acid. It is precipitated as barium sulphate by adding excess of barium chloride solution in water. The precipitate is filtered, washed, dried and weighed. The percentage of sulphur can be calculated from the mass of barium sulphate.
 
@@ -1699,7 +1692,7 @@ m₁ g BaSO₄ contains $\frac{32 \times m_1}{233}$ g sulphur
 
 Percentage of sulphur = $\frac{32 \times m_1 \times 100}{233 \times m}$
 
-## Problem 8.24
+### Problem 8.24
 
 In sulphur estimation, 0.157 g of an organic compound gave 0.4813 g of
 
@@ -1749,12 +1742,12 @@ The percentage of oxygen in an organic compound is usually found by difference b
 
 percentage composition (100) and the sum of the percentages of all other elements. However, oxygen can also be estimated directly as follows:
 
-A definite mass of an organic compound is decomposed by heating in a stream of nitrogen gas. The mixture of gaseous products containing oxygen is passed over red-hot coke when all the oxygen is converted to carbon monoxide. This mixture is passed through warm iodine pentoxide $(\mathrm{I}_{2} \mathrm{O}_{5})$ when carbon monoxide is oxidised to carbon dioxide producing iodine.
+A definite mass of an organic compound is decomposed by heating in a stream of nitrogen gas. The mixture of gaseous products containing oxygen is passed over red-hot coke when all the oxygen is converted to carbon monoxide. This mixture is passed through warm iodine pentoxide $\left(\mathrm{I}_{2} \mathrm{O}_{5}\right)$ when carbon monoxide is oxidised to carbon dioxide producing iodine.
 
-Compound $\xrightarrow{\text {heat}} \mathrm{O}_{2} +$ other gaseous products
+Compound $\xrightarrow{\text { heat }} \mathrm{O}_{2} +$ other gaseous products
 
 $$
-2 \mathrm{C} + \mathrm{O}_{2} \xrightarrow{1373 \mathrm{~K}} 2 \mathrm{CO} \times 5 \quad \text {(A)}
+2 \mathrm{C} + \mathrm{O}_{2} \xrightarrow{1373 \mathrm{~K}} 2 \mathrm{CO} \right] \times 5 \quad \text {(A)}
 $$
 
 $$
@@ -1785,7 +1778,7 @@ ORGANIC CHEMISTRY - SOME BASIC PRINCIPLES AND TECHNIQUES
 
 # SUMMARY
 
-In this unit, we have learnt some basic concepts in structure and reactivity of organic compounds, which are formed due to covalent bonding. The nature of the covalent bonding in organic compounds can be described in terms of **orbitals hybridisation** concept, according to which carbon can have $sp^3$, $sp^2$ and $sp$ hybridised orbitals. The $sp^3$, $sp^2$ and $sp$ hybridised carbons are found in compounds like methane, ethene and ethyne respectively. The tetrahedral shape of methane, planar shape of ethene and linear shape of ethyne can be understood on the basis of this concept. A $sp^3$ hybrid orbital can overlap with 1s orbital of hydrogen to give a carbon - hydrogen (C-H) single bond (sigma, $\sigma$ bond). Overlap of a $sp^2$ orbital of one carbon with $sp^2$ orbital of another results in the formation of a carbon-carbon $\sigma$ bond. The unhybridised $p$ orbitals on two adjacent carbons can undergo lateral (side-by-side) overlap to give a pi ($\pi$) bond. Organic compounds can be represented by various structural formulas. The three dimensional representation of organic compounds on paper can be drawn by **wedge** and **dash** formula.
+In this unit, we have learnt some basic concepts in structure and reactivity of organic compounds, which are formed due to covalent bonding. The nature of the covalent bonding in organic compounds can be described in terms of **orbitals hybridisation** concept, according to which carbon can have $sp^3$, $sp^2$ and $sp$ hybridised orbitals. The $sp^3$, $sp^2$ and $sp$ hybridised carbons are found in compounds like methane, ethene and ethyne respectively. The tetrahedral shape of methane, planar shape of ethene and linear shape of ethyne can be understood on the basis of this concept. A $sp^3$ hybrid orbital can overlap with 1s orbital of hydrogen to give a carbon - hydrogen (C–H) single bond (sigma, $\sigma$ bond). Overlap of a $sp^2$ orbital of one carbon with $sp^2$ orbital of another results in the formation of a carbon–carbon $\sigma$ bond. The unhybridised $p$ orbitals on two adjacent carbons can undergo lateral (side-by-side) overlap to give a pi ($\pi$) bond. Organic compounds can be represented by various structural formulas. The three dimensional representation of organic compounds on paper can be drawn by **wedge** and **dash** formula.
 
 Organic compounds can be classified on the basis of their structure or the functional groups they contain. A **functional group** is an atom or group of atoms bonded together in a unique fashion and which determines the physical and chemical properties of the compounds. The naming of the organic compounds is carried out by following a set of rules laid down by the International Union of Pure and Applied Chemistry (**IUPAC**). In IUPAC nomenclature, the names are correlated with the structure in such a way that the reader can deduce the structure from the name.
 
@@ -1861,7 +1854,7 @@ ORGANIC CHEMISTRY - SOME BASIC PRINCIPLES AND TECHNIQUES
 
 (a) \(\mathrm{CH}_3\mathrm{CH}_2\mathrm{Br} + \mathrm{HS}^-\rightarrow \mathrm{CH}_3\mathrm{CH}_2\mathrm{SH} + \mathrm{Br}^-\)
 (b) \((\mathrm{CH}_3)_2\mathrm{C} = \mathrm{CH}_2 + \mathrm{HCl} \rightarrow (\mathrm{CH}_3)_2\mathrm{ClC} - \mathrm{CH}_3\)
-(c) \(\mathrm{CH}_3\mathrm{CH}_2\mathrm{Br} + \mathrm{HO}^-\rightarrow \mathrm{CH}_2 = \mathrm{CH}_2 + \mathrm{H}_2\mathrm{O} + \mathrm{Br}^-\)
+(c) \(\mathrm{CH}_3\mathrm{CH}_2\mathrm{Br} + \mathrm{HO}^- \rightarrow \mathrm{CH}_2 = \mathrm{CH}_2 + \mathrm{H}_2\mathrm{O} + \mathrm{Br}^-\)
 (d) \((\mathrm{CH}_3)_3\mathrm{C}-\mathrm{CH}_2\mathrm{OH} + \mathrm{HBr} \rightarrow (\mathrm{CH}_3)_2\mathrm{CBrCH}_2\mathrm{CH}_2\mathrm{CH}_3 + \mathrm{H}_2\mathrm{O}\)
 
 8.15 What is the relationship between the members of following pairs of structures? Are they structural or geometrical isomers or resonance contributors?
@@ -1870,7 +1863,13 @@ ORGANIC CHEMISTRY - SOME BASIC PRINCIPLES AND TECHNIQUES
 
 8.16 For the following bond cleavages, use curved-arrows to show the electron flow and classify each as homolysis or heterolysis. Identify reactive intermediate produced as free radical, carbocation and carbanion.
 
-![img-109.jpeg](img-109.jpeg)
+(a) $\mathrm{CH}_3\mathrm{O} - \mathrm{OCH}_3 \rightarrow \mathrm{CH}_3\dot{\mathrm{O}} + \dot{\mathrm{O}}\mathrm{CH}_3$
+
+(b) $\mathrm{>=O} + \mathrm{^-OH} \longrightarrow \mathrm{>=O} + \mathrm{H_2O}$
+
+(c) $\mathrm{Br} \longrightarrow \mathrm{Br}^-$
+
+(d) $\mathrm{E}^+ \longrightarrow \mathrm{E}^+\mathrm{E}$
 
 8.17 Explain the terms Inductive and Electromeric effects. Which electron displacement effect explains the following correct orders of acidity of the carboxylic acids?
 
@@ -1891,21 +1890,36 @@ Reprint 2026-27
 CHEMISTRY
 
 8.21 Discuss the chemistry of Lassaigne's test.
+
 8.22 Differentiate between the principle of estimation of nitrogen in an organic compound by (i) Dumas method and (ii) Kjeldahl's method.
+
 8.23 Discuss the principle of estimation of halogens, sulphur and phosphorus present in an organic compound.
+
 8.24 Explain the principle of paper chromatography.
+
 8.25 Why is nitric acid added to sodium extract before adding silver nitrate for testing halogens?
+
 8.26 Explain the reason for the fusion of an organic compound with metallic sodium for testing nitrogen, sulphur and halogens.
+
 8.27 Name a suitable technique of separation of the components from a mixture of calcium sulphate and camphor.
+
 8.28 Explain, why an organic liquid vaporises at a temperature below its boiling point in its steam distillation?
-8.29 Will \(\mathrm{CCl}_4\) give white precipitate of AgCl on heating it with silver nitrate? Give reason for your answer.
+
+8.29 Will $\mathrm{CCl}_4$ give white precipitate of $\mathrm{AgCl}$ on heating it with silver nitrate? Give reason for your answer.
+
 8.30 Why is a solution of potassium hydroxide used to absorb carbon dioxide evolved during the estimation of carbon present in an organic compound?
+
 8.31 Why is it necessary to use acetic acid and not sulphuric acid for acidification of sodium extract for testing sulphur by lead acetate test?
-8.32 An organic compound contains \(69\%\) carbon and \(4.8\%\) hydrogen, the remainder being oxygen. Calculate the masses of carbon dioxide and water produced when \(0.20\mathrm{g}\) of this substance is subjected to complete combustion.
-8.33 A sample of \(0.50\mathrm{g}\) of an organic compound was treated according to Kjeldahl's method. The ammonia evolved was absorbed in \(50~\mathrm{ml}\) of \(0.5\mathrm{M}\) \(\mathrm{H}_2\mathrm{SO}_4\). The residual acid required \(60~\mathrm{mL}\) of \(0.5\mathrm{M}\) solution of NaOH for neutralisation. Find the percentage composition of nitrogen in the compound.
-8.34 \(0.3780\mathrm{g}\) of an organic chloro compound gave \(0.5740\mathrm{g}\) of silver chloride in Carius estimation. Calculate the percentage of chlorine present in the compound.
-8.35 In the estimation of sulphur by Carius method, \(0.468\mathrm{g}\) of an organic sulphur compound afforded \(0.668\mathrm{g}\) of barium sulphate. Find out the percentage of sulphur in the given compound.
-8.36 In the organic compound \(\mathrm{CH}_3 = \mathrm{CH} - \mathrm{CH}_2 - \mathrm{CH}_2 - \mathrm{C} = \mathrm{CH}\), the pair of hydridised orbitals involved in the formation of: \(\mathrm{C}_2 - \mathrm{C}_3\) bond is:
+
+8.32 An organic compound contains $69\%$ carbon and $4.8\%$ hydrogen, the remainder being oxygen. Calculate the masses of carbon dioxide and water produced when $0.20\mathrm{g}$ of this substance is subjected to complete combustion.
+
+8.33 A sample of $0.50\mathrm{g}$ of an organic compound was treated according to Kjeldahl's method. The ammonia evolved was absorbed in $50~\mathrm{ml}$ of $0.5\mathrm{M}$ $\mathrm{H}_2\mathrm{SO}_4$. The residual acid required $60~\mathrm{mL}$ of $0.5\mathrm{M}$ solution of NaOH for neutralisation. Find the percentage composition of nitrogen in the compound.
+
+8.34 $0.3780\mathrm{g}$ of an organic chloro compound gave $0.5740\mathrm{g}$ of silver chloride in Carius estimation. Calculate the percentage of chlorine present in the compound.
+
+8.35 In the estimation of sulphur by Carius method, $0.468\mathrm{g}$ of an organic sulphur compound afforded $0.668\mathrm{g}$ of barium sulphate. Find out the percentage of sulphur in the given compound.
+
+8.36 In the organic compound $\mathrm{CH}_3 = \mathrm{CH} - \mathrm{CH}_2 - \mathrm{CH}_2 - \mathrm{C} = \mathrm{CH}$, the pair of hydridised orbitals involved in the formation of: $\mathrm{C}_2 - \mathrm{C}_3$ bond is:
 
 (a) $sp - sp^2$ (b) $sp - sp^3$ (c) $sp^2 - sp^3$ (d) $sp^3 - sp^3$
 

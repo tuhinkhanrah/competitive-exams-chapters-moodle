@@ -57,7 +57,7 @@ Table 1.1 SI Base Quantities and Units*
 |  Electric current | ampere | A | The ampere is the SI unit of electric current. It is defined by taking the fixed numerical value of the elementary charge e to be 1.602176634×10^{19} when expressed in the unit C, which is equal to A s, where the second is defined in terms of Δv_{ca}.  |
 |  Thermodynamic Temperature | kelvin | K | The kelvin, symbol K, is the SI unit of thermodynamic temperature. It is defined by taking the fixed numerical value of the Boltzmann constant k to be 1.380649×10^{-23} when expressed in the unit J K^{-1}, which is equal to kg m^{2} s^{-2} k^{-1}, where the kilogram, metre and second are defined in terms of h, c and Δv_{ca}.  |
 |  Amount of substance | mole | mol | The mole is the SI unit of amount of substance. One mole contains exactly 6.02214076×10^{23} elementary entities. This number is the fixed numerical value of the Avogadro constant, N_{A}, when expressed in the unit mol^{-1} and is called the Avogadro number. The amount of substance, symbol n, of a system is a measure of the number of specified elementary entities. An elementary entity may be an atom, a molecule, an ion, an electron, any other particle or specified group of particles.  |
-|  Luminous intensity | candela | cd | The candela is the SI unit of luminous intensity in given direction. It is defined by taking the fixed numerical value of the luminous efficacy of monochromatic radiation of frequency 540×10^{12} Hz, K_{cd}, to be 683 when expressed in the unit lm W^{-1}, which is equal to cd sr W^{-1}, or cd sr kg^{-1}m^{-2}s^{-1}, where the kilogram, metre and second are defined in terms of h, c and Δv_{ca}.  |
+|  Luminous intensity | candela | cd | The candela is the SI unit of luminous intensity in given direction. It is defined by taking the fixed numerical value of the luminous efficacy of monochromatic radiation of frequency 540×10^{12} Hz, K_{cd}, to be 683 when expressed in the unit lm W^{-1}, which is equal to cd sr W^{-1}, or cd sr kg^{-1}m^{-2}s^{3}, where the kilogram, metre and second are defined in terms of h, c and Δv_{ca}.  |
 
 * The values mentioned here need not be remembered or asked in a test. They are given here only to indicate the extent of accuracy to which they are measured. With progress in technology, the measuring techniques get improved leading to measurements with greater precision. The definitions of base units are revised to keep up with this progress.
 
@@ -372,7 +372,7 @@ As each term on the right hand side of this equation has the same dimension, nam
 
 It may be noted that a test of consistency of dimensions tells us no more and no less than a test of consistency of units, but has the advantage that we need not commit ourselves to a particular choice of units, and we need not worry about conversions among multiples and sub-multiples of the units. It may be borne in mind that if an equation fails this consistency test, it is proved wrong, but if it passes, it is not proved right. Thus, a dimensionally correct equation need not be actually an exact (correct) equation, but a dimensionally wrong (incorrect) or inconsistent equation must be wrong.
 
-#### Example 1.3 Let us consider an equation
+##### Example 1.3 Let us consider an equation
 
 \[
 \frac {1}{2} m v ^ {2} = m g h
@@ -402,7 +402,7 @@ $$\begin{array}{l} [\mathrm{M}][\mathrm{L} \mathrm{T}^{-2}] [\mathrm{L}] = [\mat
 
 The dimensions of LHS and RHS are the same and hence the equation is dimensionally correct.
 
-Example 1.4 The SI unit of energy is $J = \text{kg m}^2\text{s}^{-2}$; that of speed $v$ is $\text{m s}^{-1}$ and of acceleration $a$ is $\text{m s}^{-2}$. Which of the formulae for kinetic energy ($K$) given below can you rule out on the basis of dimensional arguments ($m$ stands for the mass of the body):
+Example 1.4 The SI unit of energy is $J = \text{kg m}^2 \text{s}^{-2}$; that of speed $v$ is $\text{m s}^{-1}$ and of acceleration $a$ is $\text{m s}^{-2}$. Which of the formulae for kinetic energy ($K$) given below can you rule out on the basis of dimensional arguments ($m$ stands for the mass of the body):
 
 - (a) $K = m^2 v^3$
 - (b) $K = (1/2)mv^2$
@@ -472,14 +472,14 @@ PHYSICS
 
 Note : In stating numerical answers, take care of significant figures.
 
-# 1.1 Fill in the blanks
+1.1 Fill in the blanks
 
 (a) The volume of a cube of side 1 cm is equal to ...m³
 (b) The surface area of a solid cylinder of radius 2.0 cm and height 10.0 cm is equal to ...(mm)²
 (c) A vehicle moving with a speed of 18 km h⁻¹ covers...m in 1 s
 (d) The relative density of lead is 11.3. Its density is ...g cm⁻³ or ...kg m⁻³.
 
-# 1.2 Fill in the blanks by suitable conversion of units
+1.2 Fill in the blanks by suitable conversion of units
 
 (a) 1 kg m² s⁻² = ...g cm² s⁻²
 (b) 1 m = ... ly

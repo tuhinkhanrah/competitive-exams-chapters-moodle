@@ -13,17 +13,19 @@ After studying this Unit, you will be able to
 - understand the general characteristics of the $d$- and $f$-block elements and the general horizontal and group trends in them;
 - describe the properties of the $f$-block elements and give a comparative account of the lanthanoids and actinoids with respect to their electronic configurations, oxidation states and chemical behaviour.
 
-# Unit 4
+Unit
 
-## The $d$- and $f$-Block Elements
+4
+
+## The $d$- and $f$- Block Elements
 
 Iron, copper, silver and gold are among the transition elements that have played important roles in the development of human civilisation. The inner transition elements such as Th, Pa and U are proving excellent sources of nuclear energy in modern times.
 
-The $d$-block of the periodic table contains the elements of the groups 3-12 in which the $d$ orbitals are progressively filled in each of the four long periods. The $f$-block consists of elements in which 4 $f$ and 5 $f$ orbitals are progressively filled. They are placed in a separate panel at the bottom of the periodic table. The names *transition metals* and *inner transition metals* are often used to refer to the elements of $d$- and $f$-blocks respectively.
+The $d$-block of the periodic table contains the elements of the groups 3-12 in which the $d$ orbitals are progressively filled in each of the four long periods. The $f$-block consists of elements in which $4f$ and $5f$ orbitals are progressively filled. They are placed in a separate panel at the bottom of the periodic table. The names *transition metals* and *inner transition metals* are often used to refer to the elements of $d$- and $f$-blocks respectively.
 
-There are mainly four series of the transition metals, 3$d$ series (Sc to Zn), 4$d$ series (Y to Cd), 5$d$ series (La and Hf to Hg) and 6$d$ series which has Ac and elements from Rf to Cn. The two series of the inner transition metals; 4$f$ (Ce to Lu) and 5$f$ (Th to Lr) are known as *lanthanoids* and *actinoids* respectively.
+There are mainly four series of the transition metals, $3d$ series (Sc to Zn), $4d$ series (Y to Cd), $5d$ series (La and Hf to Hg) and $6d$ series which has Ac and elements from Rf to Cn. The two series of the inner transition metals; $4f$ (Ce to Lu) and $5f$ (Th to Lr) are known as *lanthanoids* and *actinoids* respectively.
 
-Originally the name transition metals was derived from the fact that their chemical properties were transitional between those of $s$ and $p$-block elements. Now according to IUPAC, transition metals are defined as metals which have incomplete $d$ subshell either in neutral atom or in their ions. Zinc, cadmium and mercury of group 12 have full $d^{10}$ configuration in their ground state as well as in their common oxidation states and hence, are not regarded as transition metals. However, being the end members of the 3$d$, 4$d$ and 5$d$ transition series, respectively, their chemistry is studied along with the chemistry of the transition metals.
+Originally the name transition metals was derived from the fact that their chemical properties were transitional between those of $s$ and $p$-block elements. Now according to IUPAC, transition metals are defined as metals which have incomplete $d$ subshell either in neutral atom or in their ions. Zinc, cadmium and mercury of group 12 have full $d^{10}$ configuration in their ground state as well as in their common oxidation states and hence, are not regarded as transition metals. However, being the end members of the $3d$, $4d$ and $5d$ transition series, respectively, their chemistry is studied along with the chemistry of the transition metals.
 
 The presence of partly filled $d$ or $f$ orbitals in their atoms makes transition elements different from that of
 
@@ -102,13 +104,13 @@ Solution
 
 Reprint 2026-27
 
-# Intext Question
+# *Intext Question*
 
-4.1 Silver atom has completely filled $d$ orbitals $(4d^{10})$ in its ground state. How can you say that it is a transition element?
+4.1 Silver atom has completely filled $d$ orbitals ($4d^{10}$) in its ground state. How can you say that it is a transition element?
 
 We will discuss the properties of elements of first transition series only in the following sections.
 
-## 4.3 General Properties of the Transition Elements (d-Block)
+## 4.3 *General Properties of the Transition Elements (d-Block)*
 
 ### 4.3.1 Physical Properties
 
@@ -170,7 +172,7 @@ Table 4.2: Electronic Configurations and some other Properties of the First Seri
 |  Atomic number |   | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30  |
 |  Electronic configuration |   |  |  |  |  |  |  |  |  |  |   |
 |   | M | 3d^{1}4s^{2} | 3d^{2}4s^{2} | 3d^{3}4s^{3} | 3d^{4}4s^{1} | 3d^{5}4s^{2} | 3d^{6}4s^{3} | 3d^{7}4s^{2} | 3d^{8}4s^{2} | 3d^{10}4s^{1} | 3d^{10}4s^{2}  |
-|   | M^{+} | 3d^{1}4s^{1} | 3d^{2}4s^{1} | 3d^{3}4s^{1} | 3d^{5} | 3d^{6}4s^{1} | 3d^{6}4s^{1} | 3d^{7}4s^{1} | 3d^{8}4s^{1} | 3d^{10} | 3d^{10}4s^{1}  |
+|   | M^{*} | 3d^{1}4s^{1} | 3d^{2}4s^{1} | 3d^{3}4s^{1} | 3d^{5} | 3d^{6}4s^{1} | 3d^{6}4s^{1} | 3d^{7}4s^{1} | 3d^{8}4s^{1} | 3d^{10} | 3d^{10}4s^{1}  |
 |   | M^{2+} | 3d^{1} | 3d^{2} | 3d^{3} | 3d^{4} | 3d^{5} | 3d^{6} | 3d^{7} | 3d^{8} | 3d^{9} | 3d^{10}  |
 |   | M^{3+} | [Ar] | 3d^{1} | 3d^{2} | 3d^{3} | 3d^{4} | 3d^{5} | 3d^{6} | 3d^{7} | - | -  |
 |  Enthalpy of atomisation, $\Delta_{\mathrm{e}}H^{\circ}/\mathrm{kJ}\ \mathrm{mol}^{-1}$ |   | 326 | 473 | 515 | 397 | 281 | 416 | 425 | 430 | 339 | 126  |
@@ -290,7 +292,7 @@ Why is  \( Cr^{2+} \)  reducing and  \( Mn^{3+} \)  oxidising when both have  \(
 
 Intext Question
 
-4.4 The \( E^{\circ}(\mathbf{M}^{2*}/\mathbf{M}) \) value for copper is positive (+0.34V). What is possible reason for this? (Hint: consider its high \( \Delta_{\alpha}H^{\circ} \) and low \( \Delta_{\mathrm{hyd}}H^{\circ} \))
+4.4 The \(E^{\circ}(\mathbf{M}^{2*}/\mathbf{M})\) value for copper is positive (+0.34V). What is possible reason for this? (Hint: consider its high \(\Delta_{\mathrm{a}}H^{\circ}\) and low \(\Delta_{\mathrm{hyd}}H^{\circ}\))
 
 Chemistry 98
 
@@ -333,7 +335,7 @@ Table 4.5: Formulas of Halides of 3d Metals
 |  + 2 | \( TiX_2^{III} \) | \( VX_2 \) | \( CrX_2 \) | \( MnX_2 \) | \( FeX_2 \) | \( CoX_2 \) | \( NiX_2 \) | \( CuX_2^{II} \) \( ZnX_2 \)  |
 |  + 1 |  |  |  |  |  |  |  | \( CuX^{III} \)  |
 
-Key: \(X = F \to I\); \(X^{I} = F \to Br\); \(X^{II} = F\). CI: \(X^{III} = CI \to I\)
+Key: \(X = F \to I\); \(X^{I} = F \to Br\); \(X^{II} = F\). CI; \(X^{III} = CI \to I\)
 
 99. The d- and f- Block Elements
 
@@ -492,7 +494,7 @@ Table 4.8: Colours of Some of the First Row (aquated) Transition Metal Ions
 | --- | --- | --- |
 |  3d⁰ | Sc³⁺ | colourless  |
 |  3d⁰ | Ti⁴⁺ | colourless  |
-|  3d¹ | Ti³⁺ | purple  |
+|  3d¹ | Tl³⁺ | purple  |
 |  3d¹ | V⁴⁺ | blue  |
 |  3d² | V³⁺ | green  |
 |  3d³ | V²⁺ | violet  |
@@ -533,10 +535,10 @@ $$2 \mathrm{Fe}^{2+} + \mathrm{S}_{2} \mathrm{O}_{8}^{2-} \rightarrow 2 \mathrm{
 
 Interstitial compounds are those which are formed when small atoms like H, C or N are trapped inside the crystal lattices of metals. They are usually non stoichiometric and are neither typically ionic nor covalent, for example, TiC, Mn₄N, Fe₃H, VH₀.₅₆ and TiH₁.₇, etc. The formulas quoted do not, of course, correspond to any normal oxidation state of the metal. Because of the nature of their composition, these compounds are referred to as interstitial compounds. The principal physical and chemical characteristics of these compounds are as follows:
 
-- (i) They have high melting points, higher than those of pure metals.
-- (ii) They are very hard, some borides approach diamond in hardness.
-- (iii) They retain metallic conductivity.
-- (iv) They are chemically inert.
+(i) They have high melting points, higher than those of pure metals.
+(ii) They are very hard, some borides approach diamond in hardness.
+(iii) They retain metallic conductivity.
+(iv) They are chemically inert.
 
 ### 4.3.14 Alloy Formation
 
@@ -781,7 +783,7 @@ The cumulative effect of the contraction of the lanthanoid series, known as lant
 
 #### 4.5.3 Oxidation States
 
-In the lanthanoids, La(II) and Ln(III) compounds are predominant species. However, occasionally +2 and +4 ions in solution or in solid compounds are also obtained. This irregularity (as in ionisation enthalpies) arises mainly from the extra stability of empty, half-filled or filled f subshell. Thus, the formation of  \( Ce^{IV} \)  is favoured by its noble gas configuration, but it is a strong oxidant reverting to the common +3 state. The  \( E^{0} \)  value for  \( Ce^{4+}/Ce^{3+} \)  is +1.74 V which suggests that it can oxidise water. However, the reaction rate is very slow and hence  \( Ce(IV) \)  is a good analytical reagent. Pr, Nd, Tb and Dy also exhibit +4 state but only in oxides,  \( MO_{2} \) .  \( Eu^{2+} \)  is formed by losing the two s electrons and its  \( f^{7} \)  configuration accounts for the formation of this ion. However,  \( Eu^{2+} \)  is a strong reducing agent changing to the common +3 state. Similarly  \( Yb^{2+} \)  which has  \( f^{14} \)  configuration is a reductant.  \( Tb^{IV} \)  has half-filled f-orbitals and is an oxidant. The behaviour of samarium is very much like europium, exhibiting both +2 and +3 oxidation states.
+In the lanthanoids, La(II) and Ln(III) compounds are predominant species. However, occasionally +2 and +4 ions in solution or in solid compounds are also obtained. This irregularity (as in ionisation enthalpies) arises mainly from the extra stability of empty, half-filled or filled f subshell. Thus, the formation of  \( Ce^{IV} \)  is favoured by its noble gas configuration, but it is a strong oxidant reverting to the common +3 state. The  \( E^{0} \)  value for  \( Ce^{4+}/Ce^{3+} \)  is +1.74 V which suggests that it can oxidise water. However, the reaction rate is very slow and hence Ce(IV) is a good analytical reagent. Pr, Nd, Tb and Dy also exhibit +4 state but only in oxides,  \( MO_{2} \) .  \( Eu^{2+} \)  is formed by losing the two s electrons and its  \( f^{7} \)  configuration accounts for the formation of this ion. However,  \( Eu^{2+} \)  is a strong reducing agent changing to the common +3 state. Similarly  \( Yb^{2+} \)  which has  \( f^{14} \)  configuration is a reductant.  \( Tb^{IV} \)  has half-filled f-orbitals and is an oxidant. The behaviour of samarium is very much like europium, exhibiting both +2 and +3 oxidation states.
 
 109
 

@@ -244,41 +244,35 @@ Physics
 
 EXAMPLE 11.1
 
-**Example 11.1** Monochromatic light of frequency $6.0 \times 10^{14}$ Hz is produced by a laser. The power emitted is $2.0 \times 10^{-3}$ W. (a) What is the energy of a photon in the light beam? (b) How many photons per second, on an average, are emitted by the source?
+Example 11.1 Monochromatic light of frequency $6.0 \times 10^{14}$ Hz is produced by a laser. The power emitted is $2.0 \times 10^{-3}$ W. (a) What is the energy of a photon in the light beam? (b) How many photons per second, on an average, are emitted by the source?
 
-**Solution**
+# Solution
 
 (a) Each photon has an energy
-$E = h\nu = (6.63 \times 10^{-34} \text{ J s}) (6.0 \times 10^{14} \text{ Hz})$
-$= 3.98 \times 10^{-19} \text{ J}$
+
+$$\begin{array}{l} E = h \nu = (6.63 \times 10^{-34} \text{ J s}) (6.0 \times 10^{14} \text{ Hz}) \\ = 3.98 \times 10^{-19} \text{ J} \end{array}$$
 
 (b) If $N$ is the number of photons emitted by the source per second, the power $P$ transmitted in the beam equals $N$ times the energy per photon $E$, so that $P = N E$. Then
 
-$$N = \frac{P}{E} = \frac{2.0 \times 10^{-3} \text{ W}}{3.98 \times 10^{-19} \text{ J}}$$
-$= 5.0 \times 10^{15} \text{ photons per second.}$$
+$$\begin{array}{l} N = \frac{P}{E} = \frac{2.0 \times 10^{-3} \text{ W}}{3.98 \times 10^{-19} \text{ J}} \\ = 5.0 \times 10^{15} \text{ photons per second.} \end{array}$$
 
-**Example 11.2** The work function of caesium is 2.14 eV. Find (a) the threshold frequency for caesium, and (b) the wavelength of the incident light if the photocurrent is brought to zero by a stopping potential of 0.60 V.
+Example 11.2 The work function of caesium is 2.14 eV. Find (a) the threshold frequency for caesium, and (b) the wavelength of the incident light if the photocurrent is brought to zero by a stopping potential of 0.60 V.
 
-**Solution**
+# Solution
 
-(a) For the cut-off or threshold frequency, the energy $h\nu_0$ of the incident radiation must be equal to work function $\phi_0$, so that
+(a) For the cut-off or threshold frequency, the energy $h \nu_0$ of the incident radiation must be equal to work function $\phi_0$, so that
 
-$$\nu_0 = \frac{\phi_0}{h} = \frac{2.14 \text{ eV}}{6.63 \times 10^{-34} \text{ J s}}$$
-$= \frac{2.14 \times 1.6 \times 10^{-19} \text{ J}}{6.63 \times 10^{-34} \text{ J s}} = 5.16 \times 10^{14} \text{ Hz}$$
+$$\begin{array}{l} \nu_0 = \frac{\phi_0}{h} = \frac{2.14 \text{ eV}}{6.63 \times 10^{-34} \text{ J s}} \\ = \frac{2.14 \times 1.6 \times 10^{-19} \text{ J}}{6.63 \times 10^{-34} \text{ J s}} = 5.16 \times 10^{14} \text{ Hz} \end{array}$$
 
 Thus, for frequencies less than this threshold frequency, no photoelectrons are ejected.
 
-(b) Photocurrent reduces to zero, when maximum kinetic energy of the emitted photoelectrons equals the potential energy $eV_0$ by the retarding potential $V_0$. Einstein's Photoelectric equation is
+(b) Photocurrent reduces to zero, when maximum kinetic energy of the emitted photoelectrons equals the potential energy $e V_0$ by the retarding potential $V_0$. Einstein's Photoelectric equation is
 
-$$eV_0 = h\nu - \phi_0 = \frac{hc}{\lambda} - \phi_0$$
-or, $\lambda = hc/(eV_0 + \phi_0)$
-$= \frac{(6.63 \times 10^{-34} \text{ J s}) \times (3 \times 10^8 \text{ m/s})}{(0.60 \text{ eV} + 2.14 \text{ eV})}$
-$= \frac{19.89 \times 10^{-26} \text{ J m}}{(2.74 \text{ eV})}$
-$\lambda = \frac{19.89 \times 10^{-26} \text{ J m}}{2.74 \times 1.6 \times 10^{-19} \text{ J}} = 454 \text{ nm}$
+$$\begin{array}{l} e V_0 = h \nu - \phi_0 = \frac{h c}{\lambda} - \phi_0 \\ \text{or, } \lambda = h c / (e V_0 + \phi_0) \\ = \frac{(6.63 \times 10^{-34} \text{ J s}) \times (3 \times 10^8 \text{ m/s})}{(0.60 \text{ eV} + 2.14 \text{ eV})} \\ = \frac{19.89 \times 10^{-26} \text{ J m}}{(2.74 \text{ eV})} \\ \lambda = \frac{19.89 \times 10^{-26} \text{ J m}}{2.74 \times 1.6 \times 10^{-19} \text{ J}} = 454 \text{ nm} \end{array}$$
 
 EXAMPLE 11.2
 
-## 11.8 WAVE NATURE OF MATTER
+### 11.8 WAVE NATURE OF MATTER
 
 The dual (wave-particle) nature of light (electromagnetic radiation, in general) comes out clearly from what we have learnt in this and the preceding chapters. The wave nature of light shows up in the phenomena of interference, diffraction and polarisation. On the other hand, in
 
@@ -394,24 +388,25 @@ Physics
 
 |  Physical Quantity | Symbol | Dimensions | Unit | Remarks  |
 | --- | --- | --- | --- | --- |
-|  Planck's constant | $$h$$ | $$[ML^2T^{-1}]$$ | J s | $$E = h\nu$$  |
-|  Stopping potential | $$V_0$$ | $$[ML^2T^{-3}A^{-1}]$$ | V | $$eV_0 = K_{\text{max}}$$  |
-|  Work function | $$\phi_0$$ | $$[ML^2T^{-2}]$$ | J; eV | $$K_{\text{max}} = E - \phi_0$$  |
-|  Threshold frequency | $$\nu_0$$ | $$[T^{-1}]$$ | Hz | $$\nu_0 = \phi_0/h$$  |
-|  de Broglie wavelength | $$\lambda$$ | $$[L]$$ | m | $$\lambda = h/p$$  |
+|  Planck's constant | h | [ML²T⁻¹] | J s | E = hν  |
+|  Stopping potential | V₀ | [ML²T⁻³A⁻¹] | V | e V₀ = Kₘₐₓ  |
+|  Work function | φ₀ | [ML²T⁻²] | J; eV | Kₘₐₓ = E - φ₀  |
+|  Threshold frequency | ν₀ | [T⁻¹] | Hz | ν₀ = φ₀ / h  |
+|  de Broglie wavelength | λ | [L] | m | λ = h/p  |
 
 ### POINTS TO PONDER
 
 1. Free electrons in a metal are free in the sense that they move inside the metal in a constant potential (This is only an approximation). They are not free to move out of the metal. They need additional energy to get out of the metal.
 2. Free electrons in a metal do not all have the same energy. Like molecules in a gas jar, the electrons have a certain energy distribution at a given temperature. This distribution is different from the usual Maxwell's distribution that you have learnt in the study of kinetic theory of gases. You will learn about it in later courses, but the difference has to do with the fact that electrons obey Pauli's exclusion principle.
 3. Because of the energy distribution of free electrons in a metal, the energy required by an electron to come out of the metal is different for different electrons. Electrons with higher energy require less additional energy to come out of the metal than those with lower energies. Work function is the least energy required by an electron to come out of the metal.
-4. Observations on photoelectric effect imply that in the event of matter-light interaction, *absorption of energy takes place in discrete units of hν*. This is not quite the same as saying that light consists of particles, each of energy *hν*.
+4. Observations on photoelectric effect imply that in the event of matter-light interaction, absorption of energy takes place in discrete units of hν. This is not quite the same as saying that light consists of particles, each of energy hν.
 5. Observations on the stopping potential (its independence of intensity and dependence on frequency) are the crucial discriminator between the wave-picture and photon-picture of photoelectric effect.
-6. The wavelength of a matter wave given by $$\lambda = \frac{h}{p}$$ has physical significance; its phase velocity $$v_p$$ has no physical significance. However, the group velocity of the matter wave is physically meaningful and equals the velocity of the particle.
+6. The wavelength of a matter wave given by $$\lambda = \frac{h}{p}$$ has physical significance; its phase velocity vₚ has no physical significance. However, the group velocity of the matter wave is physically meaningful and equals the velocity of the particle.
 
 ## EXERCISES
 
-**11.1** Find the
+11.1 Find the
+
 (a) maximum frequency, and
 (b) minimum wavelength of X-rays produced by 30 kV electrons.
 
@@ -421,34 +416,25 @@ Reprint 2026-27
 
 Dual Nature of Radiation and Matter
 
-**11.2** The work function of caesium metal is 2.14 eV. When light of frequency $6 \times 10^{14}$ Hz is incident on the metal surface, photoemission of electrons occurs. What is the
+11.2 The work function of caesium metal is 2.14 eV. When light of frequency 6 ×10¹⁴Hz is incident on the metal surface, photoemission of electrons occurs. What is the
 (a) maximum kinetic energy of the emitted electrons,
 (b) Stopping potential, and
 (c) maximum speed of the emitted photoelectrons?
-
-**11.3** The photoelectric cut-off voltage in a certain experiment is 1.5 V. What is the maximum kinetic energy of photoelectrons emitted?
-
-**11.4** Monochromatic light of wavelength 632.8 nm is produced by a helium-neon laser. The power emitted is 9.42 mW.
+11.3 The photoelectric cut-off voltage in a certain experiment is 1.5 V. What is the maximum kinetic energy of photoelectrons emitted?
+11.4 Monochromatic light of wavelength 632.8 nm is produced by a helium-neon laser. The power emitted is 9.42 mW.
 (a) Find the energy and momentum of each photon in the light beam,
 (b) How many photons per second, on the average, arrive at a target irradiated by this beam? (Assume the beam to have uniform cross-section which is less than the target area), and
 (c) How fast does a hydrogen atom have to travel in order to have the same momentum as that of the photon?
-
-**11.5** In an experiment on photoelectric effect, the slope of the cut-off voltage versus frequency of incident light is found to be $4.12 \times 10^{-15}$ V s. Calculate the value of Planck's constant.
-
-**11.6** The threshold frequency for a certain metal is $3.3 \times 10^{14}$ Hz. If light of frequency $8.2 \times 10^{14}$ Hz is incident on the metal, predict the cut-off voltage for the photoelectric emission.
-
-**11.7** The work function for a certain metal is 4.2 eV. Will this metal give photoelectric emission for incident radiation of wavelength 330 nm?
-
-**11.8** Light of frequency $7.21 \times 10^{14}$ Hz is incident on a metal surface. Electrons with a maximum speed of $6.0 \times 10^5$ m/s are ejected from the surface. What is the threshold frequency for photoemission of electrons?
-
-**11.9** Light of wavelength 488 nm is produced by an argon laser which is used in the photoelectric effect. When light from this spectral line is incident on the emitter, the stopping (cut-off) potential of photoelectrons is 0.38 V. Find the work function of the material from which the emitter is made.
-
-**11.10** What is the de Broglie wavelength of
+11.5 In an experiment on photoelectric effect, the slope of the cut-off voltage versus frequency of incident light is found to be 4.12 × 10⁻¹⁵ V s. Calculate the value of Planck's constant.
+11.6 The threshold frequency for a certain metal is 3.3 × 10¹⁴ Hz. If light of frequency 8.2 × 10¹⁴ Hz is incident on the metal, predict the cut-off voltage for the photoelectric emission.
+11.7 The work function for a certain metal is 4.2 eV. Will this metal give hotoelectric emission for incident radiation of wavelength 330 nm?
+11.8 Light of frequency 7.21 × 10¹⁴ Hz is incident on a metal surface. Electrons with a maximum speed of 6.0 × 10⁵ m/s are ejected from the surface. What is the threshold frequency for photoemission of electrons?
+11.9 Light of wavelength 488 nm is produced by an argon laser which is used in the photoelectric effect. When light from this spectral line is incident on the emitter, the stopping (cut-off) potential of photoelectrons is 0.38 V. Find the work function of the material from which the emitter is made.
+11.10 What is the de Broglie wavelength of
 (a) a bullet of mass 0.040 kg travelling at the speed of 1.0 km/s,
 (b) a ball of mass 0.060 kg moving at a speed of 1.0 m/s, and
-(c) a dust particle of mass $1.0 \times 10^{-9}$ kg drifting with a speed of 2.2 m/s?
-
-**11.11** Show that the wavelength of electromagnetic radiation is equal to the de Broglie wavelength of its quantum (photon).
+(c) a dust particle of mass 1.0 × 10⁻⁹ kg drifting with a speed of 2.2 m/s?
+11.11 Show that the wavelength of electromagnetic radiation is equal to the de Broglie wavelength of its quantum (photon).
 
 289
 

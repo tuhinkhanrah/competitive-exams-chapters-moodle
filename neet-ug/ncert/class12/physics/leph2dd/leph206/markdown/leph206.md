@@ -86,9 +86,9 @@ The lowest energy level in the conduction band is shown as $E_{C}$ and highest e
 
 The gap between the top of the valence band and bottom of the conduction band is called the energy band gap (Energy gap $E_{g}$). It may be large, small, or zero, depending upon the material. These different situations, are depicted in Fig. 14.2 and discussed below:
 
-Case I: This refers to a situation, as shown in Fig. 14.2(a). One can have a metal either when the conduction band is partially filled and the balanced band is partially empty or when the conduction and valance bands overlap. When there is overlap electrons from valence band can easily move into the conduction band. This situation makes a large number of
+Case I: This refers to a situation, as shown in Fig. 14.2(a). One can have a metal either when the conduction band is partially filled and the balanced band is partially empty or when the conduction and valance bands overlap. When there is overlap electrons from valence band can easily move into the conduction band.
 
-electrons available for electrical conduction. When the valence band is partially empty, electrons from its lower level can move to higher level making conduction possible. Therefore, the resistance of such materials is low or the conductivity is high.
+This situation makes a large number of electrons available for electrical conduction. When the valence band is partially empty, electrons from its lower level can move to higher level making conduction possible. Therefore, the resistance of such materials is low or the conductivity is high.
 
 ![img-2.jpeg](img-2.jpeg)
 
@@ -275,7 +275,7 @@ Physics
 for p-type semiconductor, the acceptor energy level  \( E_{A} \)  is slightly above the top  \( E_{V} \)  of the valence band as shown in Fig. 14.9(b). With very small supply of energy an electron from the valence band can jump to the level  \( E_{A} \)  and ionise the acceptor negatively. (Alternately, we can also say that with very small supply of energy the hole from level  \( E_{A} \)  sinks down into the valence band. Electrons rise up and holes fall down when they gain external energy.) At room temperature, most of the acceptor atoms get ionised leaving holes in the valence band. Thus at room temperature the density of holes in the valence band is predominantly due to impurity in the extrinsic semiconductor. The electron and hole concentration in a semiconductor in thermal equilibrium is given by
 
 \[
-n _ {e} n _ {h} = n _ {i} ^ {2} \tag {14.5}
+n _ {e} n _ {\mathrm{h}} = n _ {\mathrm{i}} ^ {2} \tag {14.5}
 \]
 
 Though the above description is grossly approximate and hypothetical, it helps in understanding the difference between metals, insulators and semiconductors (extrinsic and intrinsic) in a simple manner. The difference in the resistivity of C, Si and Ge depends upon the energy gap between their conduction and valence bands. For C (diamond), Si and Ge, the energy gaps are 5.4 eV, 1.1 eV and 0.7 eV, respectively. Sn also is a group IV element but it is a metal because the energy gap in its case is 0 eV.
@@ -299,10 +299,10 @@ Solution Note that thermally generated electrons ( \( n_{i} \sim 10^{16} \, m^{-
 
 Therefore, \(n_e \approx N_D\).
 
-Since \(n_e n_h = n_i^2\), The number of holes
+Since \(n_{e}n_{h} = n_{i}^{2}\), The number of holes
 
 \[
-n _ {h} = (2. 2 5 \times 1 0 ^ {3 2}) / (5 \times 1 0 ^ {2 2})
+n _ {\mathrm{h}} = (2. 2 5 \times 1 0 ^ {3 2}) / (5 \times 1 0 ^ {2 2})
 \]
 
 \[
@@ -313,7 +313,9 @@ n _ {h} = (2. 2 5 \times 1 0 ^ {3 2}) / (5 \times 1 0 ^ {2 2})
 
 Reprint 2025-26
 
-Semiconductor Electronics: Materials, Devices and Simple Circuits
+Semiconductor Electronics:
+Materials, Devices and
+Simple Circuits
 
 ## 14.5 p-n JUNCTION
 
@@ -490,8 +492,6 @@ Reprint 2025-26
 
 337
 
-#
-
 Physics
 
 ## 14.7 APPLICATION OF JUNCTION DIODE AS A RECTIFIER
@@ -502,7 +502,7 @@ when the diode is forward biased. This property is used to rectify alternating v
 
 If an alternating voltage is applied across a diode in series with a load, a pulsating voltage will appear across the load only during the half cycles of the ac input during which the diode is forward biased. Such rectifier circuit, as shown in Fig. 14.18, is called a half-wave rectifier. The secondary of a transformer supplies the desired ac voltage across terminals A and B. When the voltage at A is positive, the diode is forward biased and it conducts. When A is negative, the diode is reverse-biased and it does not conduct. The reverse saturation current of a diode is negligible and can be considered equal to zero for practical purposes. (The reverse breakdown voltage of the diode must be sufficiently higher than the peak ac voltage at the secondary of the transformer to protect the diode from reverse breakdown.)
 
-Therefore, in the positive half-cycle of ac there is a current through the load resistor $R_{L}$ and we get an output voltage, as shown in Fig. 14.18(b), whereas there is no current in the negative half-cycle. In the next positive half-cycle, again we get
+Therefore, in the positive half-cycle of ac there is a current through the load resistor $R_L$ and we get an output voltage, as shown in Fig. 14.18(b), whereas there is no current in the negative half-cycle. In the next positive half-cycle, again we get
 
 the output voltage. Thus, the output voltage, though still varying, is restricted to only one direction and is said to be rectified. Since the rectified output of this circuit is only for half of the input ac wave it is called as half-wave rectifier.
 
@@ -552,7 +552,7 @@ FIGURE 14.20 (a) A full-wave rectifier with capacitor filter, (b) Input and outp
 
 1. Semiconductors are the basic materials used in the present solid state electronic devices like diode, transistor, ICs, etc.
 2. Lattice structure and the atomic structure of constituent elements decide whether a particular material will be insulator, metal or semiconductor.
-3. Metals have low resistivity ($10^{-2}$ to $10^{-8} \Omega m$), insulators have very high resistivity ($>10^{8} \Omega m^{-1}$), while semiconductors have intermediate values of resistivity.
+3. Metals have low resistivity ($10^{-2}$ to $10^{-8} \Omega \mathrm{m}$), insulators have very high resistivity ($>10^{8} \Omega \mathrm{m}^{-1}$), while semiconductors have intermediate values of resistivity.
 4. Semiconductors are elemental (Si, Ge) as well as compound (GaAs, CdS, etc.).
 5. Pure semiconductors are called 'intrinsic semiconductors'. The presence of charge carriers (electrons and holes) is an 'intrinsic' property of the material and these are obtained as a result of thermal excitation. The number of electrons ($n_e$) is equal to the number of holes ($n_h$) in intrinsic conductors. Holes are essentially electron vacancies with an effective positive charge.
 6. The number of charge carriers can be changed by 'doping' of a suitable impurity in pure semiconductors. Such semiconductors are known as extrinsic semiconductors. These are of two types (n-type and p-type).

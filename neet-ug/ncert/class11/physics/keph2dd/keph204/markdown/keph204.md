@@ -590,7 +590,7 @@ THERMODYNAMICS
 
 239
 
-To prove the result (a), imagine a reversible (Carnot) engine R and an irreversible engine I working between the same source (hot reservoir) and sink (cold reservoir). Let us couple the engines, I and R, in such a way so that I acts like a heat engine and R acts as a refrigerator. Let I absorb heat Q₁ from the source, deliver work W' and release the heat Q₁ - W' to the sink. We arrange so that R returns the same heat Q₁ to the source, taking heat Q₂ from the sink and requiring work W = Q₁ - Q₂ to be done on it. Now suppose ηR < ηI i.e. if R were to act as an engine it would give less work output
+To prove the result (a), imagine a reversible (Carnot) engine R and an irreversible engine I working between the same source (hot reservoir) and sink (cold reservoir). Let us couple the engines, I and R, in such a way so that I acts like a heat engine and R acts as a refrigerator. Let I absorb heat Q₁ from the source, deliver work W' and release the heat Q₁ - W to the sink. We arrange so that R returns the same heat Q₁ to the source, taking heat Q₂ from the sink and requiring work W = Q₁ - Q₂ to be done on it. Now suppose ηR < ηI i.e. if R were to act as an engine it would give less work output
 
 ![img-15.jpeg](img-15.jpeg)
 

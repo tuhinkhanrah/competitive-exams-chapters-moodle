@@ -167,7 +167,7 @@ $$
 where the last step follows from Newton's Second Law. We can generalise Eq. (5.2) to three dimensions by employing vectors
 
 $$
-v^2 - u^2 = 2 \mathbf{a.d}
+v^2 - u^2 = 2 \mathbf{a}.\mathbf{d}
 $$
 
 Here $\mathbf{a}$ and $\mathbf{d}$ are acceleration and displacement vectors of the object respectively.
@@ -175,7 +175,7 @@ Here $\mathbf{a}$ and $\mathbf{d}$ are acceleration and displacement vectors of 
 Once again multiplying both sides by $m/2$, we obtain
 
 $$
-\frac{1}{2}mv^2 - \frac{1}{2}mu^2 = m \mathbf{a.d} = \mathbf{F.d} \tag{5.2b}
+\frac{1}{2}mv^2 - \frac{1}{2}mu^2 = m \mathbf{a}.\mathbf{d} = \mathbf{F}.\mathbf{d} \tag{5.2b}
 $$
 
 The above equation provides a motivation for the definitions of work and kinetic energy. The left side of the equation is the difference in the quantity 'half the mass times the square of the speed' from its initial value to its final value. We call each of these quantities the 'kinetic energy', denoted by $K$. The right side is a product of the displacement and the component of the force along the displacement. This quantity is called 'work' and is denoted by $W$. Eq. (5.2b) is then
@@ -190,28 +190,28 @@ Equation (5.2) is also a special case of the work-energy (WE) theorem: **The cha
 
 > **Example 5.2** It is well known that a raindrop falls under the influence of the downward gravitational force and the opposing resistive force. The latter is known
 
-to be proportional to the speed of the drop but is otherwise undetermined. Consider a drop of mass $1.00 \text{ g}$ falling from a height $1.00 \text{ km}$. It hits the ground with a speed of $50.0 \text{ m s}^{-1}$. (a) What is the work done by the gravitational force? What is the work done by the unknown resistive force?
+to be proportional to the speed of the drop but is otherwise undetermined. Consider a drop of mass $1.00\,\mathrm{g}$ falling from a height $1.00\,\mathrm{km}$. It hits the ground with a speed of $50.0\,\mathrm{m\,s^{-1}}$. (a) What is the work done by the gravitational force? What is the work done by the unknown resistive force?
 
 **Answer** (a) The change in kinetic energy of the drop is
 
 $$
-\begin{aligned}
-\Delta K &= \frac{1}{2}mv^2 - 0 \\
-&= \frac{1}{2} \times 10^{-3} \times 50 \times 50 \\
-&= 1.25 \text{ J}
-\end{aligned}
+\begin{array}{l}
+\Delta K = \frac{1}{2}mv^2 - 0 \\
+= \frac{1}{2} \times 10^{-3} \times 50 \times 50 \\
+= 1.25\,\mathrm{J}
+\end{array}
 $$
 
 where we have assumed that the drop is initially at rest.
 
-Assuming that $g$ is a constant with a value $10 \text{ m/s}^2$, the work done by the gravitational force is,
+Assuming that $g$ is a constant with a value $10\,\mathrm{m/s^2}$, the work done by the gravitational force is,
 
 $$
-\begin{aligned}
-W_g &= mgh \\
-&= 10^{-3} \times 10 \times 10^3 \\
-&= 10.0 \text{ J}
-\end{aligned}
+\begin{array}{l}
+W_g = mgh \\
+= 10^{-3} \times 10 \times 10^3 \\
+= 10.0\,\mathrm{J}
+\end{array}
 $$
 
 (b) From the work-energy theorem
@@ -223,11 +223,11 @@ $$
 where $W_r$ is the work done by the resistive force on the raindrop. Thus
 
 $$
-\begin{aligned}
-W_r &= \Delta K - W_g \\
-&= 1.25 - 10 \\
-&= -8.75 \text{ J}
-\end{aligned}
+\begin{array}{l}
+W_r = \Delta K - W_g \\
+= 1.25 - 10 \\
+= -8.75\,\mathrm{J}
+\end{array}
 $$
 
 is negative.
@@ -313,44 +313,29 @@ object can do by the virtue of its motion. This notion has been intuitively know
 
 Example 5.4 In a ballistics demonstration a police officer fires a bullet of mass 50.0 g with speed 200 m s$^{-1}$ (see Table 5.2) on soft plywood of thickness 2.00 cm. The bullet emerges with only 10% of its initial kinetic energy. What is the emergent speed of the bullet?
 
-Answer The initial kinetic energy of the bullet is $mv^2/2 = 1000 \text{ J}$. It has a final kinetic energy of $0.1 \times 1000 = 100 \text{ J}$. If $v_f$ is the emergent speed of the bullet,
+Answer The initial kinetic energy of the bullet is $mv^2/2 = 1000$ J. It has a final kinetic energy of $0.1 \times 1000 = 100$ J. If $v_f$ is the emergent speed of the bullet,
 
-$$
-\begin{array}{l}
-\frac{1}{2}mv_f^2 = 100 \text{ J} \\
-v_f = \sqrt{\frac{2 \times 100 \text{ J}}{0.05 \text{ kg}}} \\
-= 63.2 \text{ m s}^{-1}
-\end{array}
-$$
+$$\begin{array}{l} \frac{1}{2}mv_f^2 = 100 \text{ J} \\ v_f = \sqrt{\frac{2 \times 100 \text{ J}}{0.05 \text{ kg}}} \\ = 63.2 \text{ m s}^{-1} \end{array}$$
 
 The speed is reduced by approximately 68% (not 90%).
 
-## 5.5 WORK DONE BY A VARIABLE FORCE
+### 5.5 WORK DONE BY A VARIABLE FORCE
 
 A constant force is rare. It is the variable force, which is more commonly encountered. Fig. 5.3 is a plot of a varying force in one dimension.
 
 If the displacement $\Delta x$ is small, we can take the force $F(x)$ as approximately constant and the work done is then
 
-$$
-\Delta W = F(x) \Delta x
-$$
+$$\Delta W = F(x) \Delta x$$
 
 This is illustrated in Fig. 5.3(a). Adding successive rectangular areas in Fig. 5.3(a) we get the total work done as
 
-$$
-W \cong \sum_{x_i}^{x_f} F(x) \Delta x \tag{5.6}
-$$
+$$W \cong \sum_{x_i}^{x_f} F(x) \Delta x \tag{5.6}$$
 
 where the summation is from the initial position $x_i$ to the final position $x_f$.
 
 If the displacements are allowed to approach zero, then the number of terms in the sum increases without limit, but the sum approaches a definite value equal to the area under the curve in Fig. 5.3(b). Then the work done is
 
-$$
-\begin{array}{l}
-W = \lim_{\Delta x \to 0} \sum_{x_i}^{x_f} F(x) \Delta x \\
-= \int_{x_i}^{x_f} F(x) \, dx \tag{5.7}
-\end{array}
-$$
+$$\begin{array}{l} W = \lim_{\Delta x \to 0} \sum_{x_i}^{x_f} F(x) \Delta x \\ = \int_{x_i}^{x_f} F(x) \, dx \tag{5.7} \end{array}$$
 
 where 'lim' stands for the limit of the sum when $\Delta x$ tends to zero. Thus, for a varying force the work done can be expressed as a definite integral of force over displacement (see also Appendix 3.1).
 
@@ -681,7 +666,7 @@ $$
 E = \frac{1}{2}mv_{B}^{2} + mgL
 $$
 
-Equating this to the energy at A and employing the result from (i), namely $v_{0}^{2} = 5gL$ ,
+Equating this to the energy at A and employing the result from (i), namely $v_{0}^{2} = 5gL$,
 
 $$
 \begin{array}{l}
@@ -764,7 +749,7 @@ $$
 V (x) = \frac {k x ^ {2}}{2} \tag {5.19}
 $$
 
-You may easily verify that $-\mathrm{d}V / \mathrm{d}x = -kx$ the spring force. If the block of mass $m$ in Fig. 5.7 is extended to $x_{m}$ and released from rest, then its total mechanical energy at any arbitrary point $x_{f}$ where $x$ lies between $-x_{m}$ and $+x_{m}$ will be given by
+You may easily verify that $-\mathrm{d}V / \mathrm{d}x = -kx_{i}$ the spring force. If the block of mass $m$ in Fig. 5.7 is extended to $x_{m}$ and released from rest, then its total mechanical energy at any arbitrary point $x_{f}$ where $x$ lies between $-x_{m}$ and $+x_{m}$ will be given by
 
 $$
 \frac {1}{2} k x _ {m} ^ {2} = \frac {1}{2} k x ^ {2} + \frac {1}{2} m v ^ {2}
@@ -1282,8 +1267,6 @@ PHYSICS
 (d) work done by an applied force on a body moving on a rough horizontal plane with uniform velocity,
 (e) work done by the resistive force of air on a vibrating pendulum in bringing it to rest.
 
-![img-15.jpeg](img-15.jpeg)
-
 5.2 A body of mass $2\mathrm{kg}$ initially at rest moves under the action of an applied horizontal force of $7\mathrm{N}$ on a table with coefficient of kinetic friction $= 0.1$. Compute the
 
 (a) work done by the applied force in 10 s,
@@ -1291,11 +1274,13 @@ PHYSICS
 (c) work done by the net force on the body in 10 s,
 (d) change in kinetic energy of the body in 10 s,
 
-![img-16.jpeg](img-16.jpeg)
-
 and interpret your results.
 
 5.3 Given in Fig. 5.11 are examples of some potential energy functions in one dimension. The total energy of the particle is indicated by a cross on the ordinate axis. In each case, specify the regions, if any, in which the particle cannot be found for the given energy. Also, indicate the minimum total energy the particle must have in each case. Think of simple physical contexts for which these potential energy shapes are relevant.
+
+![img-15.jpeg](img-15.jpeg)
+
+![img-16.jpeg](img-16.jpeg)
 
 ![img-17.jpeg](img-17.jpeg)
 
@@ -1390,7 +1375,7 @@ where $\hat{\mathbf{i}}, \hat{\mathbf{j}}, \hat{\mathbf{k}}$ are unit vectors al
 5.13 A rain drop of radius \(2\mathrm{mm}\) falls from a height of \(500\mathrm{m}\) above the ground. It falls with decreasing acceleration (due to viscous resistance of the air) until at half its original height, it attains its maximum (terminal) speed, and moves with uniform speed thereafter. What is the work done by the gravitational force on the drop in the first and second half of its journey? What is the work done by the resistive force in the entire journey if its speed on reaching the ground is \(10\mathrm{ms}^{-1}\)?
 5.14 A molecule in a gas container hits a horizontal wall with speed \(200\mathrm{ms}^{-1}\) and angle \(30^{\circ}\) with the normal, and rebounds with the same speed. Is momentum conserved in the collision? Is the collision elastic or inelastic?
 5.15 A pump on the ground floor of a building can pump up water to fill a tank of volume \(30\mathrm{m}^3\) in 15 min. If the tank is \(40\mathrm{m}\) above the ground, and the efficiency of the pump is \(30\%\), how much electric power is consumed by the pump?
-5.16 Two identical ball bearings in contact with each other and resting on a frictionless table are hit head-on by another ball bearing of the same mass moving initially with a speed \( V \). If the collision is elastic, which of the following (Fig. 5.14) is a possible result after collision?
+5.16 Two identical ball bearings in contact with each other and resting on a frictionless table are hit head-on by another ball bearing of the same mass moving initially with a speed \(V\). If the collision is elastic, which of the following (Fig. 5.14) is a possible result after collision?
 
 ![img-21.jpeg](img-21.jpeg)
 

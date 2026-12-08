@@ -17,7 +17,7 @@
 
 15.6 Disorders of Circulatory System
 
-You have learnt that all living cells have to be provided with nutrients, O₂ and other essential substances. Also, the waste or harmful substances produced, have to be removed continuously for healthy functioning of tissues. It is therefore, essential to have efficient mechanisms for the movement of these substances to the cells and from the cells. Different groups of animals have evolved different methods for this transport. Simple organisms like sponges and coelenterates circulate water from their surroundings through their body cavities to facilitate the cells to exchange these substances. More complex organisms use special fluids within their bodies to transport such materials. **Blood** is the most commonly used body fluid by most of the higher organisms, including humans, for this purpose. Another body fluid, **lymph**, also helps in the transport of certain substances. In this chapter, you will learn about the composition and properties of blood and lymph (tissue fluid) and the mechanism of circulation of blood is also explained herein.
+You have learnt that all living cells have to be provided with nutrients, O₂ and other essential substances. Also, the waste or harmful substances produced, have to be removed continuously for healthy functioning of tissues. It is therefore, essential to have efficient mechanisms for the movement of these substances to the cells and from the cells. Different groups of animals have evolved different methods for this transport. Simple organisms like sponges and coelenterates circulate water from their surroundings through their body cavities to facilitate the cells to exchange these substances. More complex organisms use special fluids within their bodies to transport such materials. Blood is the most commonly used body fluid by most of the higher organisms, including humans, for this purpose. Another body fluid, lymph, also helps in the transport of certain substances. In this chapter, you will learn about the composition and properties of blood and lymph (tissue fluid) and the mechanism of circulation of blood is also explained herein.
 
 ### 15.1 BLOOD
 
@@ -33,7 +33,7 @@ Reprint 2026-27
 
 BIOLOGY
 
-Fibrinogens are needed for clotting or coagulation of blood. Globulins primarily are involved in defense mechanisms of the body and the albumins help in osmotic balance. Plasma also contains small amounts of minerals like $\mathrm{Na^{+}}$, $\mathrm{Ca^{++}}$, $\mathrm{Mg^{++}}$, $\mathrm{HCO_{3}^{-}}$, $\mathrm{Cl^{-}}$, etc. Glucose, amino acids, lipids, etc., are also present in the plasma as they are always in transit in the body. Factors for coagulation or clotting of blood are also present in the plasma in an inactive form. Plasma without the clotting factors is called serum.
+Fibrinogens are needed for clotting or coagulation of blood. Globulins primarily are involved in defense mechanisms of the body and the albumins help in osmotic balance. Plasma also contains small amounts of minerals like $\mathrm{Na^{+}}$, $\mathrm{Ca^{++}}$, $\mathrm{Mg^{++}}$, $\mathrm{HCO_3^-}$, $\mathrm{Cl^-}$, etc. Glucose, amino acids, lipids, etc., are also present in the plasma as they are always in transit in the body. Factors for coagulation or clotting of blood are also present in the plasma in an inactive form. Plasma without the clotting factors is called serum.
 
 ## 15.1.2 Formed Elements
 

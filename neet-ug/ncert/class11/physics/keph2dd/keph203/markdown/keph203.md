@@ -2,7 +2,7 @@
 
 11082011
 
-## CHAPTER TEN
+# CHAPTER TEN
 
 # THERMAL PROPERTIES OF MATTER
 
@@ -17,9 +17,9 @@
 - **10.9** Heat transfer
 - **10.10** Newton's law of cooling
 
-Summary  
-Points to ponder  
-Exercises  
+Summary
+Points to ponder
+Exercises
 Additional Exercises
 
 ### 10.1 INTRODUCTION
@@ -118,13 +118,13 @@ It is our common experience that most substances expand on heating and contract 
 
 Fig. 10.5 Thermal Expansion.
 
-If the substance is in the form of a long rod, then for small change in temperature, $\Delta T$, the fractional change in length, $\Delta l / l$, is directly proportional to $\Delta T$.
+If the substance is in the form of a long rod, then for small change in temperature, $\Delta T$, the fractional change in length, $\Delta l/l$, is directly proportional to $\Delta T$.
 
 $$
-\frac {\Delta l}{l} = \alpha_ {1} \Delta T \tag {10.4}
+\frac{\Delta l}{l} = \alpha_1 \Delta T \tag{10.4}
 $$
 
-where $\alpha_{1}$ is known as the **coefficient of linear expansion** (or linear expansivity) and is characteristic of the material of the rod. In Table 10.1, typical average values of the coefficient of linear expansion for some material in the temperature range $0^{\circ}\mathrm{C}$ to $100^{\circ}\mathrm{C}$ are given. From this Table, compare the value of $\alpha_{1}$ for glass and copper. We find that copper expands about five times more than glass for the same rise in temperature. Normally, metals expand more and have relatively high values of $\alpha_{1}$.
+where $\alpha_1$ is known as the **coefficient of linear expansion** (or linear expansivity) and is characteristic of the material of the rod. In Table 10.1, typical average values of the coefficient of linear expansion for some material in the temperature range $0^\circ\mathrm{C}$ to $100^\circ\mathrm{C}$ are given. From this Table, compare the value of $\alpha_1$ for glass and copper. We find that copper expands about five times more than glass for the same rise in temperature. Normally, metals expand more and have relatively high values of $\alpha_1$.
 
 Table 10.1 Values of coefficient of linear expansion for some material
 
@@ -139,19 +139,19 @@ Table 10.1 Values of coefficient of linear expansion for some material
 |  Glass (pyrex) | 0.32  |
 |  Lead | 0.29  |
 
-Similarly, we consider the fractional change in volume, $\frac{\Delta V}{V}$, of a substance for temperature change $\Delta T$ and define the **coefficient of volume expansion (or volume expansivity)**. $\alpha_{\mathrm{v}}$ as
+Similarly, we consider the fractional change in volume, $\frac{\Delta V}{V}$, of a substance for temperature change $\Delta T$ and define the **coefficient of volume expansion (or volume expansivity)**. $\alpha_v$ as
 
 $$
-\alpha_ {\mathrm {v}} = \left(\frac {\Delta V}{V}\right) \frac {1}{\Delta T} \tag {10.5}
+\alpha_v = \left(\frac{\Delta V}{V}\right) \frac{1}{\Delta T} \tag{10.5}
 $$
 
-Here $\alpha_{\mathrm{v}}$ is also a characteristic of the substance but is not strictly a constant. It depends in general on temperature (Fig 10.6). It is seen that $\alpha_{\mathrm{v}}$ becomes constant only at a high temperature.
+Here $\alpha_v$ is also a characteristic of the substance but is not strictly a constant. It depends in general on temperature (Fig 10.6). It is seen that $\alpha_v$ becomes constant only at a high temperature.
 
 ![img-6.jpeg](img-6.jpeg)
 
 Fig. 10.6 Coefficient of volume expansion of copper as a function of temperature.
 
-Table 10.2 gives the values of coefficient of volume expansion of some common substances in the temperature range $0 - 100^{\circ}\mathrm{C}$. You can see that thermal expansion of these substances (solids and liquids) is rather small, with material,
+Table 10.2 gives the values of coefficient of volume expansion of some common substances in the temperature range $0–100^\circ\mathrm{C}$. You can see that thermal expansion of these substances (solids and liquids) is rather small, with material,
 
 Reprint 2026-27
 
@@ -360,7 +360,7 @@ THERMAL PROPERTIES OF MATTER
 
 Table 10.3 Specific heat capacity of some substances at room temperature and atmospheric pressure
 
-|  Substance | Specific heat capacity [J kg⁻¹K⁻¹] | Substance | Specific heat capacity [J kg⁻¹K⁻¹]  |
+|  Substance | Specific heat capacity [J kg⁻¹ K⁻¹] | Substance | Specific heat capacity [J kg⁻¹ K⁻¹]  |
 | --- | --- | --- | --- |
 |  Aluminium | 900.0 | Ice | 2060  |
 |  Carbon | 506.5 | Glass | 840  |
@@ -374,7 +374,7 @@ has the highest specific heat capacity compared to other substances. For this re
 
 Table 10.4 Molar specific heat capacities of some gases
 
-|  Gas | C_{p} [J mol⁻¹K⁻¹] | C_{t} [J mol⁻¹K⁻¹]  |
+|  Gas | C_{p} [J mol⁻¹ K⁻¹] | C_{t} [J mol⁻¹ K⁻¹]  |
 | --- | --- | --- |
 |  He | 20.8 | 12.5  |
 |  H_{2} | 28.8 | 20.4  |
@@ -433,7 +433,10 @@ $$
 The amount of heat gained by water and calorimeter $= m_{2}s_{\mathrm{w}}\Delta T_{2} + m_{3}s_{\mathrm{cu}}\Delta T_{2}$
 
 $$
-\begin{array}{l} = \left(m_{2}s_{\mathrm{w}} + m_{3}s_{\mathrm{cu}}\right) \left(\Delta T_{2}\right) \\ = (0.25 \mathrm{kg} \times 4.18 \times 10^{3} \mathrm{J} \mathrm{kg}^{-1} \mathrm{K}^{-1} + 0.14 \mathrm{kg} \times \\ \end{array}
+\begin{array}{l}
+= (m_{2}s_{\mathrm{w}} + m_{3}s_{\mathrm{cu}})(\Delta T_{2}) \\
+= (0.25 \mathrm{kg} \times 4.18 \times 10^{3} \mathrm{J} \mathrm{kg}^{-1} \mathrm{K}^{-1} + 0.14 \mathrm{kg} \times \\
+\end{array}
 $$
 
 $$
@@ -443,7 +446,12 @@ $$
 In the steady state heat lost by the aluminium sphere $=$ heat gained by water + heat gained by calorimeter.
 
 $$
-\begin{array}{l} \mathrm{So}, 0.047 \mathrm{kg} \times s_{\mathrm{Al}} \times 77^{\circ}\mathrm{C} \\ = (0.25 \mathrm{kg} \times 4.18 \times 10^{3} \mathrm{J} \mathrm{kg}^{-1} \mathrm{K}^{-1} + 0.14 \mathrm{kg} \times \\ 0.386 \times 10^{3} \mathrm{J} \mathrm{kg}^{-1} \mathrm{K}^{-1}) (3^{\circ}\mathrm{C}) \\ s_{\mathrm{Al}} = 0.911 \mathrm{kJ} \mathrm{kg}^{-1} \mathrm{K}^{-1} \\ \end{array}
+\begin{array}{l}
+\text{So, } 0.047 \mathrm{kg} \times s_{\mathrm{Al}} \times 77^{\circ}\mathrm{C} \\
+= (0.25 \mathrm{kg} \times 4.18 \times 10^{3} \mathrm{J} \mathrm{kg}^{-1} \mathrm{K}^{-1} + 0.14 \mathrm{kg} \times \\
+0.386 \times 10^{3} \mathrm{J} \mathrm{kg}^{-1} \mathrm{K}^{-1})(3^{\circ}\mathrm{C}) \\
+s_{\mathrm{Al}} = 0.911 \mathrm{kJ} \mathrm{kg}^{-1} \mathrm{K}^{-1}
+\end{array}
 $$
 
 ## 10.8 CHANGE OF STATE
@@ -552,7 +560,7 @@ Note that when heat is added (or removed) during a change of state, the temperat
 
 # Answer
 
-Heat lost by water $= m s_{\mathrm{w}} (\theta_{\mathrm{f}} - \theta_{\mathrm{l}})_{\mathrm{w}}$
+Heat lost by water $= m s_{\mathrm{w}} (\theta_{\mathrm{f}} - \theta_{\mathrm{f}})_{\mathrm{w}}$
 
 $$
 \begin{array}{l}
@@ -563,7 +571,7 @@ $$
 
 Heat required to melt ice $= m_2 L_{\mathrm{f}} = (0.15 \mathrm{~kg})
 
-Heat required to raise temperature of ice water to final temperature $= m_{\mathrm{f}} s_{\mathrm{w}} (\theta_{\mathrm{f}} - \theta_{\mathrm{l}})_{\mathrm{f}}$
+Heat required to raise temperature of ice water to final temperature $= m_{\mathrm{f}} s_{\mathrm{w}} (\theta_{\mathrm{f}} - \theta_{\mathrm{f}})_{\mathrm{f}}$
 
 $$
 \begin{array}{l}
@@ -979,7 +987,7 @@ $$
 $$
 
 $$
-\text {or} T _ {2} = T _ {1} + C ^ {\prime} \mathrm {e} ^ {- K t}; \text {where} C ^ {\prime} = \mathrm {e} ^ {c} \tag {10.23}
+\text {or } T _ {2} = T _ {1} + C ^ {\prime} \mathrm {e} ^ {- K t}; \text {where } C ^ {\prime} = \mathrm {e} ^ {c} \tag {10.23}
 $$
 
 Equation (10.23) enables you to calculate the time of cooling of a body through a particular range of temperature.
@@ -1091,7 +1099,7 @@ where  \( \Delta I \)  and  \( \Delta V \)  denote the change in length I and vo
 s = \frac {1}{m} \frac {\Delta Q}{\Delta T}
 \]
 
-where m is the mass of the substance and  \( \Delta Q \)  is the heat required to change its temperature by  \( \Delta T \) . The molar specific heat capacity of a substance is defined by
+where \( m \) is the mass of the substance and \( \Delta Q \) is the heat required to change its temperature by \( \Delta T \). The molar specific heat capacity of a substance is defined by
 
 \[
 C = \frac {1}{\mu} \frac {\Delta Q}{\Delta T}
@@ -1099,10 +1107,8 @@ C = \frac {1}{\mu} \frac {\Delta Q}{\Delta T}
 
 where  \( \mu \)  is the number of moles of the substance.
 
-8. The latent heat of fusion \((L_{\mathrm{f}})\) is the heat per unit mass required to change a substance from solid into liquid at the same temperature and pressure. The latent heat of vaporisation \((L_{\mathrm{v}})\) is the heat per unit mass required to change a substance from liquid to the vapour state without change in the temperature and pressure.
-
+8. The latent heat of fusion \((L_{t})\) is the heat per unit mass required to change a substance from solid into liquid at the same temperature and pressure. The latent heat of vaporisation \((L_{v})\) is the heat per unit mass required to change a substance from liquid to the vapour state without change in the temperature and pressure.
 9. The three modes of heat transfer are conduction, convection and radiation.
-
 10. In conduction, heat is transferred between neighbouring parts of a body through molecular collisions, without any flow of matter. For a bar of length \( L \) and uniform cross section \( A \) with its ends maintained at temperatures \( T_{C} \) and \( T_{D} \), the rate of flow of heat \( H \) is :
 
 \[
@@ -1160,7 +1166,7 @@ $$
 R = R_o [1 + \alpha (T - T_o)]
 $$
 
-The resistance is $101.6\ \Omega$ at the triple-point of water $273.16\ \text{K}$, and $165.5\ \Omega$ at the normal melting point of lead ($600.5\ \text{K}$). What is the temperature when the resistance is $123.4\ \Omega$?
+The resistance is $101.6\,\Omega$ at the triple-point of water $273.16\,\text{K}$, and $165.5\,\Omega$ at the normal melting point of lead ($600.5\,\text{K}$). What is the temperature when the resistance is $123.4\,\Omega$?
 
 10.4 Answer the following:
 

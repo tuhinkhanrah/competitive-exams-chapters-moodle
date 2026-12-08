@@ -245,7 +245,7 @@ Fig. 7.2 Redox reaction between copper and aqueous solution of silver nitrate oc
 
 At equilibrium, chemical tests reveal that both $\mathrm{Ni}^{2+}(\mathrm{aq})$ and $\mathrm{Co}^{2+}(\mathrm{aq})$ are present at moderate concentrations. In this case, neither the reactants $[\mathrm{Co}(\mathrm{s})$ and $\mathrm{Ni}^{2+}(\mathrm{aq})]$ nor the products $[\mathrm{Co}^{2+}(\mathrm{aq})$ and $\mathrm{Ni}(\mathrm{s})]$ are greatly favoured.
 
-This competition for release of electrons incidently reminds us of the competition for release of protons among acids. The similarity suggests that we might develop a table in which metals and their ions are listed on the basis of their tendency to release electrons just as we do in the case of acids to indicate the strength of the acids. As a matter of fact we have already made certain comparisons. By comparison we have come to know that zinc releases electrons to copper and copper releases electrons to silver and, therefore, the electron releasing tendency of the metals is in the order: $\mathrm{Zn > Cu > Ag}$. We would love to make our list more vast and design a **metal activity series** or **electrochemical series**.
+This competition for release of electrons incidently reminds us of the competition for release of protons among acids. The similarity suggests that we might develop a table in which metals and their ions are listed on the basis of their tendency to release electrons just as we do in the case of acids to indicate the strength of the acids. As a matter of fact we have already made certain comparisons. By comparison we have come to know that zinc releases electrons to copper and copper releases electrons to silver and, therefore, the electron releasing tendency of the metals is in the order: $\mathrm{Zn > Cu > Ag}$ . We would love to make our list more vast and design a **metal activity series** or **electrochemical series**.
 
 The competition for electrons between various metals helps us to design a class of cells, named as Galvanic cells in which the chemical reactions become the source of electrical energy. We would study more about these cells in Class XII.
 
@@ -254,43 +254,27 @@ The competition for electrons between various metals helps us to design a class 
 A less obvious example of electron transfer is realised when hydrogen combines with oxygen to form water by the reaction:
 
 $$
-2 \mathrm{H}_{2}(\mathrm{g}) + \mathrm{O}_{2}(\mathrm{g}) \rightarrow 2 \mathrm{H}_{2}\mathrm{O}(\mathrm{l}) \tag{7.18}
+2 \mathrm {H} _ {2} (\mathrm {g}) + \mathrm {O} _ {2} (\mathrm {g}) \rightarrow 2 \mathrm {H} _ {2} \mathrm {O} (\mathrm {l}) \tag {7.18}
 $$
 
-Though not simple in its approach, yet we can visualise the H atom as going from a neutral (zero) state in $\mathrm{H}_{2}$ to a positive state in $\mathrm{H}_{2}\mathrm{O}$, the O atom goes from a zero state in $\mathrm{O}_{2}$ to a dinegative state in $\mathrm{H}_{2}\mathrm{O}$. It is assumed that there is an electron transfer from H to O and consequently $\mathrm{H}_{2}$ is oxidised and $\mathrm{O}_{2}$ is reduced.
+Though not simple in its approach, yet we can visualise the H atom as going from a neutral (zero) state in $\mathrm{H}_{2}$ to a positive state in $\mathrm{H}_{2}\mathrm{O}$ , the O atom goes from a zero state in $\mathrm{O}_{2}$ to a dinegative state in $\mathrm{H}_{2}\mathrm{O}$ . It is assumed that there is an electron transfer from H to O and consequently $\mathrm{H}_{2}$ is oxidised and $\mathrm{O}_{2}$ is reduced.
 
 However, as we shall see later, the charge transfer is only partial and is perhaps better described as an electron shift rather than a complete loss of electron by H and gain by O. What has been said here with respect to equation (7.18) may be true for a good number of other reactions involving covalent compounds. Two such examples of this class of the reactions are:
 
 $$
-\mathrm{H}_{2}(\mathrm{s}) + \mathrm{Cl}_{2}(\mathrm{g}) \rightarrow 2 \mathrm{HCl}(\mathrm{g}) \tag{7.19}
+\mathrm {H} _ {2} (\mathrm {s}) + \mathrm {C l} _ {2} (\mathrm {g}) \rightarrow 2 \mathrm {H C l} (\mathrm {g}) \tag {7.19}
 $$
 
 and,
 
 $$
-\mathrm{CH}_{4}(\mathrm{g}) + 4 \mathrm{Cl}_{2}(\mathrm{g}) \rightarrow \mathrm{CCl}_{4}(\mathrm{l}) + 4 \mathrm{HCl}(\mathrm{g}) \tag{7.20}
+\mathrm {C H} _ {4} (\mathrm {g}) + 4 \mathrm {C l} _ {2} (\mathrm {g}) \rightarrow \mathrm {C C l} _ {4} (\mathrm {l}) + 4 \mathrm {H C l} (\mathrm {g}) \tag {7.20}
 $$
 
-In order to keep track of electron shifts in chemical reactions involving formation of covalent compounds, a more practical method of using **oxidation number** has been developed. In this method, it is always assumed that there is a complete transfer of electron from a less electronegative atom to a more electronegative atom. For example, we rewrite equations (7.18 to 7.20) to show charge on each of the atoms forming part of the reaction:
+In order to keep track of electron shifts in chemical reactions involving formation of covalent compounds, a more practical method of using **oxidation number** has been developed. In this method, it is always assumed that there is a complete transfer of electron from a less electronegative atom to a more electronegative atom. For example, we rewrite equations (7.18 to 7.20) to show charge on each of the atoms forming part of the reaction :
 
 $$
-\begin{array}{c c c}
-0 & 0 & +1\text{-}2 \\
-2 \mathrm{H}_{2}(\mathrm{g}) + \mathrm{O}_{2}(\mathrm{g}) & \rightarrow & 2 \mathrm{H}_{2}\mathrm{O}(\mathrm{l}) \\
-0 & 0 & +1\text{-}1
-\end{array} \tag{7.21}
-$$
-
-$$
-\mathrm{H}_{2}(\mathrm{s}) + \mathrm{Cl}_{2}(\mathrm{g}) \rightarrow 2 \mathrm{HCl}(\mathrm{g}) \tag{7.22}
-$$
-
-$$
-\text{-}4+1 \quad 0 \quad +4\text{-}1 \quad +1\text{-}1
-$$
-
-$$
-\mathrm{CH}_{4}(\mathrm{g}) + 4 \mathrm{Cl}_{2}(\mathrm{g}) \rightarrow \mathrm{CCl}_{4}(\mathrm{l}) + 4 \mathrm{HCl}(\mathrm{g}) \tag{7.23}
+\begin{array}{l} 0 \quad 0 \quad + 1 - 2 \\ 2 \mathrm {H} _ {2} (\mathrm {g}) + \mathrm {O} _ {2} (\mathrm {g}) \rightarrow 2 \mathrm {H} _ {2} \mathrm {O} (\mathrm {l}) \tag {7.21} \\ 0 \quad 0 \quad + 1 - 1 \\ \mathrm {H} _ {2} (\mathrm {s}) + \mathrm {C l} _ {2} (\mathrm {g}) \rightarrow 2 \mathrm {H C l} (\mathrm {g}) \tag {7.22} \\ - 4 + 1 \quad 0 \quad + 4 - 1 \quad + 1 - 1 \\ \mathrm {C H} _ {4} (\mathrm {g}) + 4 \mathrm {C l} _ {2} (\mathrm {g}) \rightarrow \mathrm {C C l} _ {4} (\mathrm {l}) + 4 \mathrm {H C l} (\mathrm {g}) \tag {7.23} \\ \end{array}
 $$
 
 It may be emphasised that the assumption of electron transfer is made for book-keeping purpose only and it will become obvious at a later stage in this unit that it leads to the simple description of redox reactions.
@@ -615,13 +599,13 @@ Among the oxoanions of chlorine listed above, $\mathrm{ClO}_{4}^{-}$ does not di
 
 $$
 \begin{array}{l}
-\begin{array}{cc}
-+1 & -1 \quad +5 \\
-3\mathrm{ClO}^{-} \rightarrow 2\mathrm{Cl}^{-} + \mathrm{ClO}_{3}^{-} \\
-+3 & +5 \quad -1 \\
-6\ \mathrm{ClO}_{2}^{-} \xrightarrow{h\nu} 4\mathrm{ClO}_{3}^{-} + 2\mathrm{Cl}^{-} \\
-+5 & -1 \quad +7 \\
-4\mathrm{ClO}_{3}^{-} \rightarrow \mathrm{Cl}^{-} + 3\ \mathrm{ClO}_{4}^{-}
+\begin{array}{ccc}
++1 & & -1 \quad +5 \\
+3\mathrm{ClO}^{-} & \rightarrow & 2\mathrm{Cl}^{-} + \mathrm{ClO}_{3}^{-} \\
++3 & & +5 \quad -1 \\
+6\ \mathrm{ClO}_{2}^{-} \xrightarrow{h\nu} & & 4\mathrm{ClO}_{3}^{-} + 2\mathrm{Cl}^{-} \\
++5 & & -1 \quad +7 \\
+4\mathrm{ClO}_{3}^{-} & \rightarrow & \mathrm{Cl}^{-} + 3\ \mathrm{ClO}_{4}^{-}
 \end{array}
 \end{array}
 $$
@@ -680,7 +664,7 @@ Structure of \(\mathrm{S}_4\mathrm{O}_6^{2-}\) (tetrathionate ion)
 
 The element marked with asterisk in each species is exhibiting the different oxidation state (oxidation number) from rest of the atoms of the same element in each of the species. This reveals that in $\mathrm{C}_3\mathrm{O}_2$, two carbon atoms are present in +2 oxidation state each, whereas the third one is present in zero oxidation state and the average is 4/3. However, the realistic picture is +2 for two terminal carbons and zero for the middle carbon. Likewise in $\mathrm{Br}_3\mathrm{O}_8$, each of the two terminal bromine atoms are present in +6 oxidation state and the middle bromine is present in +4 oxidation state. Once again the average, that is different from reality, is 16/3. In the same fashion, in the species $\mathrm{S}_4\mathrm{O}_6^{2-}$, each of the two extreme sulphurs exhibits oxidation state of +5 and the two middle sulphurs as zero. The average of four oxidation numbers of sulphurs of the $\mathrm{S}_4\mathrm{O}_6^{2-}$ is 2.5, whereas the reality being +5,0,0 and +5 oxidation number respectively for each sulphur.
 
-We may thus, in general, conclude that the idea of fractional oxidation state should be taken with care and the reality is revealed by the structures only. Further, whenever we come across with fractional oxidation state of any particular element in any species, we must understand that this is the average oxidation number only. In reality (revealed by structures only), the element in that particular species is present in more than one whole number oxidation states. $\mathrm{Fe}_3\mathrm{O}_4$, $\mathrm{Mn}_3\mathrm{O}_4$, $\mathrm{Pb}_2\mathrm{O}_4$ are some of the other examples of the compounds, which are mixed oxides, where we come across with fractional oxidation states of the metal atom. However, the oxidation states may be in fraction as in $\mathrm{O}_2^-$ and $\mathrm{O}_2^-$ where it is $+1/2$ and $-1/2$ respectively.
+We may thus, in general, conclude that the idea of fractional oxidation state should be taken with care and the reality is revealed by the structures only. Further, whenever we come across with fractional oxidation state of any particular element in any species, we must understand that this is the average oxidation number only. In reality (revealed by structures only), the element in that particular species is present in more than one whole number oxidation states. $\mathrm{Fe}_3\mathrm{O}_4$, $\mathrm{Mn}_3\mathrm{O}_4$, $\mathrm{Pb}_2\mathrm{O}_4$ are some of the other examples of the compounds, which are mixed oxides, where we come across with fractional oxidation states of the metal atom. However, the oxidation states may be in fraction as in $\mathrm{O}_2^-$ and $\mathrm{O}_2^-$ where it is $+\frac{1}{2}$ and $-\frac{1}{2}$ respectively.
 
 Reprint 2026-27
 
@@ -1077,7 +1061,7 @@ are represented as $\mathrm{Zn^{2+}/Zn}$ and $\mathrm{Cu^{2+}/Cu}$. In both case
 1. The transfer of electrons now does not take place directly from Zn to \(\mathrm{Cu^{2+}}\) but through the metallic wire connecting the two rods as is apparent from the arrow which indicates the flow of current.
 2. The electricity from solution in one beaker to solution in the other beaker flows by the migration of ions through the salt bridge. We know that the flow of current is possible only if there is a potential difference between the copper and zinc rods known as electrodes here.
 
-The potential associated with each electrode is known as **electrode potential**. If the concentration of each species taking part in the electrode reaction is unity (if any gas appears in the electrode reaction, it is confined to 1 atmospheric pressure) and further the reaction is carried out at 298K, then the potential of each electrode is said to be the **Standard Electrode Potential**. By convention, the standard electrode potential ($\mathrm{E}^{\circ}$) of hydrogen electrode is 0.00 volts. The electrode potential value for each electrode process is a measure of the relative tendency of the active species in the process to remain in the oxidised/reduced form. A negative $\mathrm{E}^{\circ}$ means that the redox couple is a stronger
+The potential associated with each electrode is known as **electrode potential**. If the concentration of each species taking part in the electrode reaction is unity (if any gas appears in the electrode reaction, it is confined to 1 atmospheric pressure) and further the reaction is carried out at 298K, then the potential of each electrode is said to be the **Standard Electrode Potential**. By convention, the standard electrode potential ($E^\circ$) of hydrogen electrode is 0.00 volts. The electrode potential value for each electrode process is a measure of the relative tendency of the active species in the process to remain in the oxidised/reduced form. A negative $E^\circ$ means that the redox couple is a stronger
 
 Reprint 2026-27
 
@@ -1240,18 +1224,23 @@ Also suggest a technique to investigate the path of the above (a) and (b) redox 
 
 7.14 Consider the reactions :
 
-$$2 \mathrm{S}_2\mathrm{O}_3^{2-}(\mathrm{aq}) + \mathrm{I}_2(\mathrm{s}) \rightarrow \mathrm{S}_4\mathrm{O}_6^{2-}(\mathrm{aq}) + 2\mathrm{I}^-(\mathrm{aq})$$
-
-$$\mathrm{S}_2\mathrm{O}_3^{2-}(\mathrm{aq}) + 2\mathrm{Br}_2(\mathrm{l}) + 5 \mathrm{H}_2\mathrm{O}(\mathrm{l}) \rightarrow 2\mathrm{SO}_4^{2-}(\mathrm{aq}) + 4\mathrm{Br}^-(\mathrm{aq}) + 10\mathrm{H}^+(\mathrm{aq})$$
+$$
+\begin{array}{l}
+2 \mathrm{S}_{2} \mathrm{O}_{3}^{2-}(\mathrm{aq}) + \mathrm{I}_{2}(\mathrm{s}) \rightarrow \mathrm{S}_{4}^{-} \mathrm{O}_{6}^{2-}(\mathrm{aq}) + 2 \mathrm{I}^{-}(\mathrm{aq}) \\
+\mathrm{S}_{2} \mathrm{O}_{3}^{2-}(\mathrm{aq}) + 2 \mathrm{Br}_{2}(\mathrm{l}) + 5 \mathrm{H}_{2} \mathrm{O}(\mathrm{l}) \rightarrow 2 \mathrm{SO}_{4}^{2-}(\mathrm{aq}) + 4 \mathrm{Br}^{-}(\mathrm{aq}) + 10 \mathrm{H}^{+}(\mathrm{aq})
+\end{array}
+$$
 
 Why does the same reductant, thiosulphate react differently with iodine and bromine?
 
 7.15 Justify giving reactions that among halogens, fluorine is the best oxidant and among hydrohalic compounds, hydroiodic acid is the best reductant.
 7.16 Why does the following reaction occur?
 
-$$\mathrm{XeO}_6^{4-}(\mathrm{aq}) + 2\mathrm{F}^-(\mathrm{aq}) + 6\mathrm{H}^+(\mathrm{aq}) \rightarrow \mathrm{XeO}_3(\mathrm{g}) + \mathrm{F}_3(\mathrm{g}) + 3\mathrm{H}_2\mathrm{O}(\mathrm{l})$$
+$$
+\mathrm{XeO}_{6}^{4-}(\mathrm{aq}) + 2 \mathrm{F}^{-}(\mathrm{aq}) + 6 \mathrm{H}^{+}(\mathrm{aq}) \rightarrow \mathrm{XeO}_{3}(\mathrm{g}) + \mathrm{F}_{3}(\mathrm{g}) + 3 \mathrm{H}_{2} \mathrm{O}(\mathrm{l})
+$$
 
-What conclusion about the compound $\mathrm{Na}_4\mathrm{XeO}_6$ (of which $\mathrm{XeO}_6^{4-}$ is a part) can be drawn from the reaction.
+What conclusion about the compound $\mathrm{Na}_{4}\mathrm{XeO}_{6}$ (of which $\mathrm{XeO}_{6}^{4-}$ is a part) can be drawn from the reaction.
 
 7.17 Consider the reactions:
 

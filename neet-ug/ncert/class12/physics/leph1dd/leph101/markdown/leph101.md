@@ -80,7 +80,7 @@ If the sizes of charged bodies are very small as compared to the distances betwe
 
 We have not as yet given a quantitative definition of a charge: we shall follow it up in the next section. We shall tentatively assume that this can be done and proceed. If a system contains two point charges $q_1$ and $q_2$, the total charge of the system is obtained simply by adding
 
-algebraically $q_1$ and $q_2$, i.e., charges add up like real numbers or they are scalars like the mass of a body. If a system contains $n$ charges $q_1$, $q_2$, $q_3$, ..., $q_n$, then the total charge of the system is $q_1 + q_2 + q_3 + \ldots + q_n$. Charge has magnitude but no direction, similar to mass. However, there is one difference between mass and charge. Mass of a body is always positive whereas a charge can be either positive or negative. Proper signs have to be used while adding the charges in a system. For example, the total charge of a system containing five charges +1, +2, -3, +4 and -5, in some arbitrary unit, is (+1) + (+2) + (-3) + (+4) + (-5) = -1 in the same unit.
+algebraically $q_1$ and $q_2$, i.e., charges add up like real numbers or they are scalars like the mass of a body. If a system contains $n$ charges $q_1$, $q_2$, $q_3$, ..., $q_n$, then the total charge of the system is $q_1 + q_2 + q_3 + ... + q_n$. Charge has magnitude but no direction, similar to mass. However, there is one difference between mass and charge. Mass of a body is always positive whereas a charge can be either positive or negative. Proper signs have to be used while adding the charges in a system. For example, the total charge of a system containing five charges +1, +2, -3, +4 and -5, in some arbitrary unit, is (+1) + (+2) + (-3) + (+4) + (-5) = -1 in the same unit.
 
 ### 1.4.2 Charge is conserved
 
@@ -378,7 +378,7 @@ FIGURE 1.6
 
 Solution In the given equilateral triangle ABC of sides of length $l$, if we draw a perpendicular AD to the side BC,
 
-$\mathrm{AD} = \mathrm{AC} \cos 30^\circ = (\sqrt{3}/2) l$ and the distance AO of the centroid O from A is $(2/3) \mathrm{AD} = (1/\sqrt{3}) l$. By symmetry $\mathrm{AO} = \mathrm{BO} = \mathrm{CO}$.
+AD = AC cos $30^\circ = (\sqrt{3}/2) l$ and the distance AO of the centroid O from A is $(2/3) AD = (1/\sqrt{3}) l$. By symmetry AO = BO = CO.
 
 EXAMPLE 1.5
 
@@ -412,13 +412,13 @@ FIGURE 1.7
 
 Solution The forces acting on charge $q$ at A due to charges $q$ at B and $-q$ at C are $\mathbf{F}_{12}$ along BA and $\mathbf{F}_{13}$ along AC respectively, as shown in Fig. 1.7. By the parallelogram law, the total force $\mathbf{F}_1$ on the charge $q$ at A is given by
 
-$\mathbf{F}_1 = F\hat{\mathbf{r}}_1$ where $\hat{\mathbf{r}}_1$ is a unit vector along BC.
+$\mathbf{F}_1 = F \hat{\mathbf{r}}_1$ where $\hat{\mathbf{r}}_1$ is a unit vector along BC.
 
 The force of attraction or repulsion for each pair of charges has the
 
 same magnitude $F = \frac{q^2}{4\pi\varepsilon_0 l^2}$
 
-The total force $\mathbf{F}_2$ on charge $q$ at B is thus $\mathbf{F}_2 = F\hat{\mathbf{r}}_2$, where $\hat{\mathbf{r}}_2$ is a unit vector along AC.
+The total force $\mathbf{F}_2$ on charge $q$ at B is thus $\mathbf{F}_2 = F \hat{\mathbf{r}}_2$, where $\hat{\mathbf{r}}_2$ is a unit vector along AC.
 
 EXAMPLE 1.5
 
@@ -530,7 +530,7 @@ You may wonder why the notion of electric field has been introduced here at all.
 
 For electrostatics, the concept of electric field is convenient, but not really necessary. Electric field is an elegant way of characterising the electrical environment of a system of charges. Electric field at a point in the space around a system of charges tells you the force a unit positive test charge would experience if placed at that point (without disturbing the system). Electric field is a characteristic of the system of charges and is independent of the test charge that you place at a point to determine the field. The term field in physics generally refers to a quantity that is defined at every point in space and may vary from point to point. Electric field is a vector field, since force is a vector quantity.
 
-The true physical significance of the concept of electric field, however, emerges only when we go beyond electrostatics and deal with time-dependent electromagnetic phenomena. Suppose we consider the force between two distant charges $q_1$, $q_2$ in accelerated motion. Now the greatest speed with which a signal or information can go from one point to another is $c$, the speed of light. Thus, the effect of any motion of $q_1$ on $q_2$ cannot
+The true physical significance of the concept of electric field, however, emerges only when we go beyond electrostatics and deal with time-dependent electromagnetic phenomena. Suppose we consider the force between two distant charges $q_1, q_2$ in accelerated motion. Now the greatest speed with which a signal or information can go from one point to another is $c$, the speed of light. Thus, the effect of any motion of $q_1$ on $q_2$ cannot
 
 16
 
@@ -584,11 +584,11 @@ Reprint 2026-27
 
 Example 1.7
 
-$$t _ { p } = \sqrt { \frac { 2 h } { a _ { p } } } = \sqrt { \frac { 2 h m _ { p } } { e E } } = 1 . 3 \times 1 0 ^ { - 7 } \mathrm { s }$$
+$$t _ { p } = { \sqrt { \frac { 2 h } { a _ { p } } } } = { \sqrt { \frac { 2 h m _ { p } } { e E } } } = 1 . 3 \times 1 0 ^ { - 7 } \mathrm { s }$$
 
 Thus, the heavier particle (proton) takes a greater time to fall through the same distance. This is in basic contrast to the situation of 'free fall under gravity' where the time of fall is independent of the mass of the body. Note that in this example we have ignored the acceleration due to gravity in calculating the time of fall. To see if this is justified, let us calculate the acceleration of the proton in the given electric field:
 
-$$\begin{array} { l } { a _ { p } = \frac { e E } { m _ { p } } } \\ { = \frac { ( 1 . 6 \times 1 0 ^ { - 1 9 } \mathrm { C } ) \times ( 2 . 0 \times 1 0 ^ { 4 } \mathrm { N C } ^ { - 1 } ) } { 1 . 6 7 \times 1 0 ^ { - 2 7 } \mathrm { k g } } } \\ { = 1 . 9 \times 1 0 ^ { 1 2 } \mathrm { m s } ^ { - 2 } } \end{array}$$
+$$\begin{array} { l } { a _ { p } = { \frac { e E } { m _ { p } } } } \\ { = { \frac { ( 1 . 6 \times 1 0 ^ { - 1 9 } \mathrm { ~ C } ) \times ( 2 . 0 \times 1 0 ^ { 4 } \mathrm { ~ N ~ C } ^ { - 1 } ) } { 1 . 6 7 \times 1 0 ^ { - 2 7 } \mathrm { ~ k g } } } } \\ { = 1 . 9 \times 1 0 ^ { 1 2 } \mathrm { ~ m ~ s } ^ { - 2 } } \end{array}$$
 
 which is enormous compared to the value of g (9.8 m s⁻²), the acceleration due to gravity. The acceleration of the electron is even greater. Thus, the effect of acceleration due to gravity can be ignored in this example.
 
@@ -600,11 +600,11 @@ FIGURE 1.11
 
 Solution The electric field vector E₁ₐ at A due to the positive charge q₁ points towards the right and has a magnitude
 
-$$E _ { 1 \mathrm { A } } = { \frac { ( 9 \times 1 0 ^ { 9 } \mathrm { N m } ^ { 2 } \mathrm { C } ^ { - 2 } ) \times ( 1 0 ^ { - 8 } \mathrm { C } ) } { ( 0 . 0 5 \mathrm { m } ) ^ { 2 } } } = 3 . 6 \times 1 0 ^ { 4 } \mathrm { N C } ^ { - 1 }$$
+$$E _ { 1 \mathrm { A } } = { \frac { ( 9 \times 1 0 ^ { 9 } \mathrm { N m } ^ { 2 } \mathrm { C } ^ { - 2 } ) \times ( 1 0 ^ { - 8 } \mathrm { C } ) } { ( 0 . 0 5 \mathrm { m } ) ^ { 2 } } } = 3 . 6 \times 1 0 ^ { 4 } \mathrm { ~ N ~ C } ^ { - 1 }$$
 
 The electric field vector E₂ₐ at A due to the negative charge q₂ points towards the right and has the same magnitude. Hence the magnitude of the total electric field Eₐ at A is
 
-$$E _ { \mathrm { A } } = E _ { 1 \mathrm { A } } + E _ { 2 \mathrm { A } } = 7 . 2 \times 1 0 ^ { 4 } \mathrm { N C } ^ { - 1 }$$
+$$E _ { \mathrm { A } } = E _ { 1 \mathrm { A } } + E _ { 2 \mathrm { A } } = 7 . 2 \times 1 0 ^ { 4 } \mathrm { ~ N ~ C } ^ { - 1 }$$
 
 Eₐ is directed toward the right.
 
@@ -618,11 +618,11 @@ Electric Charges and Fields
 
 The electric field vector $\mathbf{E}_{1\mathrm{B}}$ at B due to the positive charge $q_{1}$ points towards the left and has a magnitude
 
-$$E_{1\mathrm{B}} = \frac{(9 \times 10^{9} \mathrm{Nm}^{2}\mathrm{C}^{-2}) \times (10^{-8}\mathrm{C})}{(0.05 \mathrm{m})^{2}} = 3.6 \times 10^{4} \mathrm{N} \mathrm{C}^{-1}$$
+$$E_{1\mathrm{B}} = \frac{(9 \times 10^{9} \mathrm{Nm}^{2} \mathrm{C}^{-2}) \times (10^{-8} \mathrm{C})}{(0.05 \mathrm{m})^{2}} = 3.6 \times 10^{4} \mathrm{N} \mathrm{C}^{-1}$$
 
 The electric field vector $\mathbf{E}_{2\mathrm{B}}$ at B due to the negative charge $q_{2}$ points towards the right and has a magnitude
 
-$$E_{2\mathrm{B}} = \frac{(9 \times 10^{9} \mathrm{Nm}^{2}\mathrm{C}^{-2}) \times (10^{-8}\mathrm{C})}{(0.15 \mathrm{m})^{2}} = 4 \times 10^{3} \mathrm{N} \mathrm{C}^{-1}$$
+$$E_{2\mathrm{B}} = \frac{(9 \times 10^{9} \mathrm{Nm}^{2} \mathrm{C}^{-2}) \times (10^{-8} \mathrm{C})}{(0.15 \mathrm{m})^{2}} = 4 \times 10^{3} \mathrm{N} \mathrm{C}^{-1}$$
 
 The magnitude of the total electric field at B is
 
@@ -632,7 +632,7 @@ $\mathbf{E}_{\mathrm{B}}$ is directed towards the left.
 
 The magnitude of each electric field vector at point C, due to charge $q_{1}$ and $q_{2}$ is
 
-$$E_{1\mathrm{C}} = E_{2\mathrm{C}} = \frac{(9 \times 10^{9} \mathrm{Nm}^{2}\mathrm{C}^{-2}) \times (10^{-8}\mathrm{C})}{(0.10 \mathrm{m})^{2}} = 9 \times 10^{3} \mathrm{N} \mathrm{C}^{-1}$$
+$$E_{1\mathrm{C}} = E_{2\mathrm{C}} = \frac{(9 \times 10^{9} \mathrm{Nm}^{2} \mathrm{C}^{-2}) \times (10^{-8} \mathrm{C})}{(0.10 \mathrm{m})^{2}} = 9 \times 10^{3} \mathrm{N} \mathrm{C}^{-1}$$
 
 The directions in which these two vectors point are indicated in Fig. 1.11. The resultant of these two vectors is
 
@@ -971,7 +971,7 @@ Magnitude of torque = q E × 2 a sinθ
 
 Its direction is normal to the plane of the paper, coming out of it.
 
-The magnitude of \(\mathbf{p} \times \mathbf{E}\) is also \(pE\sin \theta\) and its direction is normal to the paper, coming out of it. Thus,
+The magnitude of \(\mathbf{p} \times \mathbf{E}\) is also \(pE\sin\theta\) and its direction is normal to the paper, coming out of it. Thus,
 
 \[
 \tau = \mathbf {p} \times \mathbf {E} \tag {1.22}
@@ -1561,25 +1561,44 @@ Physics
 
 # EXERCISES
 
-1.1 What is the force between two small charged spheres having charges of 2 × 10⁻⁷C and 3 × 10⁻⁷C placed 30 cm apart in air?
-1.2 The electrostatic force on a small sphere of charge 0.4 μC due to another small sphere of charge -0.8 μC in air is 0.2 N. (a) What is the distance between the two spheres? (b) What is the force on the second sphere due to the first?
-1.3 Check that the ratio ke²/G mₑmₚ is dimensionless. Look up a Table of Physical Constants and determine the value of this ratio. What does the ratio signify?
+1.1 What is the force between two small charged spheres having charges of $2 \times 10^{-7}$ C and $3 \times 10^{-7}$ C placed 30 cm apart in air?
+
+1.2 The electrostatic force on a small sphere of charge 0.4 $\mu$C due to another small sphere of charge -0.8 $\mu$C in air is 0.2 N. (a) What is the distance between the two spheres? (b) What is the force on the second sphere due to the first?
+
+1.3 Check that the ratio $ke^2/G m_e m_p$ is dimensionless. Look up a Table of Physical Constants and determine the value of this ratio. What does the ratio signify?
+
 1.4 (a) Explain the meaning of the statement 'electric charge of a body is quantised'.
+
 (b) Why can one ignore quantisation of electric charge when dealing with macroscopic i.e., large scale charges?
+
 1.5 When a glass rod is rubbed with a silk cloth, charges appear on both. A similar phenomenon is observed with many other pairs of bodies. Explain how this observation is consistent with the law of conservation of charge.
-1.6 Four point charges qₐ = 2 μC, qʙ = -5 μC, q꜀ = 2 μC, and qʙ = -5 μC are located at the corners of a square ABCD of side 10 cm. What is the force on a charge of 1 μC placed at the centre of the square?
+
+1.6 Four point charges $q_A = 2$ $\mu$C, $q_B = -5$ $\mu$C, $q_C = 2$ $\mu$C, and $q_D = -5$ $\mu$C are located at the corners of a square ABCD of side 10 cm. What is the force on a charge of 1 $\mu$C placed at the centre of the square?
+
 1.7 (a) An electrostatic field line is a continuous curve. That is, a field line cannot have sudden breaks. Why not?
+
 (b) Explain why two field lines never cross each other at any point?
-1.8 Two point charges qₐ = 3 μC and qʙ = -3 μC are located 20 cm apart in vacuum.
+
+1.8 Two point charges $q_A = 3$ $\mu$C and $q_B = -3$ $\mu$C are located 20 cm apart in vacuum.
+
 (a) What is the electric field at the midpoint O of the line AB joining the two charges?
-(b) If a negative test charge of magnitude 1.5 × 10⁻⁹ C is placed at this point, what is the force experienced by the test charge?
-1.9 A system has two charges qₐ = 2.5 × 10⁻⁷ C and qʙ = -2.5 × 10⁻⁷ C located at points A: (0, 0, -15 cm) and B: (0, 0, +15 cm), respectively. What are the total charge and electric dipole moment of the system?
-1.10 An electric dipole with dipole moment 4 × 10⁻⁹ C m is aligned at 30° with the direction of a uniform electric field of magnitude 5 × 10⁴ NC⁻¹. Calculate the magnitude of the torque acting on the dipole.
-1.11 A polythene piece rubbed with wool is found to have a negative charge of 3 × 10⁻⁷ C.
+
+(b) If a negative test charge of magnitude $1.5 \times 10^{-9}$ C is placed at this point, what is the force experienced by the test charge?
+
+1.9 A system has two charges $q_A = 2.5 \times 10^{-7}$ C and $q_B = -2.5 \times 10^{-7}$ C located at points A: (0, 0, -15 cm) and B: (0, 0, +15 cm), respectively. What are the total charge and electric dipole moment of the system?
+
+1.10 An electric dipole with dipole moment $4 \times 10^{-9}$ C m is aligned at 30° with the direction of a uniform electric field of magnitude $5 \times 10^4$ NC$^{-1}$. Calculate the magnitude of the torque acting on the dipole.
+
+1.11 A polythene piece rubbed with wool is found to have a negative charge of $3 \times 10^{-7}$ C.
+
 (a) Estimate the number of electrons transferred (from which to which?)
+
 (b) Is there a transfer of mass from wool to polythene?
-1.12 (a) Two insulated charged copper spheres A and B have their centres separated by a distance of 50 cm. What is the mutual force of electrostatic repulsion if the charge on each is 6.5 × 10⁻⁷ C? The radii of A and B are negligible compared to the distance of separation.
+
+1.12 (a) Two insulated charged copper spheres A and B have their centres separated by a distance of 50 cm. What is the mutual force of electrostatic repulsion if the charge on each is $6.5 \times 10^{-7}$ C? The radii of A and B are negligible compared to the distance of separation.
+
 (b) What is the force of repulsion if each sphere is charged double the above amount, and the distance between them is halved?
+
 1.13 Figure 1.30 shows tracks of three charged particles in a uniform electrostatic field. Give the signs of the three charges. Which particle has the highest charge to mass ratio?
 
 42

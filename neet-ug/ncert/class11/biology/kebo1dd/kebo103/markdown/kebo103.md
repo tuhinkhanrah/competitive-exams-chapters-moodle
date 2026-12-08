@@ -46,7 +46,7 @@ PLANT KINGDOM
 
 ![img-1.jpeg](img-1.jpeg)
 
-**Figure 3.1** Algae : (a) Green algae (i) *Volvox* (ii) *Ulothrix* (b) Brown algae (i) *Laminaria* (ii) *Fucus* (iii) *Dictyota* (c) Red algae (i) *Porphyra* (ii) *Polysiphonia*
+Figure 3.1 Algae : (a) Green algae (i) Volvox (ii) Ulothrix (b) Brown algae (i) Laminaria (ii) Fucus (iii) Dictyota (c) Red algae (i) Porphyra (ii) Polysiphonia
 
 Reprint 2026-27
 

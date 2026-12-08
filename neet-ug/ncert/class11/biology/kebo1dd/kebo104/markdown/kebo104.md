@@ -187,13 +187,13 @@ BIOLOGY
 
 ![img-13.jpeg](img-13.jpeg)
 
-**Figure 4.12** Examples of Arthropoda:
+**Figure 4.12** Examples of Arthropoda :
 (a) Locust (b) Butterfly
 (c) Scorpion (d) Prawn
 
 ![img-14.jpeg](img-14.jpeg)
 
-**Figure 4.13** Examples of Mollusca:
+**Figure 4.13** Examples of Mollusca :
 (a) *Pila* (b) *Octopus*
 
 ### 4.2.7 Phylum – Arthropoda

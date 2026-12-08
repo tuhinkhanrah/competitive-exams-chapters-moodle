@@ -113,7 +113,7 @@ An expression for magnetic potential energy can be obtained on lines similar to 
 
 The magnetic potential energy $U_m$ is given by
 
-$$\begin{aligned} U_m &= \int \tau(\theta) d\theta \\ &= \int mB \sin\theta d\theta = -mB \cos\theta \\ &= -\mathbf{m} \cdot \mathbf{B} \tag{5.3} \end{aligned}$$
+$$\begin{array}{l} U_m = \int \tau(\theta) d\theta \\ = \int mB \sin\theta d\theta = -mB \cos\theta \\ = -\mathbf{m} \cdot \mathbf{B} \tag{5.3} \end{array}$$
 
 We have emphasised in Chapter 2 that the zero of potential energy can be fixed at one's convenience. Taking the constant of integration to be zero means fixing the zero of potential energy at $\theta = 90^\circ$, i.e., when the needle is perpendicular to the field. Equation (5.3) shows that potential energy is minimum ($= -mB$) at $\theta = 0^\circ$ (most stable position) and maximum ($= +mB$) at $\theta = 180^\circ$ (most unstable position).
 
@@ -373,25 +373,25 @@ $$\mathbf{B}_{\mathrm{m}} = \mu_{0} \mathbf{M} \tag{5.10}$$
 
 where $\mu_{0}$ is the same constant (permeability of vacuum) that appears in Biot-Savart's law.
 
-It is convenient to introduce another vector field $\mathbf{H}$, called the magnetic intensity, which is defined by
+It is convenient to introduce another vector field $\mathbf{H}$, called the *magnetic intensity*, which is defined by
 
 $$\mathbf{H} = \frac{\mathbf{B}}{\mu_{0}} - \mathbf{M} \tag{5.11}$$
 
-where $\mathbf{H}$ has the same dimensions as $\mathbf{M}$ and is measured in units of A m$^{-1}$. Thus, the total magnetic field $\mathbf{B}$ is written as
+where $\mathbf{H}$ has the same dimensions as $\mathbf{M}$ and is measured in units of $\mathrm{A} \, \mathrm{m}^{-1}$. Thus, the total magnetic field $\mathbf{B}$ is written as
 
 $$\mathbf{B} = \mu_{0} (\mathbf{H} + \mathbf{M}) \tag{5.12}$$
 
-We repeat our defining procedure. We have partitioned the contribution to the total magnetic field inside the sample into two parts: one, due to external factors such as the current in the solenoid. This is represented by $\mathbf{H}$. The other is due to the specific nature of the magnetic material, namely $\mathbf{M}$. The latter quantity can be influenced by external factors. This influence is mathematically expressed as
+We repeat our defining procedure. We have partitioned the contribution to the total magnetic field inside the sample into two parts: *one*, due to external factors such as the current in the solenoid. This is represented by $\mathbf{H}$. The *other* is due to the specific nature of the magnetic material, namely $\mathbf{M}$. The latter quantity can be influenced by external factors. This influence is mathematically expressed as
 
 $$\mathbf{M} = \chi \mathbf{H} \tag{5.13}$$
 
-where $\chi$, a dimensionless quantity, is appropriately called the magnetic susceptibility. It is a measure of how a magnetic material responds to an external field. $\chi$ is small and positive for materials, which are called paramagnetic. It is small and negative for materials, which are termed diamagnetic. In the latter case $\mathbf{M}$ and $\mathbf{H}$ are opposite in direction. From Eqs. (5.12) and (5.13) we obtain,
+where $\chi$, a dimensionless quantity, is appropriately called the *magnetic susceptibility*. It is a measure of how a magnetic material responds to an external field. $\chi$ is small and positive for materials, which are called *paramagnetic*. It is small and negative for materials, which are termed *diamagnetic*. In the latter case $\mathbf{M}$ and $\mathbf{H}$ are opposite in direction. From Eqs. (5.12) and (5.13) we obtain,
 
 $$\mathbf{B} = \mu_{0} (1 + \chi) \mathbf{H} \tag{5.14}$$
 
-$$\begin{array}{l} = \mu_{0} \mu_{\mathrm{r}} \mathbf{H} \\ = \mu \mathbf{H} \tag{5.15} \end{array}$$
+$$\begin{aligned} &= \mu_{0} \mu_{\mathrm{r}} \mathbf{H} \\ &= \mu \mathbf{H} \tag{5.15} \end{aligned}$$
 
-where $\mu_{\mathrm{r}} = 1 + \chi$, is a dimensionless quantity called the relative magnetic permeability of the substance. It is the analog of the dielectric constant in electrostatics. The magnetic permeability of the substance is $\mu$ and it has the same dimensions and units as $\mu_{0}$;
+where $\mu_{\mathrm{r}} = 1 + \chi$, is a dimensionless quantity called the *relative magnetic permeability* of the substance. It is the analog of the dielectric constant in electrostatics. The *magnetic permeability* of the substance is $\mu$ and it has the same dimensions and units as $\mu_{0}$;
 
 $$\mu = \mu_{0} \mu_{\mathrm{r}} = \mu_{0} (1 + \chi).$$
 
@@ -399,7 +399,7 @@ The three quantities $\chi$, $\mu_{\mathrm{r}}$ and $\mu$ are interrelated and o
 
 Example 5.5
 
-Example 5.5 A solenoid has a core of a material with relative permeability 400. The windings of the solenoid are insulated from the core and carry a current of 2A. If the number of turns is 1000 per metre, calculate (a) $H$, (b) $M$, (c) $B$ and (d) the magnetising current $I_{\mathrm{m}}$.
+**Example 5.5** A solenoid has a core of a material with relative permeability 400. The windings of the solenoid are insulated from the core and carry a current of 2A. If the number of turns is 1000 per metre, calculate (a) $H$, (b) $M$, (c) $B$ and (d) the magnetising current $I_{\mathrm{m}}$.
 
 146
 
@@ -440,12 +440,6 @@ TABLE 5.2
 |  \( 0 \leq \mu_{r} < 1 \) | \( 1 < \mu_{r} < 1 + \varepsilon \) | \( \mu_{r} >> 1 \)  |
 |  \( \mu < \mu_{0} \) | \( \mu > \mu_{0} \) | \( \mu >> \mu_{0} \)  |
 
-#### 5.5.1 Diamagnetism
-
-Diamagnetic substances are those which have tendency to move from stronger to the weaker part of the external magnetic field. In other words, unlike the way a magnet attracts metals like iron, it would repel a diamagnetic substance.
-
-Figure 5.7(a) shows a bar of diamagnetic material placed in an external magnetic field. The field lines are repelled or expelled and the field inside the material is reduced. In most cases, this reduction is slight, being one part in \(10^{5}\). When placed in a non-uniform magnetic field, the bar will tend to move from high to low field.
-
 ![img-16.jpeg](img-16.jpeg)
 
 (a)
@@ -453,6 +447,12 @@ Figure 5.7(a) shows a bar of diamagnetic material placed in an external magnetic
 ![img-17.jpeg](img-17.jpeg)
 
 (b)
+
+#### 5.5.1 Diamagnetism
+
+Diamagnetic substances are those which have tendency to move from stronger to the weaker part of the external magnetic field. In other words, unlike the way a magnet attracts metals like iron, it would repel a diamagnetic substance.
+
+Figure 5.7(a) shows a bar of diamagnetic material placed in an external magnetic field. The field lines are repelled or expelled and the field inside the material is reduced. In most cases, this reduction is slight, being one part in \(10^{5}\). When placed in a non-uniform magnetic field, the bar will tend to move from high to low field.
 
 # FIGURE 5.7
 
@@ -465,7 +465,7 @@ Behaviour of magnetic field lines near a
 
 Reprint 2026-27
 
-Physics
+# Physics
 
 The simplest explanation for diamagnetism is as follows. Electrons in an atom orbiting around nucleus possess orbital angular momentum. These orbiting electrons are equivalent to current-carrying loop and thus possess orbital magnetic moment. Diamagnetic substances are the ones in which resultant magnetic moment in an atom is zero. When magnetic field is applied, those electrons having orbital magnetic moment in the same direction slow down and those in the opposite direction speed up. This happens due to induced current in accordance with Lenz's law which you will study in Chapter 6. Thus, the substance develops a net magnetic moment in direction opposite to that of the applied field and hence repulsion.
 

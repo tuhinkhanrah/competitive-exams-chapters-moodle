@@ -356,7 +356,7 @@ PHYSICS
 
 (b)
 
-Fig. 7.8 (b) g at a depth d. In this case only the smaller sphere of radius  \( (R_{E}-d) \)  contributes to g.
+Fig. 7.8 (b) g at a depth d. In this case only the smaller sphere of radius ( \( R_{E}-d \) ) contributes to g.
 
 Thus the force on the point mass is
 
@@ -370,7 +370,7 @@ Substituting for \(\mathbf{M}_{\mathrm{s}}\) from above, we get
 F (d) = G M _ {E} m \left(R _ {E} - d\right) / R _ {E} ^ {3} \tag {7.18}
 \]
 
-and hence the acceleration due to gravity at a depth d,
+and hence the acceleration due to gravity at a depth \(d\),
 
 \[
 g (d) = \frac {F (d)}{m} \text { is }
@@ -405,7 +405,7 @@ W _ {1 2} = \text { Force } \times \text { displacement }
 If we associate a potential energy \( W(h) \) at a point at a height \( h \) above the surface such that
 
 \[
-W (h) = m g h + W _ {0} \tag {7.21}
+W (h) = m g h + W _ {\circ} \tag {7.21}
 \]
 
 (where \(W_{0} =\) constant);
@@ -416,7 +416,7 @@ then it is clear that
 W _ {1 2} = W (h _ {2}) - W (h _ {1}) \tag {7.22}
 \]
 
-The work done in moving the particle is just the difference of potential energy between its final and initial positions. Observe that the constant \( W_{0} \) cancels out in Eq. (7.22). Setting \( h = 0 \) in the last equation, we get \( W(h = 0) = W_{0} \). \( h = 0 \) means points on the surface of the earth. Thus, \( W_{0} \) is the potential energy on the surface of the earth.
+The work done in moving the particle is just the difference of potential energy between its final and initial positions. Observe that the constant \( W_{\mathrm{o}} \) cancels out in Eq. (7.22). Setting \( h = 0 \) in the last equation, we get \( W(h = 0) = W_{\mathrm{o}} \). \( h = 0 \) means points on the surface of the earth. Thus, \( W_{\mathrm{o}} \) is the potential energy on the surface of the earth.
 
 If we consider points at arbitrary distance from the surface of the earth, the result just derived is not valid since the assumption that the gravitational force mg is a constant is no longer valid. However, from our discussion we know that a point outside the earth, the force of gravitation on a particle directed towards the centre of the earth is
 
@@ -434,7 +434,7 @@ W _ {1 2} = \int_ {r _ {1}} ^ {r _ {2}} \frac {G M _ {E} m}{r ^ {2}} \mathrm{d} 
 = - G M _ {E} m \left(\frac {1}{r _ {2}} - \frac {1}{r _ {1}}\right) \tag {7.24}
 \]
 
-In place of Eq. (7.21), we can thus associate a potential energy  \( W(r) \)  at a distance r, such that
+In place of Eq. (7.21), we can thus associate a potential energy \( W(r) \) at a distance \( r \), such that
 
 Reprint 2026-27
 
@@ -785,13 +785,13 @@ Reprint 2026-27
 
 PHYSICS
 
-$$g(h) = g(0) \left( 1 - \frac{2h}{R_E} \right) \quad \text{where } g(0) = \frac{G M_E}{R_E^2}$$
+$$g(h) = g(0)\left(1 - \frac{2h}{R_E}\right) \text{ where } g(0) = \frac{G M_E}{R_E^2}$$
 
 (b) at depth $d$ below the earth's surface is
 
-$$g(d) = \frac{G M_E}{R_E^2} \left( 1 - \frac{d}{R_E} \right) = g(0) \left( 1 - \frac{d}{R_E} \right)$$
+$$g(d) = \frac{G M_E}{R_E^2} \left(1 - \frac{d}{R_E}\right) = g(0)\left(1 - \frac{d}{R_E}\right)$$
 
-5. The gravitational force is a conservative force, and therefore a potential energy function can be defined. The gravitational potential energy associated with two particles separated by a distance $r$ is given by
+5. The gravitational force is a conservative force, and therefore a potential energy function can be defined. The *gravitational potential energy* associated with two particles separated by a distance $r$ is given by
 
 $$V = - \frac{G m_1 m_2}{r}$$
 
@@ -820,12 +820,11 @@ $$v_e = \sqrt{\frac{2 G M_E}{R_E}} = \sqrt{2 g R_E}$$
 and has a value of 11.2 km s$^{-1}$.
 
 9. If a particle is outside a uniform spherical shell or solid sphere with a spherically symmetric internal mass distribution, the sphere attracts the particle as though the mass of the sphere or shell were concentrated at the centre of the sphere.
-
 10. If a particle is inside a uniform spherical shell, the gravitational force on the particle is zero. If a particle is inside a homogeneous solid sphere, the force on the particle acts toward the centre of the sphere. This force is exerted by the spherical mass interior to the particle.
 
 |  Physical Quantity | Symbol | Dimensions | Unit | Remarks  |
 | --- | --- | --- | --- | --- |
-|  Gravitational Constant | G | [M^{-1} L^{-1} T^{-1}] | N m^{3} kg^{-1} | 6.67×10^{-11}  |
+|  Gravitational Constant | G | [M^{-1} L^{-1} T^{-1}] | N m^{2} kg^{-1} | 6.67×10^{-11}  |
 |  Gravitational Potential Energy | V(r) | [M L^{-1} T^{-1}] | J | $$- \frac{G M m}{r}$$ (scalar)  |
 |  Gravitational Potential | U(r) | [L^{-1} T^{-1}] | J kg^{-1} | $$- \frac{G M}{r}$$ (scalar)  |
 |  Gravitational Intensity | E or g | [L T^{-1}] | m s^{-1} | $$\frac{G M}{r^2} r$$ (vector)  |

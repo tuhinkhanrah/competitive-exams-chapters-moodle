@@ -62,8 +62,6 @@ $N$ - neutron number = number of neutrons [13.4(b)]
 
 $A$ - mass number = $Z + N$
 
-= total number of protons and neutrons [13.4(c)]
-
 One also uses the term nucleon for a proton or a neutron. Thus the number of nucleons in an atom is its mass number $A$.
 
 Nuclear species or nuclides are shown by the notation ${}_Z^A X$ where $X$ is the chemical symbol of the species. For example, the nucleus of gold is denoted by ${}_{79}^{197}Au$. It contains 197 nucleons, of which 79 are protons and the rest 118 are neutrons.
@@ -348,35 +346,51 @@ Reprint 2026-27
 
 315
 
-# Physics
+[Non-Text]
 
-deuterons combine to form the light isotope of helium. In reaction (13.13c), two deuterons combine to form a triton and a proton. For fusion to take place, the two nuclei must come close enough so that attractive short-range nuclear force is able to affect them. However, since they are both positively charged particles, they experience coulomb repulsion. They, therefore, must have enough energy to overcome this coulomb barrier. The height of the barrier depends on the charges and radii of the two interacting nuclei. It can be shown, for example, that the barrier height for two protons is ~ 400 keV, and is higher for nuclei with higher charges. We can estimate the temperature at which two protons in a proton gas would (averagely) have enough energy to overcome the coulomb barrier:
+Physics
 
-$$(3/2)k T = K \simeq 400 \text{ keV, which gives } T \sim 3 \times 10^9 \text{ K.}$$
+deuterons combine to form the light isotope of helium. In reaction (13.13c), two deuterons combine to form a triton and a proton. For fusion to take place, the two nuclei must come close enough so that attractive short-range nuclear force is able to affect them. However, since they are both positively charged particles, they experience coulomb repulsion. They, therefore, must have enough energy to overcome this coulomb barrier. The height of the barrier depends on the charges and radii of the two interacting nuclei. It can be shown, for example, that the barrier height for two protons is \(\sim 400\mathrm{keV}\), and is higher for nuclei with higher charges. We can estimate the temperature at which two protons in a proton gas would (averagely) have enough energy to overcome the coulomb barrier:
+
+\[
+(3 / 2) k T = K \simeq 4 0 0 \mathrm{keV}, \text {   which   gives   } T \sim 3 \times 1 0 ^ {9} \mathrm{K}.
+\]
 
 When fusion is achieved by raising the temperature of the system so that particles have enough kinetic energy to overcome the coulomb repulsive behaviour, it is called thermonuclear fusion.
 
-Thermonuclear fusion is the source of energy output in the interior of stars. The interior of the sun has a temperature of $1.5 \times 10^7$ K, which is considerably less than the estimated temperature required for fusion of particles of average energy. Clearly, fusion in the sun involves protons whose energies are much above the average energy.
+Thermonuclear fusion is the source of energy output in the interior of stars. The interior of the sun has a temperature of  \( 1.5 \times 10^{7} \)  K, which is considerably less than the estimated temperature required for fusion of particles of average energy. Clearly, fusion in the sun involves protons whose energies are much above the average energy.
 
 The fusion reaction in the sun is a multi-step process in which the hydrogen is burned into helium. Thus, the fuel in the sun is the hydrogen in its core. The proton-proton (p, p) cycle by which this occurs is represented by the following sets of reactions:
 
-$${}_{1}^{1}\text{H} + {}_{1}^{1}\text{H} \rightarrow {}_{1}^{2}\text{H} + e^{+} + \nu + 0.42 \text{ MeV} \tag{i}$$
+\[
+{ } _ { 1 } ^ { 1 } \mathrm{H} + { } _ { 1 } ^ { 1 } \mathrm{H} \rightarrow { } _ { 1 } ^ { 2 } \mathrm{H} + e ^ { * } + \nu + 0 . 4 2 \mathrm{MeV} \tag {i}
+\]
 
-$$e^{+} + e^{-} \rightarrow \gamma + \gamma + 1.02 \text{ MeV} \tag{ii}$$
+\[
+e ^ {*} + e ^ {-} \rightarrow \gamma + \gamma + 1. 0 2 \mathrm{MeV} \tag {ii}
+\]
 
-$${}_{1}^{2}\text{H} + {}_{1}^{1}\text{H} \rightarrow {}_{2}^{3}\text{He} + \gamma + 5.49 \text{ MeV} \tag{iii}$$
+\[
+{ } _ { 1 } ^ { 2 } \mathrm{H} + { } _ { 1 } ^ { 1 } \mathrm{H} \rightarrow { } _ { 2 } ^ { 3 } \mathrm{He} + \gamma + 5 . 4 9 \mathrm{MeV} \tag {iii}
+\]
 
-$${}_{2}^{3}\text{He} + {}_{2}^{3}\text{He} \rightarrow {}_{2}^{4}\text{He} + {}_{1}^{1}\text{H} + {}_{1}^{1}\text{H} + 12.86 \text{ MeV} \tag{iv} \tag{13.14}$$
+\[
+{ } _ { 2 } ^ { 3 } \mathrm{He} + { } _ { 2 } ^ { 3 } \mathrm{He} \rightarrow { } _ { 2 } ^ { 4 } \mathrm{He} + { } _ { 1 } ^ { 1 } \mathrm{H} + { } _ { 1 } ^ { 1 } \mathrm{H} + 1 2 . 8 6 \mathrm{MeV} ( \mathrm{iv} ) \tag {13.14}
+\]
 
-For the fourth reaction to occur, the first three reactions must occur twice, in which case two light helium nuclei unite to form ordinary helium nucleus. If we consider the combination $2(\text{i}) + 2(\text{ii}) + 2(\text{iii}) + (\text{iv})$, the net effect is
+For the fourth reaction to occur, the first three reactions must occur twice, in which case two light helium nuclei unite to form ordinary helium nucleus. If we consider the combination  \( 2(\mathrm{i}) + 2(\mathrm{ii}) + 2(\mathrm{iii}) + (\mathrm{iv}) \) , the net effect is
 
-$$4{}_{1}^{1}\text{H} + 2e^{-} \rightarrow {}_{2}^{4}\text{He} + 2\nu + 6\gamma + 26.7 \text{ MeV}$$
+\[
+4 _ {1} ^ {1} \mathrm{H} + 2 e ^ {-} \rightarrow_ {2} ^ {4} \mathrm{He} + 2 \nu + 6 \gamma + 2 6. 7 \mathrm{MeV}
+\]
 
-$$\text{or } (4{}_{1}^{1}\text{H} + 4e^{-}) \rightarrow ({}_{2}^{4}\text{He} + 2e^{-}) + 2\nu + 6\gamma + 26.7 \text{ MeV} \tag{13.15}$$
+\[
+\text { or } (4 _ {1} ^ {1} \mathrm{H} + 4 e ^ {-}) \rightarrow (^ {4} _ {2} \mathrm{He} + 2 e ^ {-}) + 2 \nu + 6 \gamma + 2 6. 7 \mathrm{MeV} \tag {13.15}
+\]
 
-Thus, four hydrogen atoms combine to form an ${}_{2}^{4}\text{He}$ atom with a release of 26.7 MeV of energy.
+Thus, four hydrogen atoms combine to form an  \( {}^{4}_{2}He \)  atom with a release of 26.7 MeV of energy.
 
-Helium is not the only element that can be synthesized in the interior of a star. As the hydrogen in the core gets depleted and becomes helium, the core starts to cool. The star begins to collapse under its own gravity which increases the temperature of the core. If this temperature increases to about $10^8$ K, fusion takes place again, this time of helium nuclei into carbon. This kind of process can generate through fusion higher and higher mass number elements. But elements more massive than those near the peak of the binding energy curve in Fig. 13.1 cannot be so produced.
+Helium is not the only element that can be synthesized in the interior of a star. As the hydrogen in the core gets depleted and becomes helium, the core starts to cool. The star begins to collapse under its own gravity which increases the temperature of the core. If this temperature increases to about  \( 10^{8} \)  K, fusion takes place again, this time of helium nuclei into carbon. This kind of process can generate through fusion higher and higher mass number elements. But elements more massive than those near the peak of the binding energy curve in Fig. 13.1 cannot be so produced.
 
 316
 
@@ -476,7 +490,7 @@ Reprint 2026-27
 
 Physics
 
-### POINTS TO PONDER
+# POINTS TO PONDER
 
 1. The density of nuclear matter is independent of the size of the nucleus. The mass density of the atom does not follow this rule.
 2. The radius of a nucleus determined by electron scattering is found to be slightly different from that determined by alpha-particle scattering. This is because electron scattering senses the charge distribution of the nucleus, whereas alpha and similar particles sense the nuclear matter.
@@ -519,37 +533,39 @@ $$m_{2\mathrm{He}}^4 = 4.002603 \mathrm{u}$$
 
 $$m_{\mathrm{e}} = 0.000548 \mathrm{u}$$
 
-13.1 Obtain the binding energy (in MeV) of a nitrogen nucleus \(\left( \begin{array}{c}14\\ 7\end{array} \mathrm{N}\right)\), given \(m\left( \begin{array}{c}14\\ 7\end{array} \mathrm{N}\right) = 14.00307\mathrm{u}\)
-13.2 Obtain the binding energy of the nuclei \( \frac{56}{26}\mathrm{Fe} \) and \( \frac{209}{83}\mathrm{Bi} \) in units of MeV from the following data:
+13.1 Obtain the binding energy (in MeV) of a nitrogen nucleus $\binom{^{14}_{7}\mathrm{N}}{}$, given $m\binom{^{14}_{7}\mathrm{N}}{=14.00307 \mathrm{u}}$
 
-$$m\left( \begin{array}{c} 56 \\ 26 \end{array} \mathrm{Fe} \right) = 55.934939 \mathrm{u} \quad m\left( \begin{array}{c} 209 \\ 83 \end{array} \mathrm{Bi} \right) = 208.980388 \mathrm{u}$$
+13.2 Obtain the binding energy of the nuclei $^{56}_{26}\mathrm{Fe}$ and $^{209}_{83}\mathrm{Bi}$ in units of MeV from the following data:
 
-13.3 A given coin has a mass of \(3.0\mathrm{g}\). Calculate the nuclear energy that would be required to separate all the neutrons and protons from each other. For simplicity assume that the coin is entirely made of \(^{63}_{29}\mathrm{Cu}\) atoms (of mass 62.92960 u).
-13.4 Obtain approximately the ratio of the nuclear radii of the gold isotope \( \frac{197}{79}\mathrm{Au} \) and the silver isotope \( \frac{107}{47}\mathrm{Ag} \).
-13.5 The \(Q\) value of a nuclear reaction \(A + b\rightarrow C + d\) is defined by
+$$m\binom{^{56}_{26}\mathrm{Fe}}{=55.934939 \mathrm{u}} \quad m\binom{^{209}_{83}\mathrm{Bi}}{=208.980388 \mathrm{u}}$$
 
-$$Q = [m_A + m_b - m_C - m_d]c^2$$
+13.3 A given coin has a mass of 3.0 g. Calculate the nuclear energy that would be required to separate all the neutrons and protons from each other. For simplicity assume that the coin is entirely made of $^{63}_{29}\mathrm{Cu}$ atoms (of mass 62.92960 u).
+
+13.4 Obtain approximately the ratio of the nuclear radii of the gold isotope $^{197}_{79}\mathrm{Au}$ and the silver isotope $^{107}_{47}\mathrm{Ag}$.
+
+13.5 The $Q$ value of a nuclear reaction $A + b \rightarrow C + d$ is defined by $Q = [m_A + m_b - m_C - m_d]c^2$
 
 where the masses refer to the respective nuclei. Determine from the given data the $Q$-value of the following reactions and state whether the reactions are exothermic or endothermic.
 
-(i) \(\mathrm{H}^{+3}\mathrm{H} \rightarrow \mathrm{H}^{+2}\mathrm{H}\)
-(ii) \(\mathrm{C}^{+12}\mathrm{C} + \mathrm{C}^{+20}\mathrm{Ne} + \mathrm{He}\)
+(i) $^{1}_{1}\mathrm{H} + ^{3}_{1}\mathrm{H} \rightarrow ^{2}_{1}\mathrm{H} + ^{2}_{1}\mathrm{H}$
+
+(ii) $^{12}_{6}\mathrm{C} + ^{12}_{6}\mathrm{C} \rightarrow ^{20}_{10}\mathrm{Ne} + ^{4}_{2}\mathrm{He}$
 
 Atomic masses are given to be
 
-$$m\left( \begin{array}{c} 2 \\ 1 \end{array} \mathrm{H} \right) = 2.014102 \mathrm{u}$$
+$$m\binom{^{2}_{1}\mathrm{H}}{=2.014102 \mathrm{u}}$$
 
-$$m\left( \begin{array}{c} 3 \\ 1 \end{array} \mathrm{H} \right) = 3.016049 \mathrm{u}$$
+$$m\binom{^{3}_{1}\mathrm{H}}{=3.016049 \mathrm{u}}$$
 
-$$m\left( \begin{array}{c} 12 \\ 6 \end{array} \mathrm{C} \right) = 12.000000 \mathrm{u}$$
+$$m\binom{^{12}_{6}\mathrm{C}}{=12.000000 \mathrm{u}}$$
 
-$$m\left( \begin{array}{c} 20 \\ 10 \end{array} \mathrm{Ne} \right) = 19.992439 \mathrm{u}$$
+$$m\binom{^{20}_{10}\mathrm{Ne}}{=19.992439 \mathrm{u}}$$
 
-13.6 Suppose, we think of fission of a $^{56}_{26}\mathrm{Fe}$ nucleus into two equal fragments, $^{28}_{13}\mathrm{Al}$. Is the fission energetically possible? Argue by working out $Q$ of the process. Given $m\left( \begin{array}{c} 56 \\ 26 \end{array} \mathrm{Fe} \right) = 55.93494 \mathrm{u}$ and $m\left( \begin{array}{c} 28 \\ 13 \end{array} \mathrm{Al} \right) = 27.98191 \mathrm{u}$.
-
-Reprint 2026-27
+13.6 Suppose, we think of fission of a $^{56}_{26}\mathrm{Fe}$ nucleus into two equal fragments, $^{28}_{13}\mathrm{Al}$. Is the fission energetically possible? Argue by working out $Q$ of the process. Given $m\binom{^{56}_{26}\mathrm{Fe}}{=55.93494 \mathrm{u}}$ and $m\binom{^{28}_{13}\mathrm{Al}}{=27.98191 \mathrm{u}}$.
 
 321
+
+Reprint 2026-27
 
 ## Physics
 

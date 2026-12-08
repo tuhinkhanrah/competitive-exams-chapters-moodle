@@ -247,11 +247,11 @@ $$= p_{ex} \cdot (-\Delta V) = -p_{ex} \Delta V = -p_{ex} (V_f - V_i) \tag{5.2}$
 
 The negative sign of this expression is required to obtain conventional sign for $w$, which will be positive. It indicates that in case of compression work is done on the system. Here $(V_f - V_i)$ will be negative and negative multiplied by negative will be positive. Hence the sign obtained for the work will be positive.
 
-If the pressure is not constant at every stage of compression, but changes in number of finite steps, work done on the gas will be summed over all the steps and will be equal to $-\sum p \Delta V$ [Fig. 5.5 (b)]
+If the pressure is not constant at every stage of compression, but changes in number of finite steps, work done on the gas will be summed over all the steps and will be equal to $-\Sigma p \Delta V$ [Fig. 5.5 (b)]
 
 ![img-8.jpeg](img-8.jpeg)
 
-Fig. 5.5 (b) $pV$-plot when pressure is not constant and changes in finite steps during compression from initial volume, $V_i$ to final volume, $V_f$. Work done on the gas is represented by the shaded area.
+Fig. 5.5 (b) pV-plot when pressure is not constant and changes in finite steps during compression from initial volume, $V_i$ to final volume, $V_f$. Work done on the gas is represented by the shaded area.
 
 If the pressure is not constant but changes during the process such that it is always infinitesimally greater than the pressure of the gas, then, at each stage of compression, the volume decreases by an infinitesimal amount, $dV$. In such a case we can calculate the work done on the gas by the relation
 
@@ -259,11 +259,11 @@ $$w = -\int_{V_i}^{V_f} p_{ex} dV \tag{5.3}$$
 
 Here, $p_{ex}$ at each stage is equal to $(p_{in} + dp)$ in case of compression [Fig. 5.5(c)]. In an expansion process under similar conditions, the external pressure is always less than the pressure of the system i.e., $p_{ex} = (p_{in} - dp)$. In general case we can write, $p_{ex} = (p_{in} \pm dp)$. Such processes are called reversible processes.
 
-**A process or change is said to be reversible, if a change is brought out in such a way that the process could, at any moment, be reversed by an infinitesimal change. A reversible process proceeds infinitely slowly by a series of equilibrium states such that system and the surroundings are always in near equilibrium with each other.**
+A process or change is said to be reversible, if a change is brought out in such a way that the process could, at any moment, be reversed by an infinitesimal change. A reversible process proceeds infinitely slowly by a series of equilibrium states such that system and the surroundings are always in near equilibrium with each other.
 
 ![img-9.jpeg](img-9.jpeg)
 
-Fig. 5.5 (c) $pV$-plot when pressure is not constant and changes in infinite steps (reversible conditions) during compression from initial volume, $V_i$ to final volume, $V_f$. Work done on the gas is represented by the shaded area.
+Fig. 5.5 (c) pV-plot when pressure is not constant and changes in infinite steps (reversible conditions) during compression from initial volume, $V_i$ to final volume, $V_f$. Work done on the gas is represented by the shaded area.
 
 Reprint 2026-27
 
@@ -746,7 +746,7 @@ $$\begin{array}{l} \mathrm{H}_2\mathrm{O}(l) \rightarrow \mathrm{H}_2\mathrm{O}(
 
 **Amount of heat required to vaporize one mole of a liquid at constant temperature and under standard pressure (1bar) is called its standard enthalpy of vaporization or molar enthalpy of vaporization, $\Delta_{vap}H^{\ominus}$.**
 
-Sublimation is direct conversion of a solid into its vapour. Solid $\mathrm{CO}_2$ or 'dry ice' sublimes at 195K with $\Delta_{sub} H^{\ominus}=25.2 \mathrm{~kJ} \mathrm{~mol}^{-1}$; naphthalene sublimes slowly and for this $\Delta_{sub} H^{\ominus}=73.0 \mathrm{~kJ} \mathrm{~mol}^{-1}$.
+Sublimation is direct conversion of a solid into its vapour. Solid $\mathrm{CO}_2$ or 'dry ice' sublimes at 195K with $\Delta_{sub}H^{\ominus}=25.2 \mathrm{~kJ} \mathrm{~mol}^{-1}$; naphthalene sublimes slowly and for this $\Delta_{sub}H^{\ominus}=73.0 \mathrm{~kJ} \mathrm{~mol}^{-1}$.
 
 **Standard enthalpy of sublimation, $\Delta_{sub}H^{\ominus}$ is the change in enthalpy when one mole of a solid substance sublimes at a constant temperature and under standard pressure (1bar).**
 
@@ -780,9 +780,7 @@ $$\Delta_{vap} U = \Delta_{vap} H^{\ominus} - p \Delta V = \Delta_{vap} H^{\omin
 
 $$\begin{array}{l} \Delta_{vap} H^{\ominus} - \Delta n_g R T = 44.01 \mathrm{~kJ} \\ -(1)(8.314 \mathrm{~JK}^{-1} \mathrm{~mol}^{-1})(298\mathrm{K})(10^{-3} \mathrm{~kJ} \mathrm{~J}^{-1}) \end{array}$$
 
-$$\Delta_{vap} U^{\ominus} = 44.01 \mathrm{~kJ} - 2.48 \mathrm{~kJ}$$
-
-$$= 41.53 \mathrm{~kJ}$$
+$$\begin{array}{l} \Delta_{vap} U^{\ominus} = 44.01 \mathrm{~kJ} - 2.48 \mathrm{~kJ} \\ = 41.53 \mathrm{~kJ} \end{array}$$
 
 ### Problem 5.8
 
@@ -1090,7 +1088,7 @@ $$
 \end{array}
 $$
 
-Similarly, combustion of glucose gives out $2802.0 \mathrm{kJ/mol}$ of heat, for which the overall equation is
+Similarly, combustion of glucose gives out $2802.0 \mathrm{kJ/mol}$ of heat, for which the overall equation is :
 
 $$
 \begin{array}{l}
@@ -1178,18 +1176,16 @@ $$
 
 $$
 \Delta_{f} H^{\ominus}=-3218.49 \mathrm{~kJ} \mathrm{~mol}^{-1} \ldots(
-\mathrm{v})
 $$
 
 Reversing equation (ii);
 
 $$
-6 \mathrm{CO}_{2}(\mathrm{~g})+3 \mathrm{H}_{2} \mathrm{O}(\mathrm{l}) \rightarrow \mathrm{C}_{6} \mathrm{H}_{6}(\mathrm{l})+\frac{15}{2} \mathrm{O}_{2};
+6 \mathrm{CO}_{2}(\mathrm{~g})+3 \mathrm{H}_{2} \mathrm{O}(\mathrm{l}) \rightarrow \mathrm{C}_{6} \mathrm{H}_{6}(\mathrm{l})+\frac{15}{2} \mathrm{O}_{2}:
 $$
 
 $$
 \Delta_{f} H^{\ominus}=-3267.0 \mathrm{~kJ} \mathrm{~mol}^{-1} \ldots(
-\mathrm{vi})
 $$
 
 Adding equations (v) and (vi), we get
@@ -1200,7 +1196,6 @@ $$
 
 $$
 \Delta_{f} H^{\ominus}=-48.51 \mathrm{~kJ} \mathrm{~mol}^{-1} \ldots(
-\mathrm{iv})
 $$
 
 ## (b) Enthalpy of Atomization (symbol: $\Delta_{a} H^{\ominus}$)
@@ -1356,9 +1351,12 @@ Let us now calculate the lattice enthalpy of $\mathrm{Na}^{+}\mathrm{Cl}^{-}(\ma
 
 1. $\mathrm{Na(s)} \rightarrow \mathrm{Na(g)}$, *sublimation of sodium metal*, $\Delta_{sub} H^{\ominus} = 108.4 \mathrm{~kJ~mol}^{-1}$
 
-2. $\mathrm{Na(g)} \rightarrow \mathrm{Na}^{+}(\mathrm{g}) + \mathrm{e}^{-1}(\mathrm{g})$, the *ionization of sodium atoms*, ionization enthalpy $\Delta_{i} H^{\ominus} = 496 \mathrm{~kJ~mol}^{-1}$
+![img-15.jpeg](img-15.jpeg)
 
-3. $\frac{1}{2}\mathrm{Cl}_{2}(\mathrm{g}) \rightarrow \mathrm{Cl}(\mathrm{g})$, the *dissociation of chlorine*, the reaction enthalpy is half the bond dissociation enthalpy.
+Fig. 5.9 Enthalpy diagram for lattice enthalpy of NaCl
+
+2. \(\mathrm{Na(g)}\rightarrow \mathrm{Na}^{+}(\mathrm{g}) + \mathrm{e}^{-1}(\mathrm{g})\) , the ionization of sodium atoms, ionization enthalpy \(\Delta_{i}H^{\ominus} = 496\mathrm{kJ mol^{-1}}\)
+3. \(\frac{1}{2}\mathrm{Cl}_2(\mathrm{g})\rightarrow \mathrm{Cl}(\mathrm{g})\) , the dissociation of chlorine, the reaction enthalpy is half the bond dissociation enthalpy.
 
 $$
 \frac{1}{2} \Delta_{\text{bond}} H^{\ominus} = 121 \mathrm{~kJ~mol}^{-1}
@@ -1368,23 +1366,11 @@ $$
 
 You have learnt about ionization enthalpy and electron gain enthalpy in Unit 3. In fact, these terms have been taken from thermodynamics. Earlier terms, ionization energy and electron affinity were in practice in place of the above terms (see the box for justification).
 
-![img-15.jpeg](img-15.jpeg)
-
-Fig. 5.9 Enthalpy diagram for lattice enthalpy of NaCl
-
 ## Ionization Energy and Electron Affinity
 
 Ionization energy and electron affinity are defined at absolute zero. At any other temperature, heat capacities for the reactants and the products have to be taken into account. Enthalpies of reactions for
 
-$$
-\mathrm{M(g)} \rightarrow \mathrm{M}^{+}(\mathrm{g}) + \mathrm{e}^{-} \quad (\text{for ionization})
-$$
-
-$$
-\mathrm{M(g)} + \mathrm{e}^{-} \rightarrow \mathrm{M}^{-}(\mathrm{g}) \quad (\text{for electron gain})
-$$
-
-at temperature, $T$ is
+$\mathrm{M(g)} \rightarrow \mathrm{M}^{+}(\mathrm{g}) + \mathrm{e}^{-}$ (for ionization) $\mathrm{M(g)} + \mathrm{e}^{-} \rightarrow \mathrm{M}^{-}(\mathrm{g})$ (for electron gain) at temperature, $T$ is
 
 $$
 \Delta_{i} H^{\ominus}(T) = \Delta_{i} H^{\ominus}(0) + \int_{0}^{T} \Delta_{i} C_{p}^{\ominus} dT
@@ -1394,23 +1380,17 @@ The value of $C_p$ for each species in the above reaction is $5/2 \mathrm{~R}$ (
 
 So, $\Delta_{i} C_{p}^{\ominus} = +5/2 \mathrm{~R}$ (for ionization)
 
-$$
-\Delta_{i} C_{p}^{\ominus} = -5/2 \mathrm{~R} \quad (\text{for electron gain})
-$$
+$\Delta_{i} C_{p}^{\ominus} = -5/2 \mathrm{~R}$ (for electron gain)
 
 Therefore,
 
 $\Delta_{i} H^{\ominus}$ (ionization enthalpy)
 
-$$
-= E_{0} \quad (\text{ionization energy}) + 5/2 \mathrm{~RT}
-$$
+$= E_0$ (ionization energy) $+5/2 \mathrm{~RT}$
 
 $\Delta_{i} H^{\ominus}$ (electron gain enthalpy)
 
-$$
-= -A(\text{electron affinity}) - 5/2 \mathrm{~RT}
-$$
+$= -A(\text{electron affinity}) - 5/2 \mathrm{~RT}$
 
 5. $\mathrm{Na}^{+}(\mathrm{g}) + \mathrm{Cl}^{-}(\mathrm{g}) \rightarrow \mathrm{Na}^{+}\mathrm{Cl}^{-}(\mathrm{s})$
 
@@ -1515,7 +1495,7 @@ THERMODYNAMICS
 
 157
 
-If we subtract the first equation (equation S-1) from the second equation (equation S-2) in the above set of equations, we obtain–
+If we subtract the first equation (equation S-1) from the second equation (equation S-2) in the above set of equations, we obtain-
 
 $$
 \begin{array}{l} \mathrm{HCl}.25 \text{ aq.} + 15 \text{ aq.} \rightarrow \mathrm{HCl}.40 \text{ aq.} \\ \Delta H = [-72.79 - (-72.03)] \text{ kJ / mol} \\ = -0.76 \text{ kJ / mol} \end{array}
@@ -1654,7 +1634,7 @@ about their equilibrium positions in the lattice and system becomes more disorde
 (iii) Reactant,  \( NaHCO_{3} \)  is a solid and it has low entropy. Among products there are one solid and two gases. Therefore, the products represent a condition of higher entropy.
 (iv) Here one molecule gives two atoms i.e., number of particles increases leading to more disordered state. Two moles of H atoms have higher entropy than one mole of dihydrogen molecule.
 
-#### Problem 5.11
+### Problem 5.11
 
 For oxidation of iron,
 
@@ -1664,7 +1644,7 @@ For oxidation of iron,
 
 entropy change is - 549.4 JK \( ^{-1} \) mol \( ^{-1} \) at 298 K. Inspite of negative entropy change of this reaction, why is the reaction spontaneous?
 
-\((\Delta_{r}H^{\ominus}\) for this reaction is \(-1648\times 10^{3}\mathrm{Jmol}^{-1})\)
+\((\Delta_{r}H^{\ominus}\) for this reaction is \(-1648\times 10^{3}\mathrm{J mol^{-1}})\)
 
 #### Solution
 
@@ -1839,11 +1819,11 @@ Table 5.4 Effect of Temperature on Spontaneity of Reactions
 |  $\Delta_r H^\ominus$ | $\Delta_r S^\ominus$ | $\Delta_r G^\ominus$ | Description*  |
 | --- | --- | --- | --- |
 |  - | + | - | Reaction spontaneous at all temperatures  |
-|  - | - | - (at low T) | Reaction spontaneous at low temperature  |
-|  - | - | + (at high T) | Reaction nonspontaneous at high temperature  |
-|  + | + | + (at low T) | Reaction nonspontaneous at low temperature  |
-|  + | + | - (at high T) | Reaction spontaneous at high temperature  |
-|  + | - | + (at all T) | Reaction nonspontaneous at all temperatures  |
+|  - | - | - (at low $T$) | Reaction spontaneous at low temperature  |
+|  - | - | + (at high $T$) | Reaction nonspontaneous at high temperature  |
+|  + | + | + (at low $T$) | Reaction nonspontaneous at low temperature  |
+|  + | + | - (at high $T$) | Reaction spontaneous at high temperature  |
+|  + | - | + (at all $T$) | Reaction nonspontaneous at all temperatures  |
 
 * The term low temperature and high temperature are relative. For a particular reaction, high temperature could even mean room temperature.
 
@@ -1922,11 +1902,9 @@ $$\Delta_r H = \sum_j (a_i \Delta_j H_{\text{products}}) - \sum_i (b_i \Delta_j 
 
 and in gaseous state by
 
-Δ_r H^0 = Σ bond enthalpies of the reactants - Σ bond enthalpies of the products
+$$\Delta_r H^\circ = \Sigma \text{ bond enthalpies of the reactants} - \Sigma \text{ bond enthalpies of the products}$$
 
-First law of thermodynamics does not guide us about the direction of chemical reactions i.e., what is the driving force of a chemical reaction. For isolated systems, ΔU = 0. We define another state function, S, entropy for this purpose. Entropy is a measure of disorder or randomness. For a spontaneous change, total entropy change is positive. Therefore, for an isolated system, ΔU = 0, ΔS > 0, so entropy change distinguishes a spontaneous change, while energy change does not. Entropy changes can be measured by the equation
-
-$$\Delta S = \frac{q_{\text{rev}}}{T}$$ for a reversible process. $$\frac{q_{\text{rev}}}{T}$$ is independent of path.
+First law of thermodynamics does not guide us about the direction of chemical reactions i.e., what is the driving force of a chemical reaction. For isolated systems, ΔU = 0. We define another state function, S, entropy for this purpose. Entropy is a measure of disorder or randomness. For a spontaneous change, total entropy change is positive. Therefore, for an isolated system, ΔU = 0, ΔS > 0, so entropy change distinguishes a spontaneous change, while energy change does not. Entropy changes can be measured by the equation ΔS = q_rev / T for a reversible process. q_rev / T is independent of path.
 
 Chemical reactions are generally carried at constant pressure, so we define another state function Gibbs energy, G, which is related to entropy and enthalpy changes of the system by the equation:
 
@@ -1936,9 +1914,9 @@ For a spontaneous change, ΔG_sys < 0 and at equilibrium, ΔG_sys = 0.
 
 Standard Gibbs energy change is related to equilibrium constant by
 
-$$\Delta_r G^0 = -RT \ln K.$$
+$$\Delta_r G^\circ = -RT \ln K.$$
 
-K can be calculated from this equation, if we know Δ_r G^0 which can be found from Δ_r G^0 = Δ_r H^0 - T Δ_r S^0. Temperature is an important factor in the equation. Many reactions which are non-spontaneous at low temperature, are made spontaneous at high temperature for systems having positive entropy of reaction.
+K can be calculated from this equation, if we know Δ_r G^° which can be found from Δ_r G^° = Δ_r H^° - T Δ_r S°. Temperature is an important factor in the equation. Many reactions which are non-spontaneous at low temperature, are made spontaneous at high temperature for systems having positive entropy of reaction.
 
 Reprint 2026-27
 
@@ -2059,9 +2037,7 @@ $$
 \Delta_ {f} H ^ {\circ} \left(\mathrm {C C l} _ {4}\right) = - 1 3 5. 5 \mathrm {k J} \mathrm {m o l} ^ {- 1}.
 $$
 
-$$
-\Delta_ {a} H ^ {\circ} (\mathrm {C}) = 7 1 5. 0 \mathrm {k J} \mathrm {m o l} ^ {- 1}, \text {w h e r e} \Delta_ {a} H ^ {\circ} \text {i s e n t h a l p y o f a t o m i s a t i o n}
-$$
+$\Delta_{\mathrm{a}}H^{\circ}(\mathrm{C}) = 715.0\mathrm{kJ mol^{-1}}$, where $\Delta_{\mathrm{a}}H^{\circ}$ is enthalpy of atomisation
 
 $$
 \Delta_ {a} H ^ {\circ} \left(\mathrm {C l} _ {2}\right) = 2 4 2 \mathrm {k J} \mathrm {m o l} ^ {- 1}
@@ -2083,9 +2059,7 @@ At what temperature will the reaction become spontaneous considering $\Delta H$ 
 
 5.18 For the reaction,
 
-$$
-2 \mathrm {C l} (\mathrm {g}) \rightarrow \mathrm {C l} _ {2} (\mathrm {g}), \text {w h a t a r e t h e s i g n s o f} \Delta H \text {a n d} \Delta S?
-$$
+$2\mathrm{Cl(g)}\rightarrow \mathrm{Cl}_2(\mathrm{g})$, what are the signs of $\Delta H$ and $\Delta S$?
 
 5.19 For the reaction
 

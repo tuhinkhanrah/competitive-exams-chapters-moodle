@@ -229,23 +229,23 @@ Notice how the name of the metal differs in cation and anion even though they co
 
 The following examples illustrate the nomenclature for coordination compounds.
 
-1. [Cr(NH₃)₃(H₂O)₃]Cl₃ is named as:
+1. $[\mathrm{Cr}(\mathrm{NH}_3)_3(\mathrm{H}_2\mathrm{O})_3]\mathrm{Cl}_3$ is named as:
 
 triamminetriaquachromium(III) chloride
 
-Explanation: The complex ion is inside the square bracket, which is a cation. The amine ligands are named before the aqua ligands according to alphabetical order. Since there are three chloride ions in the compound, the charge on the complex ion must be +3 (since the compound is electrically neutral). From the charge on the complex ion and the charge on the ligands, we can calculate the oxidation number of the metal. In this example, all the ligands are neutral molecules. Therefore, the oxidation number of chromium must be the same as the charge of the complex ion, +3.
+*Explanation:* The complex ion is inside the square bracket, which is a cation. The amine ligands are named before the aqua ligands according to alphabetical order. Since there are three chloride ions in the compound, the charge on the complex ion must be +3 (since the compound is electrically neutral). From the charge on the complex ion and the charge on the ligands, we can calculate the oxidation number of the metal. In this example, all the ligands are neutral molecules. Therefore, the oxidation number of chromium must be the same as the charge of the complex ion, +3.
 
-2. [Co(H₂NCH₂CH₂NH₂)₃]₂(SO₄)₃ is named as:
+2. $[\mathrm{Co}(\mathrm{H}_2\mathrm{NCH}_2\mathrm{CH}_2\mathrm{NH}_2)_3]_2(\mathrm{SO}_4)_3$ is named as:
 
 tris(ethane-1,2-diamine)cobalt(III) sulphate
 
-Explanation: The sulphate is the counter anion in this molecule. Since it takes 3 sulphates to bond with two complex cations, the charge on each complex cation must be +3. Further, ethane-1,2-diamine is a neutral molecule, so the oxidation number of cobalt in the complex ion must be +3. Remember that you never have to indicate the number of cations and anions in the name of an ionic compound.
+*Explanation:* The sulphate is the counter anion in this molecule. Since it takes 3 sulphates to bond with two complex cations, the charge on each complex cation must be +3. Further, ethane-1,2-diamine is a neutral molecule, so the oxidation number of cobalt in the complex ion must be +3. *Remember that you never have to indicate the number of cations and anions in the name of an ionic compound.*
 
-3. [Ag(NH₃)₂][Ag(CN)₂] is named as:
+3. $[\mathrm{Ag}(\mathrm{NH}_3)_2][\mathrm{Ag}(\mathrm{CN})_2]$ is named as:
 
 diamminesilver(I)dicyanidoargentate(I)
 
-Example 5.2 Write the formulas for the following coordination compounds:
+**Example 5.2** Write the formulas for the following coordination compounds:
 
 (a) tetraammineaquachloridocobalt(III) chloride
 (b) potassium tetrahydroxidozincate(II)
@@ -253,33 +253,33 @@ Example 5.2 Write the formulas for the following coordination compounds:
 (d) dichloridobis(ethane-1,2-diamine)cobalt(III)
 (e) tetracarbonylnickel(0)
 
-Solution
+**Solution**
 
-(a) [Co(NH₃)₄(H₂O)Cl]Cl₂
+(a) $[\mathrm{Co}(\mathrm{NH}_3)_4(\mathrm{H}_2\mathrm{O})\mathrm{Cl}]\mathrm{Cl}_2$
 
-(b) K₂[Zn(OH)₄]
+(b) $\mathrm{K}_2[\mathrm{Zn}(\mathrm{OH})_4]$
 
-(c) K₃[Al(C₂O₄)₃]
+(c) $\mathrm{K}_3[\mathrm{Al}(\mathrm{C}_2\mathrm{O}_4)_3]$
 
-(d) [CoCl₂(en)₂]⁺
+(d) $[\mathrm{CoCl}_2(\mathrm{en})_2]^+$
 
-(e) [Ni(CO)₄]
+(e) $[\mathrm{Ni}(\mathrm{CO})_4]$
 
-Example 5.3
+**Example 5.3**
 
 Write the IUPAC names of the following coordination compounds:
 
-(a) [Pt(NH₃)₂Cl(NO₂)]
+(a) $[\mathrm{Pt}(\mathrm{NH}_3)_2\mathrm{Cl}(\mathrm{NO}_2)]$
 
-(b) K₃[Cr(C₂O₄)₃]
+(b) $\mathrm{K}_3[\mathrm{Cr}(\mathrm{C}_2\mathrm{O}_4)_3]$
 
-(c) [CoCl₂(en)₂]Cl
+(c) $[\mathrm{CoCl}_2(\mathrm{en})_2]\mathrm{Cl}$
 
-(d) [Co(NH₃)₃(CO₃)]Cl
+(d) $[\mathrm{Co}(\mathrm{NH}_3)_3(\mathrm{CO}_3)]\mathrm{Cl}$
 
-(e) Hg[Co(SCN)₄]
+(e) $\mathrm{Hg}[\mathrm{Co}(\mathrm{SCN})_4]$
 
-Solution
+**Solution**
 
 (a) diamminechloridonitrito-N-platinum(II)
 (b) potassium trioxalatochromate(III)
@@ -619,7 +619,7 @@ While the VB theory, to a larger extent, explains the formation, structures and 
 
 #### 5.5.4 Crystal Field Theory
 
-The crystal field theory (CFT) is an electrostatic model which considers the metal-ligand bond to be ionic arising purely from electrostatic interactions between the metal ion and the ligand. Ligands are treated as point charges in case of anions or point dipoles in case of neutral molecules. The five d orbitals in an isolated gaseous metal atom/ion have same energy, i.e., they are degenerate. This degeneracy is maintained if a spherically symmetrical field of negative charges surrounds the metal atom/ion. However, when this negative field is due to ligands (either anions or the negative ends of dipolar molecules like  \( NH_{3} \)  and  \( H_{2}O \) ) in a complex, it becomes asymmetrical and the degeneracy of the d orbitals is lifted. It results in splitting of the d orbitals. The pattern of splitting depends upon the nature of the crystal field. Let us explain this splitting in different crystal fields.
+The crystal field theory (CFT) is an electrostatic model which considers the metal-ligand bond to be ionic arising purely from electrostatic interactions between the metal ion and the ligand. Ligands are treated as point charges in case of anions or point dipoles in case of neutral molecules. The five \(d\) orbitals in an isolated gaseous metal atom/ion have same energy, i.e., they are degenerate. This degeneracy is maintained if a spherically symmetrical field of negative charges surrounds the metal atom/ion. However, when this negative field is due to ligands (either anions or the negative ends of dipolar molecules like \(\mathrm{NH}_3\) and \(\mathrm{H}_2\mathrm{O}\)) in a complex, it becomes asymmetrical and the degeneracy of the \(d\) orbitals is lifted. It results in splitting of the \(d\) orbitals. The pattern of splitting depends upon the nature of the crystal field. Let us explain this splitting in different crystal fields.
 
 # (a) Crystal field splitting in octahedral coordination entities
 
@@ -801,12 +801,12 @@ Chemistry 136
 
 Reprint 2026-27
 
-For example, impure nickel is converted to $\left[\mathrm{Ni}(\mathrm{CO})_{4}\right]$, which is decomposed to yield pure nickel.
+For example, impure nickel is converted to $\mathrm{[Ni(CO)_4]}$, which is decomposed to yield pure nickel.
 
 - Coordination compounds are of great importance in biological systems. The pigment responsible for photosynthesis, chlorophyll, is a coordination compound of magnesium. Haemoglobin, the red pigment of blood which acts as oxygen carrier is a coordination compound of iron. Vitamin \(\mathrm{B}_{12}\), cyanocobalamine, the anti-pernicious anaemia factor, is a coordination compound of cobalt. Among the other compounds of biological importance with coordinated metal ions are the enzymes like, carboxypeptidase A and carbonic anhydrase (catalysts of biological systems).
 - Coordination compounds are used as catalysts for many industrial processes. Examples include rhodium complex, \(\left[(\mathrm{Ph}_3\mathrm{P})_3\mathrm{RhCl}\right]\), a Wilkinson catalyst, is used for the hydrogenation of alkenes.
-- Articles can be electroplated with silver and gold much more smoothly and evenly from solutions of the complexes, \(\left[\mathrm{Ag}(\mathrm{CN})_{2}\right]^{-}\) and \(\left[\mathrm{Au}(\mathrm{CN})_{2}\right]^{-}\) than from a solution of simple metal ions.
-- In black and white photography, the developed film is fixed by washing with hypo solution which dissolves the undecomposed AgBr to form a complex ion, \(\left[\mathrm{Ag}\left(\mathrm{S}_{2} \mathrm{O}_{3}\right)_{2}\right]^{3-}\).
+- Articles can be electroplated with silver and gold much more smoothly and evenly from solutions of the complexes, \(\mathrm{[Ag(CN)_2]^-}\) and \([\mathrm{Au(CN)_2}]^-\) than from a solution of simple metal ions.
+- In black and white photography, the developed film is fixed by washing with hypo solution which dissolves the undecomposed AgBr to form a complex ion, \(\mathrm{[Ag(S_2O_3)_2]^{3-}}\).
 - There is growing interest in the use of chelate therapy in medicinal chemistry. An example is the treatment of problems caused by the presence of metals in toxic proportions in plant/animal systems. Thus, excess of copper and iron are removed by the chelating ligands D-penicillamine and desferrioxime B via the formation of coordination compounds. EDTA is used in the treatment of lead poisoning. Some coordination compounds of platinum effectively inhibit the growth of tumours. Examples are: cis-platin and related compounds.
 
 ## Summary
@@ -839,9 +839,9 @@ Coordination compounds are of great importance. These compounds provide critical
 5.4 What is meant by unidentate, didentate and ambidentate ligands? Give two examples for each.
 5.5 Specify the oxidation numbers of the metals in the following coordination entities:
 
-(i) $\mathrm{[Co(H_2O)(CN)(en)_2]^{2+}}$ (iii) $\mathrm{[PtCl_3]^{2-}}$ (v) $\mathrm{[Cr(NH_3)_3Cl_3]}$
+(i) $\left[\mathrm{Co}\left(\mathrm{H}_{2} \mathrm{O}\right)\right]\left(\mathrm{CN}\right)\left(\mathrm{en}\right)_{2}]^{2+}$ (iii) $\left[\mathrm{PtCl}_{3}\right]^{2-}$ (v) $\left[\mathrm{Cr}\left(\mathrm{NH}_{3}\right)_{3} \mathrm{Cl}_{3}\right]$
 
-(ii) $\mathrm{[CoBr_2(en)_2]^+}$ (iv) $\mathrm{K_3[Fe(CN)_6]}$
+(ii) $\left[\mathrm{CoBr}_{2}(\mathrm{en})_{2}\right]^{+}$ (iv) $\mathrm{K}_{3}[\mathrm{Fe}(\mathrm{CN})_{6}]$
 
 5.6 Using IUPAC norms write the formulas for the following:
 
@@ -853,18 +853,18 @@ Coordination compounds are of great importance. These compounds provide critical
 
 5.7 Using IUPAC norms write the systematic names of the following:
 
-(i) \(\mathrm{[Co(NH_3)_6]Cl_3}\) (iv) \(\mathrm{[Co(NH_3)_4Cl(NO_2)]Cl}\) (vii) \(\mathrm{[Ni(NH_3)_6]Cl_2}\)
-(ii) \(\mathrm{[Pt(NH_3)_2Cl(NH_2CH_3)]Cl}\) (v) \(\mathrm{[Mn(H_2O)_6]^{2 + }}\) (viii) \(\mathrm{[Co(en)_3]^{3 + }}\)
-(iii) \(\mathrm{[Ti(H_2O)_6]^{3 + }}\) (vi) \(\mathrm{[NiCl_4]^{2 - }}\) (ix) \(\mathrm{[Ni(CO)_4]}\)
+(i) \(\left[\mathrm{Co}\left(\mathrm{NH}_{3}\right)_{6}\right]\mathrm{Cl}_{3}\) (iv) \(\left[\mathrm{Co}\left(\mathrm{NH}_{3}\right)_{4} \mathrm{Cl}\left(\mathrm{NO}_{2}\right)\right] \mathrm{Cl}\) (vii) \(\left[\mathrm{Ni}\left(\mathrm{NH}_{3}\right)_{6}\right] \mathrm{Cl}_{2}\)
+(ii) \(\left[\mathrm{Pt}\left(\mathrm{NH}_{3}\right)_{2} \mathrm{Cl}\left(\mathrm{NH}_{2} \mathrm{CH}_{3}\right)\right] \mathrm{Cl}\) (v) \(\left[\mathrm{Mn}\left(\mathrm{H}_{2} \mathrm{O}\right)_{6}\right]^{2+}\) (viii) \(\left[\mathrm{Co}\left(\mathrm{en}\right)_{3}\right]^{3+}\)
+(iii) \(\left[\mathrm{Ti}\left(\mathrm{H}_{2} \mathrm{O}\right)_{6}\right]^{3+}\) (vi) \(\left[\mathrm{NiCl}_{4}\right]^{2-}\) (ix) \(\left[\mathrm{Ni}(\mathrm{CO})_{4}\right]\)
 
 5.8 List various types of isomerism possible for coordination compounds, giving an example of each.
 5.9 How many geometrical isomers are possible in the following coordination entities?
 
-(i) $\mathrm{[Cr(C_2O_4)_3]^{3-}}$ (ii) $\mathrm{[Co(NH_3)_3Cl_3]}$
+(i) $\left[\mathrm{Cr}\left(\mathrm{C}_{2} \mathrm{O}_{4}\right)_{3}\right]^{3-}$ (ii) $\left[\mathrm{Co}\left(\mathrm{NH}_{3}\right)_{3} \mathrm{Cl}_{3}\right]$
 
 5.10 Draw the structures of optical isomers of:
 
-(i) $\mathrm{[Cr(C_2O_4)_3]^{3-}}$ (ii) $\mathrm{[PtCl_2(en)_2]^{2+}}$ (iii) $\mathrm{[Cr(NH_3)_2Cl_2(en)]^+}$
+(i) $\left[\mathrm{Cr}\left(\mathrm{C}_{2} \mathrm{O}_{4}\right)_{3}\right]^{3-}$ (ii) $\left[\mathrm{PtCl}_{2}(\mathrm{en})_{2}\right]^{2+}$ (iii) $\left[\mathrm{Cr}\left(\mathrm{NH}_{3}\right)_{2} \mathrm{Cl}_{2}(\mathrm{en})\right]^{+}$
 
 Chemistry 138
 
@@ -971,9 +971,9 @@ Reprint 2026-27
 
 5.31 What will be the correct order for the wavelengths of absorption in the visible region for the following:
 
-$\left[\mathrm{Ni}\left(\mathrm{NO}_{2}\right)_{6}\right]^{4-}$, $\left[\mathrm{Ni}\left(\mathrm{NH}_{3}\right)_{6}\right]^{2+}$, $\left[\mathrm{Ni}\left(\mathrm{H}_{2} \mathrm{O}\right)_{6}\right]^{2+}$?
+$\left[\mathrm{Ni}\left(\mathrm{NO}_{2}\right)_{6}\right]^{4-}, \left[\mathrm{Ni}\left(\mathrm{NH}_{3}\right)_{6}\right]^{2+}, \left[\mathrm{Ni}\left(\mathrm{H}_{2} \mathrm{O}\right)_{6}\right]^{2+}$ ?
 
-## Answers to Some Intext Questions
+# Answers to Some Intext Questions
 
 5.1 (i) $\left[\mathrm{Co}\left(\mathrm{NH}_{3}\right)_{4}\left(\mathrm{H}_{2} \mathrm{O}\right)_{2}\right] \mathrm{Cl}_{3}$
 
@@ -995,7 +995,7 @@ $\left[\mathrm{Ni}\left(\mathrm{NO}_{2}\right)_{6}\right]^{4-}$, $\left[\mathrm{
 (v) Potassium tetrachloridopalladate(II)
 (vi) Diamminechlorido(methanamine)platinum(II) chloride
 
-5.3 (i) Both geometrical (*cis*-, *trans*-) and optical isomers for *cis* can exist.
+5.3 (i) Both geometrical (cis-, trans-) and optical isomers for cis can exist.
 
 (ii) Two optical isomers can exist.
 (iii) There are 10 possible isomers. (Hint: There are geometrical, ionisation and linkage isomers possible).
@@ -1005,9 +1005,9 @@ $\left[\mathrm{Ni}\left(\mathrm{NO}_{2}\right)_{6}\right]^{4-}$, $\left[\mathrm{
 
 $\left[\mathrm{Co}\left(\mathrm{NH}_{3}\right)_{5} \mathrm{Br}\right] \mathrm{SO}_{4} + \mathrm{Ba}^{2+} \rightarrow \mathrm{BaSO}_{4}$ (s)
 
-$\left[\mathrm{Co}\left(\mathrm{NH}_{3}\right)_{5} \mathrm{SO}_{4}\right] \mathrm{Br} + \mathrm{Ba}^{2+} \rightarrow$ No reaction
+$\left[\mathrm{Co}\left(\mathrm{NH}_{3}\right)_{5} \mathrm{SO}_{4}\right] \mathrm{Br} + \mathrm{Ba}^{2+} \rightarrow \mathrm{No}$ reaction
 
-$\left[\mathrm{Co}\left(\mathrm{NH}_{3}\right)_{5} \mathrm{Br}\right] \mathrm{SO}_{4} + \mathrm{Ag}^{+} \rightarrow$ No reaction
+$\left[\mathrm{Co}\left(\mathrm{NH}_{3}\right)_{5} \mathrm{Br}\right] \mathrm{SO}_{4} + \mathrm{Ag}^{+} \rightarrow \mathrm{No}$ reaction
 
 $\left[\mathrm{Co}\left(\mathrm{NH}_{3}\right)_{5} \mathrm{SO}_{4}\right] \mathrm{Br} + \mathrm{Ag}^{+} \rightarrow \mathrm{AgBr}$ (s)
 

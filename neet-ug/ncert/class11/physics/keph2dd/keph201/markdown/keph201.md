@@ -39,7 +39,7 @@ When forces are applied on a body in such a manner that the body is still in sta
 
 Magnitude of the stress = F/A (8.1)
 
-The SI unit of stress is  \( N m^{-2} \)  or pascal (Pa) and its dimensional formula is  \( [ML^{-1}T^{-2}] \) .
+The SI unit of stress is N m \( ^{-2} \) or pascal (Pa) and its dimensional formula is \( [ML^{-1}T^{-2}] \).
 
 There are three ways in which a solid may change its dimensions when an external force acts on it. These are shown in Fig. 8.1. In Fig.8.1(a), a cylinder is stretched by two equal forces applied normal to its cross-sectional area. The restoring force per unit area in this case is called tensile stress. If the cylinder is compressed under the action of applied forces, the restoring force per unit area is known as compressive stress. Tensile or compressive stress can also be termed as longitudinal stress.
 
@@ -57,7 +57,7 @@ As a result of applied tangential force, there is a relative displacement  \( \D
 \text { Shearing   strain } = \frac {\Delta x}{L} = \tan \theta \tag {8.3}
 \]
 
-where  \( \theta \)  is the angular displacement of the cylinder from the vertical (original position of the cylinder). Usually  \( \theta \)  is very small,  \( \tan\theta \)  is nearly equal to angle  \( \theta \) , (if  \( \theta = 10^{\circ} \) , for example, there is only 1% difference between  \( \theta \)  and  \( \tan\theta \) ).
+where \(\theta\) is the angular displacement of the cylinder from the vertical (original position of the cylinder). Usually \(\theta\) is very small, tan \(\theta\) is nearly equal to angle \(\theta\), (if \(\theta = 10^{\circ}\), for example, there is only \(1\%\) difference between \(\theta\) and tan \(\theta\)).
 
 It can also be visualised, when a book is pressed with the hand and pushed horizontally, as shown in Fig. 8.2 (c).
 
@@ -109,7 +109,7 @@ Thus,
 
 stress ∝ strain
 
-$$\text{stress} = k \times \text{strain} \tag{8.6}$$
+stress = k × strain (8.6)
 
 where k is the proportionality constant and is known as modulus of elasticity.
 
@@ -208,7 +208,7 @@ $$
 The strain is given by
 
 $$
-\begin{array}{l} \text {S t r a i n} = \Delta L / L \\ = (1. 5 9 \times 1 0 ^ {- 3} \mathrm {m}) / (1 \mathrm {m}) \\ = 1. 5 9 \times 1 0 ^ {- 3} \\ = 0.16 \% \\ \end{array}
+\begin{array}{l} \text {S t r a i n} = \Delta L / L \\ = (1. 5 9 \times 1 0 ^ {- 3} \mathrm {m}) / (1 \mathrm {m}) \\ = 1. 5 9 \times 1 0 ^ {- 3} \\ = 0. 1 6 \% \\ \end{array}
 $$
 
 **Example 8.2** A copper wire of length $2.2\mathrm{m}$ and a steel wire of length $1.6\mathrm{m}$ , both of diameter $3.0\mathrm{mm}$ , are connected end to end. When stretched by a load, the net elongation is found to be $0.70\mathrm{mm}$ . Obtain the load applied.
@@ -386,7 +386,7 @@ In Section (8.3), we have seen that when a body is submerged in a fluid, it unde
 B = - p / (\Delta V / V) \tag {8.12}
 \]
 
-The negative sign indicates the fact that with an increase in pressure, a decrease in volume occurs. That is, if p is positive,  \( \Delta V \)  is negative. Thus for a system in equilibrium, the value of bulk modulus B is always positive. SI unit of bulk modulus is the same as that of pressure i.e., N m \( ^{-2} \)  or Pa. The bulk moduli of a few common materials are given in Table 8.3.
+The negative sign indicates the fact that with an increase in pressure, a decrease in volume occurs. That is, if \( p \) is positive, \( \Delta V \) is negative. Thus for a system in equilibrium, the value of bulk modulus \( B \) is always positive. SI unit of bulk modulus is the same as that of pressure i.e., \( \mathrm{Nm}^{-2} \) or Pa. The bulk moduli of a few common materials are given in Table 8.3.
 
 The reciprocal of the bulk modulus is called compressibility and is denoted by k. It is defined as the fractional change in volume per unit increase in pressure.
 
@@ -527,7 +527,7 @@ The answer to the question why the maximum height of a mountain on earth is \(\s
 
 shearing stress to the rocks under which they can flow. The stress due to all the material on the top should be less than the critical shearing stress at which the rocks flow.
 
-At the bottom of a mountain of height \( h \), the force per unit area due to the weight of the mountain is \( h\rho g \) where \( \rho \) is the density of the material of the mountain and \( g \) is the acceleration due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately \( h\rho g \) itself. Now the elastic limit for a typical rock is \( 30\times 10^{7}\mathrm{Nm}^{-2} \). Equating this to \( h\rho g \), with \( \rho = 3\times 10^{3}\mathrm{kg}\mathrm{m}^{-3} \) gives
+At the bottom of a mountain of height \( h \), the force per unit area due to the weight of the mountain is \( h\rho g \) where \( \rho \) is the density of the material of the mountain and \( g \) is the acceleration due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately \( h\rho g \) itself. Now the elastic limit for a typical rock is \( 30 \times 10^{7} \mathrm{~N} \mathrm{~m}^{-2} \). Equating this to \( h\rho g \), with \( \rho = 3 \times 10^{3} \mathrm{~kg} \mathrm{~m}^{-3} \) gives
 
 \[
 \begin{array}{l} h \rho g = 3 0 \times 1 0 ^ {7} \mathrm{Nm} ^ {- 2}. \\ h = 3 0 \times 1 0 ^ {7} \mathrm{Nm} ^ {- 2} / (3 \times 1 0 ^ {3} \mathrm{kgm} ^ {- 3} \times 1 0 \mathrm{ms} ^ {- 2}) \\ = 1 0 \mathrm{km} \\ \end{array}

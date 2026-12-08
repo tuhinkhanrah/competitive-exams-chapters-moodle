@@ -52,7 +52,7 @@ ECOSYSTEM
 
 biomass or organic matter produced per unit area over a time period by plants during photosynthesis. It is expressed in terms of weight (g m⁻²) or energy (kcal m⁻²). The rate of biomass production is called **productivity**. It is expressed in terms of g m⁻² yr⁻¹ or (kcal m⁻²) yr⁻¹ to compare the productivity of different ecosystems. It can be divided into gross primary productivity (GPP) and net primary productivity (NPP). **Gross primary productivity** of an ecosystem is the rate of production of organic matter during photosynthesis. A considerable amount of GPP is utilised by plants in respiration. Gross primary productivity minus respiration losses (R), is the **net primary productivity** (NPP).
 
-$$GPP - R = NPP$$
+$$\text{GPP} - \text{R} = \text{NPP}$$
 
 Net primary productivity is the available biomass for the consumption to heterotrophs (herbivores and decomposers). **Secondary productivity** is defined as the rate of formation of new organic matter by consumers.
 
@@ -136,11 +136,11 @@ The number of trophic levels in the grazing food chain is restricted as the tran
 
 **Figure 12.3** Energy flow through different trophic levels
 
+211
+
 ## 12.5 ECOLOGICAL PYRAMIDS
 
 You must be familiar with the shape of a pyramid. The base of a pyramid is broad and it narrows towards the apex. One gets a similar shape, whether you express the food or energy relationship between organisms
-
-211
 
 Reprint 2026-27
 
@@ -212,9 +212,9 @@ Reprint 2026-27
 
 # ECOSYSTEM
 
-(c) In aquatic ecosystems, the limiting factor for the productivity is______.
-(d) Common detritivores in our ecosystem are______.
-(e) The major reservoir of carbon on earth is______.
+(c) In aquatic ecosystems, the limiting factor for the productivity is_______.
+(d) Common detritivores in our ecosystem are_______.
+(e) The major reservoir of carbon on earth is_______.
 2. Which one of the following has the largest population in a food chain?
 (a) Producers
 (b) Primary consumers

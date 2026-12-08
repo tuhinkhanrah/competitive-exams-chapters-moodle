@@ -65,7 +65,9 @@ Glucose occurs freely in nature as well as in the combined form. It is present i
 
 1. From sucrose (*Cane sugar*): If sucrose is boiled with dilute HCl or $\mathrm{H}_2\mathrm{SO}_4$ in alcoholic solution, glucose and fructose are obtained in equal amounts.
 
-Chemistry 282
+Chemistry
+
+282
 
 Reprint 2026-27
 
@@ -132,7 +134,7 @@ $$
 \end{array}
 \xrightarrow{\mathrm{CHO}}
 \begin{array}{c}
-\mathrm{CH} \\
+\mathrm{CHO} \\
 | \\
 (\mathrm{CHOH})_4 \\
 | \\
@@ -140,15 +142,7 @@ $$
 \end{array}
 \xrightarrow{\mathrm{HCN}}
 \begin{array}{c}
-\mathrm{CH} \\
-| \\
-(\mathrm{CHOH})_4 \\
-| \\
-\mathrm{CH}_2\mathrm{OH}
-\end{array}
-\xrightarrow{\mathrm{CN}}
-\begin{array}{c}
-\mathrm{CH} \\
+\mathrm{CH}<\mathrm{CN} \\
 | \\
 (\mathrm{CHOH})_4 \\
 | \\
@@ -228,7 +222,7 @@ Chemistry 284
 
 Reprint 2026-27
 
-the configuration of monosaccharides, it is the lowest asymmetric carbon atom (as shown below) which is compared. As in (+) glucose, —OH on the lowest asymmetric carbon is on the right side which is comparable to (+) glyceraldehyde, so (+) glucose is assigned D-configuration. Other asymmetric carbon atoms of glucose are not considered for this comparison. Also, the structure of glucose and glyceraldehyde is written in a way that most oxidised carbon (in this case —CHO) is at the top.
+the configuration of monosaccharides, it is the lowest asymmetric carbon atom (as shown below) which is compared. As in $(+)$ glucose, $-\mathrm{OH}$ on the lowest asymmetric carbon is on the right side which is comparable to $(+)$ glyceraldehyde, so $(+)$ glucose is assigned D-configuration. Other asymmetric carbon atoms of glucose are not considered for this comparison. Also, the structure of glucose and glyceraldehyde is written in a way that most oxidised carbon (in this case $-\mathrm{CHO}$) is at the top.
 
 ![img-8.jpeg](img-8.jpeg)
 
@@ -246,7 +240,7 @@ The structure (I) of glucose explained most of its properties but the following 
 2. The pentaacetate of glucose does not react with hydroxylamine indicating the absence of free -CHO group.
 3. Glucose is found to exist in two different crystalline forms which are named as \(\alpha\) and \(\beta\). The \(\alpha\)-form of glucose (m.p. 419 K) is obtained by crystallisation from concentrated solution of glucose at 303 K while the \(\beta\)-form (m.p. 423 K) is obtained by crystallisation from hot and saturated aqueous solution at 371 K.
 
-This behaviour could not be explained by the open chain structure (I) for glucose. It was proposed that one of the —OH groups may add to the —CHO group and form a cyclic hemiacetal structure. It was found that glucose forms a six-membered ring in which —OH at C-5 is involved in ring formation. This explains the absence of —CHO group and also existence of glucose in two forms as shown below. These two cyclic forms exist in equilibrium with open chain structure.
+This behaviour could not be explained by the open chain structure (I) for glucose. It was proposed that one of the $-\mathrm{OH}$ groups may add to the $-\mathrm{CHO}$ group and form a cyclic hemiacetal structure. It was found that glucose forms a six-membered ring in which $-\mathrm{OH}$ at C-5 is involved in ring formation. This explains the absence of $-\mathrm{CHO}$ group and also existence of glucose in two forms as shown below. These two cyclic forms exist in equilibrium with open chain structure.
 
 ![img-10.jpeg](img-10.jpeg)
 
@@ -325,7 +319,7 @@ In disaccharides, if the reducing groups of monosaccharides i.e., aldehydic or k
 (i) Sucrose: One of the common disaccharides is **sucrose** which on hydrolysis gives equimolar mixture of D-(+)-glucose and D-(-) fructose.
 
 $$
-\begin{array}{c c c} \mathrm {C} _ {1 2} \mathrm {H} _ {2 2} \mathrm {O} _ {1 1} + \mathrm {H} _ {2} \mathrm {O} & \longrightarrow & \mathrm {C} _ {6} \mathrm {H} _ {1 2} \mathrm {O} _ {6} + \mathrm {C} _ {6} \mathrm {H} _ {1 2} \mathrm {O} _ {6} \\ \text {Sucrose} & & \mathrm {D - (+) - Glucose} \quad \mathrm {D - (-) - Fructose} \end{array}
+\begin{array}{c} \mathrm {C} _ {1 2} \mathrm {H} _ {2 2} \mathrm {O} _ {1 1} + \mathrm {H} _ {2} \mathrm {O} \longrightarrow \mathrm {C} _ {6} \mathrm {H} _ {1 2} \mathrm {O} _ {6} + \mathrm {C} _ {6} \mathrm {H} _ {1 2} \mathrm {O} _ {6} \\ \text {Sucrose} \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \text {D - (+) - Glucose} \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \text {D - (-) - Fructose} \end{array}
 $$
 
 These two monosaccharides are held together by a glycosidic linkage between C1 of $\alpha$-D-glucose and C2 of $\beta$-D-fructose. Since the reducing groups of glucose and fructose are involved in glycosidic bond formation, sucrose is a non reducing sugar.

@@ -84,13 +84,13 @@ Reprint 2026-27
 
 Wave Optics
 
-In order to determine the shape of the refracted wavefront, we draw a sphere of radius $v_2\tau$ from the point A in the second medium (the speed of the wave in the second medium is $v_2$). Let CE represent a tangent plane drawn from the point C on to the sphere. Then, $AE = v_2\tau$ and CE would represent the refracted wavefront. If we now consider the triangles ABC and AEC, we readily obtain
+In order to determine the shape of the refracted wavefront, we draw a sphere of radius $v_2 \tau$ from the point A in the second medium (the speed of the wave in the second medium is $v_2$). Let CE represent a tangent plane drawn from the point C on to the sphere. Then, $AE = v_2 \tau$ and CE would represent the refracted wavefront. If we now consider the triangles ABC and AEC, we readily obtain
 
-$$\sin i = \frac{BC}{AC} = \frac{v_1\tau}{AC} \tag{10.1}$$
+$$\sin i = \frac{BC}{AC} = \frac{v_1 \tau}{AC} \tag{10.1}$$
 
 and
 
-$$\sin r = \frac{AE}{AC} = \frac{v_2\tau}{AC} \tag{10.2}$$
+$$\sin r = \frac{AE}{AC} = \frac{v_2 \tau}{AC} \tag{10.2}$$
 
 where $i$ and $r$ are the angles of incidence and refraction, respectively. Thus we obtain
 

@@ -6,25 +6,25 @@
 
 After studying this Unit, you will be able to
 
-- describe an electrochemical cell and differentiate between galvanic and electrolytic cells;
-- apply Nernst equation for calculating the emf of galvanic cell and define standard potential of the cell;
-- derive relation between standard potential of the cell, Gibbs energy of cell reaction and its equilibrium constant;
-- define resistivity (ρ), conductivity (κ) and molar conductivity (Λm) of ionic solutions;
-- differentiate between ionic (electrolytic) and electronic conductivity;
-- describe the method for measurement of conductivity of electrolytic solutions and calculation of their molar conductivity;
-- justify the variation of conductivity and molar conductivity of solutions with change in their concentration and define Λm° (molar conductivity at zero concentration or infinite dilution);
-- enunciate Kohlrausch law and learn its applications;
-- understand quantitative aspects of electrolysis;
-- describe the construction of some primary and secondary batteries and fuel cells;
-- explain corrosion as an electrochemical process.
+- • describe an electrochemical cell and differentiate between galvanic and electrolytic cells;
+- • apply Nernst equation for calculating the emf of galvanic cell and define standard potential of the cell;
+- • derive relation between standard potential of the cell, Gibbs energy of cell reaction and its equilibrium constant;
+- • define resistivity ( $\rho$ ), conductivity ( $\kappa$ ) and molar conductivity ( $\Lambda_m$ ) of ionic solutions;
+- • differentiate between ionic (electrolytic) and electronic conductivity;
+- • describe the method for measurement of conductivity of electrolytic solutions and calculation of their molar conductivity;
+- • justify the variation of conductivity and molar conductivity of solutions with change in their concentration and define  $\Lambda_m^\circ$  (molar conductivity at zero concentration or infinite dilution);
+- • enunciate Kohlrausch law and learn its applications;
+- • understand quantitative aspects of electrolysis;
+- • describe the construction of some primary and secondary batteries and fuel cells;
+- • explain corrosion as an electrochemical process.
 
-# Unit
+Unit
 
-# 2
+2
 
-# Electrochemistry
+## Electrochemistry
 
-Chemical reactions can be used to produce electrical energy, conversely, electrical energy can be used to carry out chemical reactions that do not proceed spontaneously.
+*Chemical reactions can be used to produce electrical energy, conversely, electrical energy can be used to carry out chemical reactions that do not proceed spontaneously.*
 
 Electrochemistry is the study of production of electricity from energy released during spontaneous chemical reactions and the use of electrical energy to bring about non-spontaneous chemical transformations. The subject is of importance both for theoretical and practical considerations. A large number of metals, sodium hydroxide, chlorine, fluorine and many other chemicals are produced by electrochemical methods. Batteries and fuel cells convert chemical energy into electrical energy and are used on a large scale in various instruments and devices. The reactions carried out electrochemically can be energy efficient and less polluting. Therefore, study of electrochemistry is important for creating new technologies that are ecofriendly. The transmission of sensory signals through cells to brain and vice versa and communication between the cells are known to have electrochemical origin. Electrochemistry, is therefore, a very vast and interdisciplinary subject. In this Unit, we will cover only some of its important elementary aspects.
 
@@ -34,37 +34,35 @@ Reprint 2026-27
 
 We had studied the construction and functioning of **Daniell cell** (Fig. 2.1). This cell converts the chemical energy liberated during the redox reaction
 
-Electron flow
+![img-1.jpeg](img-1.jpeg)
 
 $$\mathrm{Zn(s)} + \mathrm{Cu}^{2+}(\mathrm{aq}) \rightarrow \mathrm{Zn}^{2+}(\mathrm{aq}) + \mathrm{Cu(s)} \tag{2.1}$$
 
-![img-1.jpeg](img-1.jpeg)
-
-Fig. 2.1: Daniell cell having electrodes of zinc and copper dipping in the solutions of their respective salts.
-
-to electrical energy and has an electrical potential equal to 1.1 V when concentration of Zn²⁺ and Cu²⁺ ions is unity (1 mol dm⁻³)*. Such a device is called a **galvanic** or a **voltaic** cell.
+to electrical energy and has an electrical potential equal to 1.1 V when concentration of $\mathrm{Zn}^{2+}$ and $\mathrm{Cu}^{2+}$ ions is unity (1 mol dm$^{-3}$)*. Such a device is called a **galvanic** or a **voltaic** cell.
 
 If an external opposite potential is applied in the galvanic cell [Fig. 2.2(a)] and increased slowly, we find that the reaction continues to take place till the opposing voltage reaches the value 1.1 V [Fig. 2.2(b)] when, the reaction stops altogether and no current flows through the cell. Any further increase in the external potential again starts the reaction but in the opposite direction [Fig. 2.2(c)]. It now functions as an **electrolytic cell**, a device for using electrical energy to carry non-spontaneous chemical reactions. Both types of cells are quite important and we shall study some of their salient features in the following pages.
 
+Fig. 2.1: Daniell cell having electrodes of zinc and copper dipping in the solutions of their respective salts.
+
 ![img-2.jpeg](img-2.jpeg)
 
-When E_ext < 1.1 V
+When $E_{\text{ext}} < 1.1$ V
 
-- (i) Electrons flow from Zn rod to Cu rod hence current flows from Cu to Zn.
-- (ii) Zn dissolves at anode and copper deposits at cathode.
+(i) Electrons flow from Zn rod to Cu rod hence current flows from Cu to Zn.
+(ii) Zn dissolves at anode and copper deposits at cathode.
 
 Fig. 2.2
 
-Functioning of Daniell cell when external voltage E_ext opposing the cell potential is applied.
+Functioning of Daniell cell when external voltage $E_{\text{ext}}$ opposing the cell potential is applied.
 
 ![img-3.jpeg](img-3.jpeg)
 
 ![img-4.jpeg](img-4.jpeg)
 
-When E_ext > 1.1 V
+When $E_{\text{ext}} > 1.1$ V
 
-- (i) Electrons flow from Cu to Zn and current flows from Zn to Cu.
-- (ii) Zinc is deposited at the zinc electrode and copper dissolves at copper electrode.
+(i) Electrons flow from Cu to Zn and current flows from Zn to Cu.
+(ii) Zinc is deposited at the zinc electrode and copper dissolves at copper electrode.
 
 *Strictly speaking activity should be used instead of concentration. It is directly proportional to concentration. In dilute solutions, it is equal to concentration. You will study more about it in higher classes.
 
@@ -510,11 +508,11 @@ Reprint 2026-27
 2.4 Calculate the potential of hydrogen electrode in contact with a solution whose pH is 10.
 2.5 Calculate the emf of the cell in which the following reaction takes place: \(\mathrm{Ni(s) + 2Ag^{+}(0.002M)\rightarrow Ni^{2 + }(0.160M) + 2Ag(s)}\)
 
-Given that $E_{\mathrm{cell}}^{\mathrm{o}} = 1.05 \mathrm{~V}$
+Given that $E_{\mathrm{cell}}^{\circ} = 1.05 \mathrm{~V}$
 
 2.6 The cell in which the following reaction occurs:
 
-$2\mathrm{Fe}^{3+}(\mathrm{aq}) + 2\mathrm{I}^{-}(\mathrm{aq}) \rightarrow 2\mathrm{Fe}^{2+}(\mathrm{aq}) + \mathrm{I}_{2}(\mathrm{s})$ has $E_{\mathrm{cell}}^{\mathrm{o}} = 0.236 \mathrm{~V}$ at $298 \mathrm{~K}$. Calculate the standard Gibbs energy and the equilibrium constant of the cell reaction.
+$2\mathrm{Fe}^{3+}(\mathrm{aq}) + 2\mathrm{I}^{-}(\mathrm{aq}) \rightarrow 2\mathrm{Fe}^{2+}(\mathrm{aq}) + \mathrm{I}_{2}(\mathrm{s})$ has $E_{\mathrm{cell}}^{\circ} = 0.236 \mathrm{~V}$ at $298 \mathrm{~K}$. Calculate the standard Gibbs energy and the equilibrium constant of the cell reaction.
 
 ## 2.4 Conductance of Electrolytic Solutions
 
@@ -669,6 +667,10 @@ Both type of units are used in literature and are related to each other by the e
 
 Resistance of a conductivity cell filled with 0.1 mol L$^{-1}$ KCl solution is 100 $\Omega$. If the resistance of the same cell when filled with 0.02 mol L$^{-1}$ KCl solution is 520 $\Omega$, calculate the conductivity and molar conductivity of 0.02 mol L$^{-1}$ KCl solution. The conductivity of 0.1 mol L$^{-1}$ KCl solution is 1.29 S/m.
 
+Example 2.4
+
+Solution
+
 The cell constant is given by the equation:
 
 Cell constant = $G^*$ = conductivity $\times$ resistance
@@ -688,10 +690,6 @@ Molar conductivity = $\Lambda_m = \frac{\kappa}{c}$
 $$= \frac{248 \times 10^{-3} \text{ S m}^{-1}}{20 \text{ mol m}^{-3}} = 124 \times 10^{-4} \text{ S m}^2\text{mol}^{-1}$$
 
 Alternatively, $\kappa = \frac{1.29 \text{ cm}^{-1}}{520 \text{ }\Omega} = 0.248 \times 10^{-2} \text{ S cm}^{-1}$
-
-Example 2.4
-
-Solution
 
 45
 
@@ -842,13 +840,13 @@ Reprint 2026-27
 Kohlrausch examined $\Lambda_{m}^{\circ}$ values for a number of strong electrolytes and observed certain regularities. He noted that the difference in $\Lambda_{m}^{\circ}$ of the electrolytes NaX and KX for any X is nearly constant. For example at 298 K:
 
 $$
-\begin{array}{l} \Lambda_{m(\mathrm{KCl})}^{\circ} - \Lambda_{m(\mathrm{NaCl})}^{\circ} = \Lambda_{m(\mathrm{KBr})}^{\circ} - \Lambda_{m(\mathrm{NaBr})}^{\circ} \\ = \Lambda_{m(\mathrm{KI})}^{\circ} - \Lambda_{m(\mathrm{NaI})}^{\circ} \simeq 23.4 \mathrm{~S} \mathrm{~cm}^{2} \mathrm{~mol}^{-1} \end{array}
+\begin{array}{l} \Lambda_{m(\mathrm{KCl})}^{\circ} - \Lambda_{m(\mathrm{NaCl})}^{\circ} = \Lambda_{m(\mathrm{KBr})}^{\circ} - \Lambda_{m(\mathrm{NaBr})}^{\circ} \\ = \Lambda_{m(\mathrm{KI})}^{\circ} - \Lambda_{m(\mathrm{NaI})}^{\circ} \simeq 23.4 \, \mathrm{S} \, \mathrm{cm}^{2} \, \mathrm{mol}^{-1} \end{array}
 $$
 
 and similarly it was found that
 
 $$
-\Lambda_{m(\mathrm{NaBr})}^{\circ} - \Lambda_{m(\mathrm{NaCl})}^{\circ} = \Lambda_{m(\mathrm{KBr})}^{\circ} - \Lambda_{m(\mathrm{KCl})}^{\circ} \simeq 1.8 \mathrm{~S} \mathrm{~cm}^{2} \mathrm{~mol}^{-1}
+\Lambda_{m(\mathrm{NaBr})}^{\circ} - \Lambda_{m(\mathrm{NaCl})}^{\circ} = \Lambda_{m(\mathrm{KBr})}^{\circ} - \Lambda_{m(\mathrm{KCl})}^{\circ} \simeq 1.8 \, \mathrm{S} \, \mathrm{cm}^{2} \, \mathrm{mol}^{-1}
 $$
 
 On the basis of the above observations he enunciated **Kohlrausch law of independent migration of ions**. The law states that *limiting molar conductivity of an electrolyte can be represented as the sum of the individual contributions of the anion and cation of the electrolyte*. Thus, if $\lambda_{\mathrm{Na}}^{\circ +}$ and $\lambda_{\mathrm{Cl}}^{\circ -}$ are *limiting molar conductivity* of the sodium and chloride ions respectively, then the limiting molar conductivity for sodium chloride is given by the equation:
@@ -867,7 +865,7 @@ Here, $\lambda_{+}^{\circ}$ and $\lambda_{-}^{\circ}$ are the limiting molar con
 
 Table 2.4: Limiting Molar Conductivity for some Ions in Water at 298 K
 
-|  Ion | $\lambda^{\circ}/(\mathrm{S} \mathrm{~cm}^{2} \mathrm{~mol}^{-1})$ | Ion | $\lambda^{\circ}/(\mathrm{S} \mathrm{~cm}^{2} \mathrm{~mol}^{-1})$  |
+|  Ion | $\lambda^{\circ}/(\mathrm{S} \, \mathrm{cm}^{2} \, \mathrm{mol}^{-1})$ | Ion | $\lambda^{\circ}/(\mathrm{S} \, \mathrm{cm}^{2} \, \mathrm{mol}^{-1})$  |
 | --- | --- | --- | --- |
 |  H$^{+}$ | 349.6 | OH$^{-}$ | 199.1  |
 |  Na$^{+}$ | 50.1 | Cl$^{-}$ | 76.3  |
@@ -921,7 +919,7 @@ $$
 \begin{array}{l} = \Lambda_ {m (\mathrm {H C l})} ^ {\circ} + \Lambda_ {m (\mathrm {N a A c})} ^ {\circ} - \Lambda_ {m (\mathrm {N a C l})} ^ {\circ} \\ = (4 2 5. 9 + 9 1. 0 - 1 2 6. 4) \mathrm {S} \mathrm {c m} ^ {2} \mathrm {m o l} ^ {- 1} \\ = 3 9 0. 5 \mathrm {S} \mathrm {c m} ^ {2} \mathrm {m o l} ^ {- 1}. \\ \end{array}
 $$
 
-**Example 2.9** The conductivity of $0.001028\mathrm{mol}L^{-1}$ acetic acid is $4.95\times 10^{-5}\mathrm{Scm}^{-1}$. Calculate its dissociation constant if $\Lambda_{m}^{\circ}$ for acetic acid is $390.5\mathrm{Scm}^2\mathrm{mol}^{-1}$.
+**Example 2.9** The conductivity of $0.001028\mathrm{mol}\mathrm{L}^{-1}$ acetic acid is $4.95\times 10^{-5}\mathrm{Scm}^{-1}$. Calculate its dissociation constant if $\Lambda_{m}^{\circ}$ for acetic acid is $390.5\mathrm{Scm}^2\mathrm{mol}^{-1}$.
 
 **Solution** $\Lambda_{m} = \frac{\kappa}{c} = \frac{4.95\times 10^{-5}\mathrm{Scm}^{-1}}{0.001028\mathrm{molL}^{-1}}\times \frac{1000\mathrm{cm}^{3}}{\mathrm{L}} = 48.15\mathrm{Scm}^{3}\mathrm{mol}^{-1}$
 
@@ -1144,7 +1142,7 @@ For dilute sulphuric acid, reaction (2.38) is preferred but at higher concentrat
 
 2.10 If a current of 0.5 ampere flows through a metallic wire for 2 hours, then how many electrons would flow through the wire?
 2.11 Suggest a list of metals that are extracted electrolytically.
-2.12 Consider the reaction: \(\mathrm{Cr_2O_7^{2 - }} + 14\mathrm{H}^+ +6\mathrm{e}^- \rightarrow 2\mathrm{Cr}^{3 + } + 7\mathrm{H}_2\mathrm{O}\) What is the quantity of electricity in coulombs needed to reduce 1 mol of \(\mathrm{Cr_2O_7^{2 - }}\)
+2.12 Consider the reaction: \(\mathrm{Cr_2O_7^{2 - } + 14H^+ + 6e^-\rightarrow 2Cr^{3 + } + 7H_2O}\) What is the quantity of electricity in coulombs needed to reduce 1 mol of \(\mathrm{Cr_2O_7^{2 - }}\)
 
 ## 2.6 Batteries
 
@@ -1360,7 +1358,7 @@ Calculate the $\Delta_r G^\circ$ and equilibrium constant of the reactions.
 
 2.6 In the button cells widely used in watches and other devices the following reaction takes place:
 
-$$\mathrm{Zn(s)} + \mathrm{Ag_2O(s)} + \mathrm{H_2O(l)} \rightarrow \mathrm{Zn^{2+}(aq)} + 2\mathrm{Ag(s)} + 2\mathrm{OH^-(aq)}$$
+$$\mathrm{Zn(s)} + \mathrm{Ag_2O(s)} + \mathrm{H_2O(l)} \rightarrow \mathrm{Zn}^{2+}(\mathrm{aq}) + 2\mathrm{Ag(s)} + 2\mathrm{OH}^-(\mathrm{aq})$$
 
 Determine $\Delta_r G^\circ$ and $E^\circ$ for the reaction.
 
@@ -1393,12 +1391,12 @@ Calculate $\varLambda_{m}$ for all concentrations and draw a plot between $\varL
 2.13 How much electricity in terms of Faraday is required to produce
 
 (i) \(20.0\mathrm{g}\) of Ca from molten \(\mathrm{CaCl}_2\) ?
-(ii) \(40.0\mathrm{g}\) of Al from molten \(\mathrm{Al}_{2}\mathrm{O}_{3}\)
+(ii) \(40.0\mathrm{g}\) of Al from molten \(\mathrm{Al}_{2}\mathrm{O}_{3}\)?
 
 2.14 How much electricity is required in coulomb for the oxidation of
 
 (i) 1 mol of \(\mathrm{H}_2\mathrm{O}\) to \(\mathrm{O}_2\)?
-(ii) 1 mol of FeO to \(\mathrm{Fe}_2\mathrm{O}_3\)
+(ii) 1 mol of FeO to \(\mathrm{Fe}_2\mathrm{O}_3\)?
 
 2.15 A solution of \(\mathrm{Ni(NO_3)_2}\) is electrolysed between platinum electrodes using a current of 5 amperes for 20 minutes. What mass of Ni is deposited at the cathode?
 2.16 Three electrolytic cells A,B,C containing solutions of \(\mathrm{ZnSO_4}\), \(\mathrm{AgNO_3}\) and \(\mathrm{CuSO_4}\), respectively are connected in series. A steady current of 1.5 amperes was passed through them until \(1.45\mathrm{g}\) of silver deposited at the cathode of cell B. How long did the current flow? What mass of copper and zinc were deposited?
@@ -1406,7 +1404,7 @@ Calculate $\varLambda_{m}$ for all concentrations and draw a plot between $\varL
 
 (i) \(\mathrm{Fe}^{3+}(\mathrm{aq})\) and \(\mathrm{I}^{-}(\mathrm{aq})\)
 (ii) \(\mathrm{Ag^{+}}\) (aq) and \(\mathrm{Cu(s)}\)
-(iii) \(\mathrm{Fe}^{3+}\) (aq) and \(\mathrm{Br}^{-}\) (aq)
+(iii) \(\mathrm{Fe}^{3+}\) (aq) and \(\mathrm{Br}^-\) (aq)
 (iv) \(\mathrm{Ag(s)}\) and \(\mathrm{Fe}^{3+}\) (aq)
 (v) \(\mathrm{Br}_2\) (aq) and \(\mathrm{Fe}^{2+}\) (aq).
 

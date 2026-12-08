@@ -428,7 +428,7 @@ $$
 P_{1} + \frac{1}{2} \rho v_{1}^{2} + \rho g h_{1} = P_{2} + \frac{1}{2} \rho v_{2}^{2} + \rho g h_{2} \tag{9.12}
 $$
 
-This is **Bernoulli’s equation**. Since 1 and 2 refer to any two locations along the pipeline, we may write the expression in general as
+This is **Bernoulli's equation**. Since 1 and 2 refer to any two locations along the pipeline, we may write the expression in general as
 
 $$
 P + \frac{1}{2} \rho v^{2} + \rho g h = \text{constant} \tag{9.13}
@@ -438,32 +438,34 @@ $$
 
 Fig. 9.9 The flow of an ideal fluid in a pipe of varying cross section. The fluid in a section of length $v_{1}\Delta t$ moves to the section of length $v_{2}\Delta t$ in time $\Delta t$.
 
-In words, the Bernoulli’s relation may be stated as follows: As we move along a streamline the sum of the pressure $(P)$, the kinetic energy
+In words, the Bernoulli's relation may be stated as follows: As we move along a streamline the sum of the pressure $(P)$, the kinetic energy
 
 per unit volume $\left(\frac{\rho v^{2}}{2}\right)$ and the potential energy per unit volume $(\rho gh)$ remains a constant.
 
-Note that in applying the energy conservation principle, there is an assumption that no energy is lost due to friction. But in fact, when fluids flow, some energy does get lost due to internal friction. This arises due to the fact that in a fluid flow, the different layers of the fluid flow with different velocities. These layers exert frictional forces on each other resulting in a loss of energy. This property of the fluid is called viscosity and is discussed in more detail in a later section. The lost kinetic energy of the fluid gets converted into heat energy. Thus, Bernoulli’s equation ideally applies to fluids with zero viscosity or non-viscous fluids. Another restriction on application of Bernoulli theorem is that the fluids must be incompressible, as the elastic energy of the fluid is also not taken into consideration. In practice, it has a large number of useful applications and can help explain a wide variety of phenomena for low viscosity incompressible fluids. Bernoulli’s equation also does not hold for non-steady or turbulent flows, because in that situation velocity and pressure are constantly fluctuating in time.
+Note that in applying the energy conservation principle, there is an assumption that no energy is lost due to friction. But in fact, when fluids flow, some energy does get lost due to internal friction. This arises due to the fact that in a fluid flow, the different layers of the fluid flow with different velocities. These layers exert frictional forces on each other resulting in a loss of energy. This property of the fluid is called viscosity and is discussed in more detail in a later section. The lost kinetic energy of the fluid gets converted into heat energy. Thus, Bernoulli's equation ideally applies to fluids with zero viscosity or non-viscous fluids. Another restriction on application of Bernoulli theorem is that the fluids must be incompressible, as the elastic energy of the fluid is also not taken into consideration. In practice, it has a large number of useful applications and can help explain a wide variety of phenomena for low viscosity incompressible fluids. Bernoulli's equation also does not hold for non-steady or turbulent flows, because in that situation velocity and pressure are constantly fluctuating in time.
 
-When a fluid is at rest i.e., its velocity is zero everywhere, Bernoulli’s equation becomes
+When a fluid is at rest i.e., its velocity is zero everywhere, Bernoulli's equation becomes
 
 $$
-\begin{array}{l}
-P_{1} + \rho g h_{1} = P_{2} + \rho g h_{2} \\
+P_{1} + \rho g h_{1} = P_{2} + \rho g h_{2}
+$$
+
+$$
 (P_{1} - P_{2}) = \rho g (h_{2} - h_{1})
-\end{array}
 $$
 
 which is same as Eq. (9.6).
 
-## 9.4.1 Speed of Efflux: Torricelli’s Law
+## 9.4.1 Speed of Efflux: Torricelli's Law
 
 The word efflux means fluid outflow. Torricelli discovered that the speed of efflux from an open tank is given by a formula identical to that of a freely falling body. Consider a tank containing a liquid of density $\rho$ with a small hole in its side at a height $y_{1}$ from the bottom (see Fig. 9.10). The air above the liquid, whose surface is at height $y_{2}$, is at pressure $P$. From the equation of continuity [Eq. (9.10)] we have
 
 $$
-\begin{array}{l}
-v_{1} A_{1} = v_{2} A_{2} \\
+v_{1} A_{1} = v_{2} A_{2}
+$$
+
+$$
 v_{2} = \frac{A_{1}}{A_{2}} v_{1}
-\end{array}
 $$
 
 Reprint 2026-27
@@ -623,12 +625,12 @@ $$
 Shear stress on the fluid $= F/A = \frac{9.8 \times 10^{-2}}{0.10} \text{ N/m}^2$
 
 $$
-\begin{aligned}
-\text{Strain rate} &= \frac{v}{l} = \frac{0.085}{0.30 \times 10^{-3}} \\
-h &= \frac{\text{stress}}{\text{strain rate}} \text{ s}^{-1} \\
-&= \frac{(9.8 \times 10^{-2} \text{ N})(0.30 \times 10^{-3} \text{ m})}{(0.085 \text{ m s}^{-1})(0.10 \text{ m}^2)} \\
-&= 3.46 \times 10^{-3} \text{ Pa s}
-\end{aligned}
+\begin{array}{l}
+\text{Strain rate} = \frac{v}{l} = \frac{0.085}{0.30 \times 10^{-3}} \\
+h = \frac{\text{stress}}{\text{strain rate}} \text{ s}^{-1} \\
+= \frac{(9.8 \times 10^{-2} \text{ N})(0.30 \times 10^{-3} \text{ m})}{(0.085 \text{ m s}^{-1})(0.10 \text{ m}^2)} \\
+= 3.46 \times 10^{-3} \text{ Pa s}
+\end{array}
 $$
 
 Table 9.2 The viscosities of some fluids
@@ -680,10 +682,10 @@ $$
 $$
 
 $$
-\begin{aligned}
-\eta &= \frac{2}{9} \times \frac{(2 \times 10^{-3})^2 \text{ m}^2 \times 9.8 \text{ m s}^{-2}}{6.5 \times 10^{-2} \text{ m s}^{-1}} \times 7.4 \times 10^3 \text{ kg m}^{-3} \\
-&= 9.9 \times 10^{-1} \text{ kg m}^{-1} \text{ s}^{-1}
-\end{aligned}
+\begin{array}{l}
+\eta = \frac{2}{9} \times \frac{(2 \times 10^{-3})^2 \text{ m}^2 \times 9.8 \text{ m s}^{-2}}{6.5 \times 10^{-2} \text{ m s}^{-1}} \times 7.4 \times 10^3 \text{ kg m}^{-3} \\
+= 9.9 \times 10^{-1} \text{ kg m}^{-1} \text{ s}^{-1}
+\end{array}
 $$
 
 ### 9.6 SURFACE TENSION
@@ -906,13 +908,13 @@ Notice that if the liquid meniscus is convex, as for mercury, i.e., if $\cos \th
 **Answer** The excess pressure in a bubble of gas in a liquid is given by $2S / r$ , where $S$ is the surface tension of the liquid-gas interface. You should note there is only one liquid surface in this case. (For a bubble of liquid in a gas, there are two liquid surfaces, so the formula for excess pressure in that case is $4S / r$ .) The radius of the bubble is $r$ . Now the pressure outside the bubble $P_{\mathrm{o}}$ equals atmospheric pressure plus the pressure due to $8.00~\mathrm{cm}$ of water column. That is
 
 $$
-\begin{array}{l} P _ {o} = \left(1. 0 1 \times 1 0 ^ {5} \mathrm {P a} + 0. 0 8 \mathrm {m} \times 1 0 0 0 \mathrm {k g} \mathrm {m} ^ {- 3} \right. \\ \times 9. 8 0 \mathrm {m} \mathrm {s} ^ {- 2}) \\ = 1. 0 1 7 8 4 \times 1 0 ^ {5} \mathrm {P a} \\ \end{array}
+\begin{array}{l} P _ {\mathrm {o}} = \left(1. 0 1 \times 1 0 ^ {5} \mathrm {P a} + 0. 0 8 \mathrm {m} \times 1 0 0 0 \mathrm {k g} \mathrm {m} ^ {- 3} \right. \\ \times 9. 8 0 \mathrm {m} \mathrm {s} ^ {- 2}) \\ = 1. 0 1 7 8 4 \times 1 0 ^ {5} \mathrm {P a} \\ \end{array}
 $$
 
 Therefore, the pressure inside the bubble is
 
 $$
-\begin{array}{l} P _ {i} = P _ {o} + 2 S / r \\ = 1. 0 1 7 8 4 \times 1 0 ^ {5} \mathrm {P a} + (2 \times 7. 3 \times 1 0 ^ {- 2} \mathrm {P a m} / 1 0 ^ {- 3} \mathrm {m}) \\ = (1. 0 1 7 8 4 + 0. 0 0 1 4 6) \times 1 0 ^ {5} \mathrm {P a} \\ = 1. 0 2 \times 1 0 ^ {5} \mathrm {P a} \\ \end{array}
+\begin{array}{l} P _ {1} = P _ {0} + 2 S / r \\ = 1. 0 1 7 8 4 \times 1 0 ^ {5} \mathrm {P a} + (2 \times 7. 3 \times 1 0 ^ {- 2} \mathrm {P a m} / 1 0 ^ {- 3} \mathrm {m}) \\ = (1. 0 1 7 8 4 + 0. 0 0 1 4 6) \times 1 0 ^ {5} \mathrm {P a} \\ = 1. 0 2 \times 1 0 ^ {5} \mathrm {P a} \\ \end{array}
 $$
 
 where the radius of the bubble is taken to be equal to the radius of the capillary tube, since the bubble is hemispherical! (The answer has been rounded off to three significant figures.) The excess pressure in the bubble is $146\mathrm{Pa}$ .
@@ -1001,11 +1003,11 @@ Many pressure-measuring devices measure the gauge pressure. These include the ty
 
 |  Physical Quantity | Symbol | Dimensions | Unit | Remarks  |
 | --- | --- | --- | --- | --- |
-|  Pressure | $P$ | $[M\ L^{-1}\ T^{-2}]$ | pascal (Pa) | $1\ \text{atm} = 1.013 \times 10^5\ \text{Pa. Scalar}$  |
-|  Density | $\rho$ | $[M\ L^{-3}]$ | $\text{kg}\ \text{m}^{-3}$ | Scalar  |
-|  Specific Gravity |  | No | No | $\frac{\rho_{\text{substance}}}{\rho_{\text{water}}}$, Scalar  |
+|  Pressure | $P$ | $[M\ L^{-1}\ T^{-2}]$ | pascal (Pa) | $1\ atm = 1.013 \times 10^5\ Pa$. Scalar  |
+|  Density | $\rho$ | $[M\ L^{-3}]$ | kg m$^{-3}$ | Scalar  |
+|  Specific Gravity |  | No | No | $\frac{P_{substance}}{P_{water}}$, Scalar  |
 |  Co-efficient of viscosity | $\eta$ | $[M\ L^{-1}\ T^{-1}]$ | Pa s or poiseiulles (Pl) | Scalar  |
-|  Surface Tension | $S$ | $[M\ T^{-2}]$ | $\text{N}\ \text{m}^{-1}$ | Scalar  |
+|  Surface Tension | $S$ | $[M\ T^{-2}]$ | N m$^{-1}$ | Scalar  |
 
 ### EXERCISES
 
@@ -1088,6 +1090,6 @@ Fig. 9.20
 Fig. 9.21
 
 9.19 What is the pressure inside the drop of mercury of radius \(3.00\mathrm{mm}\) at room temperature? Surface tension of mercury at that temperature \((20^{\circ}\mathrm{C})\) is \(4.65\times 10^{-1}\mathrm{Nm}^{-1}\). The atmospheric pressure is \(1.01\times 10^{5}\mathrm{Pa}\). Also give the excess pressure inside the drop.
-9.20 What is the excess pressure inside a bubble of soap solution of radius \(5.00\mathrm{mm}\) given that the surface tension of soap solution at the temperature \((20^{\circ}\mathrm{C})\) is \(2.50\times\) \(10^{-2}\mathrm{Nm}^{-1}\)? If an air bubble of the same dimension were formed at depth of \(40.0\mathrm{cm}\) inside a container containing the soap solution (of relative density 1.20), what would be the pressure inside the bubble? (1 atmospheric pressure is \(1.01\times 10^{5}\mathrm{Pa}\)).
+9.20 What is the excess pressure inside a bubble of soap solution of radius \(5.00\mathrm{mm}\) given that the surface tension of soap solution at the temperature \((20^{\circ}\mathrm{C})\) is \(2.50\times\) \(10^{-2}\mathrm{Nm}^{-1}\)? If an air bubble of the same dimension were formed at depth of \(40.0~\mathrm{cm}\) inside a container containing the soap solution (of relative density 1.20), what would be the pressure inside the bubble? (1 atmospheric pressure is \(1.01\times 10^{5}\mathrm{Pa}\)).
 
 Reprint 2026-27

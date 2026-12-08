@@ -94,7 +94,7 @@ $$
 
 ![img-1.jpeg](img-1.jpeg)
 
-Fig. 12.1 Real gases approach ideal gas behaviour at low pressures and high temperatures.
+Fig.12.1 Real gases approach ideal gas behaviour at low pressures and high temperatures.
 
 where $n$ is the number density, i.e. number of molecules per unit volume. $k_{\mathrm{B}}$ is the Boltzmann constant introduced above. Its value in SI units is $1.38 \times 10^{-23} \text{ J K}^{-1}$.
 
@@ -147,11 +147,11 @@ Clearly $P_1 = \mu_1 RT/V$ is the pressure that gas 1 would exert at the same co
 
 ![img-3.jpeg](img-3.jpeg)
 
-Fig. 12.3 Experimental $T-V$ curves (solid lines) for $CO_2$ at three pressures compared with Charles' law (dotted lines). $T$ is in units of 300 K and $V$ in units of 0.13 litres.
+Fig. 12.3 Experimental $T-V$ curves (solid lines) for $CO_2$ at three pressures compared with Charles' law (dotted lines). $T$ is in units of $300\,\mathrm{K}$ and $V$ in units of 0.13 litres.
 
 We next consider some examples which give us information about the volume occupied by the molecules and the volume of a single molecule.
 
-> **Example 12.1** The density of water is 1000 kg m⁻³. The density of water vapour at 100 °C and 1 atm pressure is 0.6 kg m⁻³. The volume of a molecule multiplied by the total number gives what is called molecular volume. Estimate the ratio (or fraction) of the molecular volume to the total volume occupied by the water vapour under the above conditions of temperature and pressure.
+> **Example 12.1** The density of water is $1000\,\mathrm{kg}\,\mathrm{m}^{-3}$. The density of water vapour at $100\,^\circ\mathrm{C}$ and 1 atm pressure is $0.6\,\mathrm{kg}\,\mathrm{m}^{-3}$. The volume of a molecule multiplied by the total number gives what is called molecular volume. Estimate the ratio (or fraction) of the molecular volume to the total volume occupied by the water vapour under the above conditions of temperature and pressure.
 
 Reprint 2026-27
 
@@ -539,7 +539,7 @@ in good agreement with experimental values of specific heats of several gases gi
 
 Table 12.1 Predicted values of specific heat capacities of gases (ignoring vibrational modes)
 
-|  Nature of Gas | $\mathrm{C_v}$ ($\mathrm{J \ mol^{-1} \ K^{-1}}$) | $\mathrm{C_p}$ ($\mathrm{J \ mol^{-1} \ K^{-1}}$) | $\mathrm{C_v - C_v}$ ($\mathrm{J \ mol^{-1} \ K^{-1}}$) | $\gamma$  |
+|  Nature of Gas | C_{v} (J mol^{-1} K^{-1}) | C_{p} (J mol^{-1} K^{-1}) | C_{v} - C_{v} (J mol^{-1} K^{-1}) | γ  |
 | --- | --- | --- | --- | --- |
 |  Monatomic | 12.5 | 20.8 | 8.31 | 1.67  |
 |  Diatomic | 20.8 | 29.1 | 8.31 | 1.40  |
@@ -547,47 +547,44 @@ Table 12.1 Predicted values of specific heat capacities of gases (ignoring vibra
 
 Table 12.2 Measured values of specific heat capacities of some gases
 
-|  Nature of gas | Gas | $\mathrm{C_v}$ ($\mathrm{J \ mol^{-1} \ K^{-1}}$) | $\mathrm{C_p}$ ($\mathrm{J \ mol^{-1} \ K^{-1}}$) | $\mathrm{C_p - C_v}$ ($\mathrm{J \ mol^{-1} \ K^{-1}}$) | $\gamma$  |
+|  Nature of gas | Gas | C_{v} (J mol^{-1} K^{-1}) | C_{p} (J mol^{-1} K^{-1}) | C_{p} - C_{v} (J mol^{-1} K^{-1}) | γ  |
 | --- | --- | --- | --- | --- | --- |
 |  Monatomic | He | 12.5 | 20.8 | 8.30 | 1.66  |
 |  Monatomic | Ne | 12.7 | 20.8 | 8.12 | 1.64  |
 |  Monatomic | Ar | 12.5 | 20.8 | 8.30 | 1.67  |
-|  Diatomic | $\mathrm{H_2}$ | 20.4 | 28.8 | 8.45 | 1.41  |
-|  Diatomic | $\mathrm{O_2}$ | 21.0 | 29.3 | 8.32 | 1.40  |
-|  Diatomic | $\mathrm{N_2}$ | 20.8 | 29.1 | 8.32 | 1.40  |
-|  Triatomic | $\mathrm{H_2O}$ | 27.0 | 35.4 | 8.35 | 1.31  |
-|  Polyatomic | $\mathrm{CH_4}$ | 27.1 | 35.4 | 8.36 | 1.31  |
+|  Diatomic | H_{2} | 20.4 | 28.8 | 8.45 | 1.41  |
+|  Diatomic | O_{2} | 21.0 | 29.3 | 8.32 | 1.40  |
+|  Diatomic | N_{2} | 20.8 | 29.1 | 8.32 | 1.40  |
+|  Triatomic | H_{2}O | 27.0 | 35.4 | 8.35 | 1.31  |
+|  Polyatomic | CH_{4} | 27.1 | 35.4 | 8.36 | 1.31  |
 
-**Example 12.8** A cylinder of fixed capacity 44.8 litres contains helium gas at standard temperature and pressure. What is the amount of heat needed to raise the temperature of the gas in the cylinder by $15.0^{\circ}\mathrm{C}$ ? ($R = 8.31\ \mathrm{J \ mol^{-1} \ K^{-1}}$).
+**Example 12.8** A cylinder of fixed capacity 44.8 litres contains helium gas at standard temperature and pressure. What is the amount of heat needed to raise the temperature of the gas in the cylinder by $15.0^{\circ}\mathrm{C}$ ? $(R = 8.31\mathrm{J mol}^{-1}\mathrm{K}^{-1})$.
 
-**Answer** Using the gas law $PV = \mu RT$, you can easily show that 1 mol of any (ideal) gas at standard temperature (273 K) and pressure ($1\ \mathrm{atm} = 1.01 \times 10^5\ \mathrm{Pa}$) occupies a volume of 22.4 litres. This universal volume is called molar volume. Thus the cylinder in this example contains 2 mol of helium. Further, since helium is monatomic, its predicted (and observed) molar specific heat at constant volume, $C_v = (3/2)\ R$, and molar specific heat at constant pressure, $C_p = (3/2)\ R + R = (5/2)\ R$. Since the volume of the cylinder is fixed, the heat required is determined by $C_v$. Therefore,
+**Answer** Using the gas law $PV = \mu RT$, you can easily show that 1 mol of any (ideal) gas at standard temperature (273 K) and pressure $(1\mathrm{atm} = 1.01\times 10^{5}\mathrm{Pa})$ occupies a volume of 22.4 litres. This universal volume is called molar volume. Thus the cylinder in this example contains 2 mol of helium. Further, since helium is monatomic, its predicted (and observed) molar specific heat at constant volume, $C_{v} = (3 / 2)R$, and molar specific heat at constant pressure, $C_{p} = (3 / 2)R + R = (5 / 2)R$. Since the volume of the cylinder is fixed, the heat required is determined by $C_{v}$. Therefore,
 
 Heat required = no. of moles $\times$ molar specific heat rise in temperature
 
 $$
-\begin{array}{l}
-= 2 \times 1.5\ R \times 15.0 = 45\ R \\
-= 45 \times 8.31 = 374\ \mathrm{J}.
-\end{array}
+\begin{array}{l} = 2 \times 1.5 R \times 15.0 = 45 R \\ = 45 \times 8.31 = 374 \mathrm{J}. \end{array}
 $$
 
 ### 12.6.4 Specific Heat Capacity of Solids
 
-We can use the law of equipartition of energy to determine specific heats of solids. Consider a solid of $N$ atoms, each vibrating about its mean position. An oscillation in one dimension has average energy of $2 \times \frac{1}{2}\ k_B T = k_B T$. In three dimensions, the average energy is $3\ k_B T$. For a mole of solid, $N = N_A$, and the total energy is
+We can use the law of equipartition of energy to determine specific heats of solids. Consider a solid of $N$ atoms, each vibrating about its mean position. An oscillation in one dimension has average energy of $2 \times \frac{1}{2} k_{B}T = k_{B}T$. In three dimensions, the average energy is $3k_{B}T$. For a mole of solid, $N = N_{A}$, and the total energy is
 
 $$
-U = 3\ k_B T \times N_A = 3\ RT
+U = 3 k_{B}T \times N_{A} = 3 RT
 $$
 
 Now at constant pressure $\Delta Q = \Delta U + P\Delta V = \Delta U$, since for a solid $\Delta V$ is negligible. Hence,
 
 $$
-C = \frac{\Delta Q}{\Delta T} = \frac{\Delta U}{\Delta T} = 3R \tag{12.37}
+C = \frac {\Delta Q}{\Delta T} = \frac {\Delta U}{\Delta T} = 3 R \tag {12.37}
 $$
 
 Table 12.3 Specific Heat Capacity of some solids at room temperature and atmospheric pressure
 
-|  Substance | Specific heat ($\mathrm{J \ kg^{-1} \ K^{-1}}$) | Molar specific heat ($\mathrm{J \ mol^{-1} \ K^{-1}}$)  |
+|  Substance | Specific heat (J kg^{-1} K^{-1}) | Molar specific heat (J mol^{-1} K^{-1})  |
 | --- | --- | --- |
 |  Aluminium | 900.0 | 24.4  |
 |  Carbon | 506.5 | 6.1  |

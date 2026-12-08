@@ -470,10 +470,15 @@ $$
 (b) Using Eq. (13.9), the speed of the body
 
 $$
+= -(5.0 \mathrm{~m})(2\pi \mathrm{s}^{-1}) \sin [(2\pi \mathrm{s}^{-1}) \times 1.5 \mathrm{~s} + \pi/4]
+$$
+
+$$
+= -(5.0 \mathrm{~m})(2\pi \mathrm{s}^{-1}) \sin [(3\pi + \pi/4)]
+$$
+
+$$
 \begin{array}{l}
-= -(5.0 \mathrm{~m})(2\pi \mathrm{s}^{-1}) \sin [(2\pi \mathrm{s}^{-1}) \times 1.5 \mathrm{~s} \\
-+ \pi/4] \\
-= -(5.0 \mathrm{~m})(2\pi \mathrm{s}^{-1}) \sin [(3\pi + \pi/4)] \\
 = 10\pi \times 0.707 \mathrm{~m} \mathrm{~s}^{-1} \\
 = 22 \mathrm{~m} \mathrm{~s}^{-1}
 \end{array}
@@ -813,7 +818,7 @@ T = \frac {1}{v}
 The frequency v of periodic or oscillatory motion is the number of oscillations per unit time. In the SI, it is measured in hertz :
 
 \[
-1 \text {   hertz   } = 1 \text {   Hz   } = 1 \text {   oscillation   per   second   } = 1 \text {   s } ^ {- 1}
+1 \text { hertz } = 1 \text { Hz } = 1 \text { oscillation   per   second } = 1 \text { s } ^ {- 1}
 \]
 
 3. In simple harmonic motion (SHM), the displacement \( x(t) \) of a particle from its equilibrium position is given by,
@@ -878,7 +883,7 @@ OSCILLATIONS
 ## POINTS TO PONDER
 
 1. The period \( T \) is the least time after which motion repeats itself. Thus, motion repeats itself after \( nT \) where \( n \) is an integer.
-2. Every periodic motion is not simple harmonic motion. Only that periodic motion governed by the force law \( F = -k x \) is simple harmonic.
+2. Every periodic motion is not simple harmonic motion. Only that periodic motion governed by the force law \( F = -kx \) is simple harmonic.
 3. Circular motion can arise due to an inverse-square law force (as in planetary motion) as well as due to simple harmonic force in two dimensions equal to: \(-m\omega r\). In the latter case, the phases of motion, in two perpendicular directions (\(x\) and \(y\)) must differ by \(\pi/2\). Thus, for example, a particle subject to a force \(-m\omega r\) with initial position (0, \(A\)) and velocity (\(\omega A\), 0) will move uniformly in a circle of radius \(A\).
 4. For linear simple harmonic motion with a given \(\omega\), two initial conditions are necessary and sufficient to determine the motion completely. The initial conditions may be (i) initial position and initial velocity or (ii) amplitude and phase or (iii) energy and phase.
 5. From point 4 above, given amplitude or energy, phase of motion is determined by the initial position or initial velocity.
@@ -999,10 +1004,6 @@ In what way do these functions for SHM differ from each other, in frequency, in 
 
 ![img-29.jpeg](img-29.jpeg)
 
-(a)
-
-(b)
-
 Fig. 13.20
 
 Obtain the corresponding simple harmonic motions of the $x$-projection of the radius vector of the revolving particle $\mathbf{P}$, in each case.
@@ -1018,11 +1019,7 @@ Obtain the corresponding simple harmonic motions of the $x$-projection of the ra
 
 ![img-30.jpeg](img-30.jpeg)
 
-(a)
-
 ![img-31.jpeg](img-31.jpeg)
-
-(b)
 
 Fig. 13.21
 

@@ -108,29 +108,29 @@ Reprint 2026-27
 
 ### Example 1.1
 
-Calculate the mole fraction of ethylene glycol ( $C_2H_6O_2$ ) in a solution containing 20% of  $C_2H_6O_2$  by mass.
+Calculate the mole fraction of ethylene glycol (C₂H₆O₂) in a solution containing 20% of C₂H₆O₂ by mass.
 
 ### Solution
 
 Assume that we have 100 g of solution (one can start with any amount of solution because the results obtained will be the same). Solution will contain 20 g of ethylene glycol and 80 g of water.
 
-Molar mass of  $C_2H_6O_2 = 12 \times 2 + 1 \times 6 + 16 \times 2 = 62 \text{ g mol}^{-1}$ .
+Molar mass of C₂H₆O₂ = 12 × 2 + 1 × 6 + 16 × 2 = 62 g mol⁻¹.
 
-$$\text{Moles of } C_2H_6O_2 = \frac{20 \text{ g}}{62 \text{ g mol}^{-1}} = 0.322 \text{ mol}$$
+$$\text{Moles of C}_2\text{H}_6\text{O}_2 = \frac{20\ \text{g}}{62\ \text{g mol}^{-1}} = 0.322\ \text{mol}$$
 
-$$\text{Moles of water} = \frac{80 \text{ g}}{18 \text{ g mol}^{-1}} = 4.444 \text{ mol}$$
+$$\text{Moles of water} = \frac{80\ \text{g}}{18\ \text{g mol}^{-1}} = 4.444\ \text{mol}$$
 
-$$\begin{aligned} x_{\text{glycol}} &= \frac{\text{moles of } C_2H_6O_2}{\text{moles of } C_2H_6O_2 + \text{moles of } H_2O} \\ &= \frac{0.322 \text{ mol}}{0.322 \text{ mol} + 4.444 \text{ mol}} = 0.068 \end{aligned}$$
+$$x_{\text{glycol}} = \frac{\text{moles of C}_2\text{H}_6\text{O}_2}{\text{moles of C}_2\text{H}_6\text{O}_2 + \text{moles of H}_2\text{O}} = \frac{0.322\ \text{mol}}{0.322\ \text{mol} + 4.444\ \text{mol}} = 0.068$$
 
-$$\text{Similarly, } x_{\text{water}} = \frac{4.444 \text{ mol}}{0.322 \text{ mol} + 4.444 \text{ mol}} = 0.932$$
+$$\text{Similarly, } x_{\text{water}} = \frac{4.444\ \text{mol}}{0.322\ \text{mol} + 4.444\ \text{mol}} = 0.932$$
 
-Mole fraction of water can also be calculated as:  $1 - 0.068 = 0.932$
+Mole fraction of water can also be calculated as: 1 – 0.068 = 0.932
 
 (vi) *Molarity*: Molarity (M) is defined as number of moles of solute dissolved in one litre (or one cubic decimetre) of solution,
 
 $$\text{Molarity} = \frac{\text{Moles of solute}}{\text{Volume of solution in litre}} \quad (1.8)$$
 
-For example,  $0.25 \text{ mol L}^{-1}$  (or  $0.25 \text{ M}$ ) solution of NaOH means that  $0.25 \text{ mol}$  of NaOH has been dissolved in one litre (or one cubic decimetre).
+For example, 0.25 mol L⁻¹ (or 0.25 M) solution of NaOH means that 0.25 mol of NaOH has been dissolved in one litre (or one cubic decimetre).
 
 ### Example 1.2
 
@@ -138,11 +138,12 @@ Calculate the molarity of a solution containing 5 g of NaOH in 450 mL solution.
 
 ### Solution
 
-$$\text{Moles of NaOH} = \frac{5 \text{ g}}{40 \text{ g mol}^{-1}} = 0.125 \text{ mol}$$
+$$\text{Moles of NaOH} = \frac{5\ \text{g}}{40\ \text{g mol}^{-1}} = 0.125\ \text{mol}$$
 
-Volume of the solution in litres =  $450 \text{ mL} / 1000 \text{ mL L}^{-1}$  Using equation (2.8),
+Volume of the solution in litres = 450 mL / 1000 mL L⁻¹
+Using equation (2.8),
 
-$$\begin{aligned} \text{Molarity} &= \frac{0.125 \text{ mol} \times 1000 \text{ mL L}^{-1}}{450 \text{ mL}} = 0.278 \text{ M} \\ &= 0.278 \text{ mol L}^{-1} \\ &= 0.278 \text{ mol dm}^{-3} \end{aligned}$$
+$$\text{Molarity} = \frac{0.125\ \text{mol} \times 1000\ \text{mL L}^{-1}}{450\ \text{mL}} = 0.278\ \text{M} = 0.278\ \text{mol L}^{-1} = 0.278\ \text{mol dm}^{-3}$$
 
 Chemistry 4
 
@@ -481,7 +482,7 @@ Liquid-liquid solutions can be classified into ideal and non-ideal solutions on 
 
 The solutions which obey Raoult's law over the entire range of concentration are known as ideal solutions. The ideal solutions have two other important properties. The enthalpy of mixing of the pure components to form the solution is zero and the volume of mixing is also zero, i.e.,
 
-$$\Delta_{\text{mix}} H = 0, \quad \Delta_{\text{mix}} V = 0 \tag{1.21}$$
+$$\Delta_{\text{mix}}H = 0, \quad \Delta_{\text{mix}}V = 0 \tag{1.21}$$
 
 It means that no heat is absorbed or evolved when the components are mixed. Also, the volume of solution would be equal to the sum of volumes of the two components. At molecular level, ideal behaviour of the solutions can be explained by considering two components A and B. In pure components, the intermolecular attractive interactions will be of types A-A and B-B, whereas in the binary solutions in addition to these two interactions, A-B type of interactions will also be present. If the intermolecular attractive forces between the A-A and B-B are nearly equal to those between A-B, this leads to the formation of ideal solution. A perfectly ideal solution is rare but some solutions are nearly ideal in behaviour. Solution of n-hexane and n-heptane, bromoethane and chloroethane, benzene and toluene, etc. fall into this category.
 
@@ -683,7 +684,9 @@ $$
 \Delta T _ {\mathrm {f}} \propto \mathrm {m}
 $$
 
-or $\Delta T_{\mathrm{f}} = K_{\mathrm{f}}\mathrm{m}$ (1.34)
+$$
+\Delta T _ {\mathrm {f}} = K _ {\mathrm {f}} \mathrm {m} \tag {1.34}
+$$
 
 The proportionality constant, $K_{\mathrm{f}}$ , which depends on the nature of the solvent is known as Freezing Point Depression Constant or Molal
 
@@ -940,99 +943,109 @@ Chemistry
 
 Reprint 2026-27
 
-Table 1.4 depicts values of the factor, i for several strong electrolytes. For KCl, NaCl and MgSO₄, i values approach 2 as the solution becomes very dilute. As expected, the value of i gets close to 3 for K₂SO₄.
+Table 1.4 depicts values of the factor, $i$ for several strong electrolytes. For KCl, NaCl and $\mathrm{MgSO_4}$, $i$ values approach 2 as the solution becomes very dilute. As expected, the value of $i$ gets close to 3 for $\mathrm{K_2SO_4}$.
 
-Table 1.4: Values of van't Hoff factor, i, at Various Concentrations for NaCl, KCl, MgSO₄ and K₂SO₄.
+Table 1.4: Values of van't Hoff factor, $i$, at Various Concentrations for NaCl, KCl, $\mathrm{MgSO_4}$ and $\mathrm{K_2SO_4}$.
 
-|  Salt | *Values of i |   |   | van't Hoff Factor i for complete dissociation of solute  |
+|  Salt | *Values of $i$ |   |   | van't Hoff Factor $i$ for complete dissociation of solute  |
 | --- | --- | --- | --- | --- |
 |   |  0.1 m | 0.01 m | 0.001 m  |   |
 |  NaCl | 1.87 | 1.94 | 1.97 | 2.00  |
 |  KCl | 1.85 | 1.94 | 1.98 | 2.00  |
-|  MgSO₄ | 1.21 | 1.53 | 1.82 | 2.00  |
-|  K₂SO₄ | 2.32 | 2.70 | 2.84 | 3.00  |
+|  $\mathrm{MgSO_4}$ | 1.21 | 1.53 | 1.82 | 2.00  |
+|  $\mathrm{K_2SO_4}$ | 2.32 | 2.70 | 2.84 | 3.00  |
 
 * represent i values for incomplete dissociation.
 
-2 g of benzoic acid (C₆H₅COOH) dissolved in 25 g of benzene shows a depression in freezing point equal to 1.62 K. Molal depression constant for benzene is 4.9 K kg mol⁻¹. What is the percentage association of acid if it forms dimer in solution?
+2 g of benzoic acid ($\mathrm{C_6H_5COOH}$) dissolved in 25 g of benzene shows a depression in freezing point equal to 1.62 K. Molal depression constant for benzene is 4.9 K kg mol$^{-1}$. What is the percentage association of acid if it forms dimer in solution?
 
-The given quantities are: w₂ = 2 g; Kₜ = 4.9 K kg mol⁻¹; w₁ = 25 g,
+The given quantities are: $w_2 = 2$ g; $K_f = 4.9$ K kg mol$^{-1}$; $w_1 = 25$ g,
 
-$$\Delta T_{f} = 1.62 \text{ K}$$
+$$
+\Delta T_f = 1.62 \text{ K}
+$$
 
 Substituting these values in equation (1.36) we get:
 
-$$M_{2} = \frac{4.9 \text{ K kg mol}^{-1} \times 2 \text{ g} \times 1000 \text{ g kg}^{-1}}{25 \text{ g} \times 1.62 \text{ K}} = 241.98 \text{ g mol}^{-1}$$
+$$
+M_2 = \frac{4.9 \text{ K kg mol}^{-1} \times 2 \text{ g} \times 1000 \text{ g kg}^{-1}}{25 \text{ g} \times 1.62 \text{ K}} = 241.98 \text{ g mol}^{-1}
+$$
 
 Thus, experimental molar mass of benzoic acid in benzene is
 
-$$= 241.98 \text{ g mol}^{-1}$$
+$$
+= 241.98 \text{ g mol}^{-1}
+$$
 
 Now consider the following equilibrium for the acid:
 
-$$2 \text{ C}_6\text{H}_5\text{COOH} \rightleftharpoons (\text{C}_6\text{H}_5\text{COOH})_2$$
+$$
+2 \mathrm{C_6H_5COOH} \rightleftharpoons (\mathrm{C_6H_5COOH})_2
+$$
 
-If x represents the degree of association of the solute then we would have (1 - x) mol of benzoic acid left in unassociated form and correspondingly x/2 as associated moles of benzoic acid at equilibrium.
+If $x$ represents the degree of association of the solute then we would have $(1 - x)$ mol of benzoic acid left in unassociated form and correspondingly $\frac{x}{2}$ as associated moles of benzoic acid at equilibrium.
 
 Therefore, total number of moles of particles at equilibrium is:
 
-$$1 - x + \frac{x}{2} = 1 - \frac{x}{2}$$
+$$
+1 - x + \frac{x}{2} = 1 - \frac{x}{2}
+$$
 
-Thus, total number of moles of particles at equilibrium equals van't Hoff factor i.
+Thus, total number of moles of particles at equilibrium equals van't Hoff factor $i$.
 
-$$\text{But } i = \frac{\text{Normal molar mass}}{\text{Abnormal molar mass}}$$
+$$
+\text{But } i = \frac{\text{Normal molar mass}}{\text{Abnormal molar mass}}
+$$
 
 Example 1.12
 
 Solution
 
-25
-
-Solutions
+25 Solutions
 
 Reprint 2026-27
 
 $$
-= \frac{122\ \mathrm{g\ mol^{-1}}}{241.98\ \mathrm{g\ mol^{-1}}}
+= \frac{122 \, \mathrm{g \, mol^{-1}}}{241.98 \, \mathrm{g \, mol^{-1}}}
 $$
 
 or $\frac{x}{2} = 1 - \frac{122}{241.98} = 1 - 0.504 = 0.496$
 
 or $x = 2 \times 0.496 = 0.992$
 
-Therefore, degree of association of benzoic acid in benzene is $99.2\ \%$.
+Therefore, degree of association of benzoic acid in benzene is $99.2\%$.
 
 ## Example 1.13
 
-$0.6\ \mathrm{mL}$ of acetic acid ($\mathrm{CH_3COOH}$), having density $1.06\ \mathrm{g\ mL^{-1}}$, is dissolved in 1 litre of water. The depression in freezing point observed for this strength of acid was $0.0205^\circ\mathrm{C}$. Calculate the van’t Hoff factor and the dissociation constant of acid.
+$0.6 \, \mathrm{mL}$ of acetic acid ($\mathrm{CH_3COOH}$), having density $1.06 \, \mathrm{g \, mL^{-1}}$, is dissolved in 1 litre of water. The depression in freezing point observed for this strength of acid was $0.0205^\circ\mathrm{C}$. Calculate the van’t Hoff factor and the dissociation constant of acid.
 
 ## Solution
 
-Number of moles of acetic acid $= \frac{0.6\ \mathrm{mL} \times 1.06\ \mathrm{g\ mL^{-1}}}{60\ \mathrm{g\ mol^{-1}}} = 0.0106\ \mathrm{mol} = n$
+Number of moles of acetic acid $= \frac{0.6 \, \mathrm{mL} \times 1.06 \, \mathrm{g \, mL^{-1}}}{60 \, \mathrm{g \, mol^{-1}}}$ $= 0.0106 \, \mathrm{mol} = n$
 
-Molality $= \frac{0.0106\ \mathrm{mol}}{1000\ \mathrm{mL} \times 1\ \mathrm{g\ mL^{-1}}} = 0.0106\ \mathrm{mol\ kg^{-1}}$
+Molality $= \frac{0.0106 \, \mathrm{mol}}{1000 \, \mathrm{mL} \times 1 \, \mathrm{g \, mL^{-1}}} = 0.0106 \, \mathrm{mol \, kg^{-1}}$
 
 Using equation (1.35)
 
-$\Delta T_f = 1.86\ \mathrm{K\ kg\ mol^{-1}} \times 0.0106\ \mathrm{mol\ kg^{-1}} = 0.0197\ \mathrm{K}$
+$\Delta T_{\mathrm{f}} = 1.86 \, \mathrm{K \, kg \, mol^{-1}} \times 0.0106 \, \mathrm{mol \, kg^{-1}} = 0.0197 \, \mathrm{K}$
 
-van’t Hoff Factor $(i) = \frac{\text{Observed freezing point}}{\text{Calculated freezing point}} = \frac{0.0205\ \mathrm{K}}{0.0197\ \mathrm{K}} = 1.041$
+van’t Hoff Factor $(t) = \frac{\text{Observed freezing point}}{\text{Calculated freezing point}} = \frac{0.0205 \, \mathrm{K}}{0.0197 \, \mathrm{K}} = 1.041$
 
-Acetic acid is a weak electrolyte and will dissociate into two ions: acetate and hydrogen ions per molecule of acetic acid. If $x$ is the degree of dissociation of acetic acid, then we would have $n(1 - x)$ moles of undissociated acetic acid, $nx$ moles of $\mathrm{CH_3COO^-}$ and $nx$ moles of $\mathrm{H^+}$ ions,
+Acetic acid is a weak electrolyte and will dissociate into two ions: acetate and hydrogen ions per molecule of acetic acid. If $x$ is the degree of dissociation of acetic acid, then we would have $n(1 - x)$ moles of undissociated acetic acid, $nx$ moles of $\mathrm{CH_3COO^-}$ and $nx$ moles of $\mathrm{H^+}$ ions.
 
 $$
 \begin{array}{ccc}
 \mathrm{CH_3COOH} & \rightleftharpoons & \mathrm{H^+} + \mathrm{CH_3COO^-} \\
-n\ \mathrm{mol} & & 0 \\
-n(1 - x) & & nx\ \mathrm{mol} \\
-& & nx\ \mathrm{mol}
+n \, \mathrm{mol} & & 0 \\
+n(1 - x) & & nx \, \mathrm{mol} \\
+& & nx \, \mathrm{mol}
 \end{array}
 $$
 
 Thus total moles of particles are: $n(1 - x + x + x) = n(1 + x)$
 
 $$
-i = \frac{n(1 + x)}{n} = 1 + x = 1.041
+t = \frac{n(1 + x)}{n} = 1 + x = 1.041
 $$
 
 Thus degree of dissociation of acetic acid $= x = 1.041 - 1.000 = 0.041$
@@ -1108,7 +1121,7 @@ Reprint 2026-27
 
 1.17 The vapour pressure of water is $12.3\mathrm{kPa}$ at $300~K$. Calculate vapour pressure of 1 molal solution of a non-volatile solute in it.
 
-1.18 Calculate the mass of a non-volatile solute (molar mass $40\mathrm{g mol}^{-1}$) which should be dissolved in $114\mathrm{g}$ octane to reduce its vapour pressure to $80\%$.
+1.18 Calculate the mass of a non-volatile solute (molar mass $40\mathrm{g}\mathrm{mol}^{-1}$) which should be dissolved in $114\mathrm{g}$ octane to reduce its vapour pressure to $80\%$.
 
 1.19 A solution containing $30\mathrm{g}$ of non-volatile solute exactly in $90\mathrm{g}$ of water has a vapour pressure of $2.8\mathrm{kPa}$ at $298~K$. Further, $18\mathrm{g}$ of water is then added to the solution and the new vapour pressure becomes $2.9\mathrm{kPa}$ at $298~K$. Calculate:
 
@@ -1116,7 +1129,7 @@ Reprint 2026-27
 
 1.20 A $5\%$ solution (by mass) of cane sugar in water has freezing point of $271K$. Calculate the freezing point of $5\%$ glucose in water if freezing point of pure water is $273.15~K$.
 
-1.21 Two elements A and B form compounds having formula $\mathrm{AB}_2$ and $\mathrm{AB}_4$. When dissolved in $20\mathrm{g}$ of benzene $(\mathrm{C}_6\mathrm{H}_6)$, $1\mathrm{g}$ of $\mathrm{AB}_2$ lowers the freezing point by $2.3~K$ whereas $1.0\mathrm{g}$ of $\mathrm{AB}_4$ lowers it by $1.3~K$. The molar depression constant for benzene is $5.1~K\mathrm{kg~mol}^{-1}$. Calculate atomic masses of A and B.
+1.21 Two elements A and B form compounds having formula $\mathrm{AB}_2$ and $\mathrm{AB}_4$. When dissolved in $20\mathrm{g}$ of benzene $(\mathrm{C}_6\mathrm{H}_6)$, $1\mathrm{g}$ of $\mathrm{AB}_2$ lowers the freezing point by $2.3~K$ whereas $1.0\mathrm{g}$ of $\mathrm{AB}_4$ lowers it by $1.3~K$. The molar depression constant for benzene is $5.1~K\mathrm{kg}\mathrm{mol}^{-1}$. Calculate atomic masses of A and B.
 
 Chemistry 28
 
@@ -1179,7 +1192,7 @@ Plot this data also on the same graph paper. Indicate whether it has positive de
 1.2 0.459, 0.541
 1.3 0.024 M, 0.03 M
 1.4 36.946 g
-1.5 \(1.5\mathrm{molkg}^{-1}\) 1.45 mol L-0.0263
+1.5 1.5 mol kg\(^{-1}\), 1.45 mol L\(^{-1}\), 0.0263
 1.9 23.4 mm Hg
 1.10 121.67 g
 1.11 5.077 g

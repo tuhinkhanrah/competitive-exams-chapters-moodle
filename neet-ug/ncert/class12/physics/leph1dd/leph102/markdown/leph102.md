@@ -84,7 +84,7 @@ COUNT ALESSANDRO VOLTA (1745-1827)
 
 Reprint 2026-27
 
-## Physics
+# Physics
 
 ![img-3.jpeg](img-3.jpeg)
 
@@ -104,7 +104,7 @@ FIGURE 2.3 Work done in bringing a unit positive test charge from infinity to th
 
 position vector r from the origin. For that we must calculate the work done in bringing a unit positive test charge from infinity to the point P. For Q > 0, the work done against the repulsive force on the test charge is positive. Since work done is independent of the path, we choose a convenient path – along the radial direction from infinity to the point P.
 
-At some intermediate point  \( P' \)  on the path, the electrostatic force on a unit positive charge is
+At some intermediate point \(\mathbf{P}'\) on the path, the electrostatic force on a unit positive charge is
 
 \[
 \frac {Q \times 1}{4 \pi \varepsilon_ {0} r ^ {\prime 2}} \hat {\mathbf {r}} ^ {\prime} \tag {2.5}
@@ -268,7 +268,7 @@ Reprint 2026-27
 
 $$= \frac{1}{4\pi\varepsilon_0} \left( \frac{q_1}{r_{1P}} + \frac{q_2}{r_{2P}} + \dots + \frac{q_n}{r_{nP}} \right) \tag{2.18}$$
 
-If we have a continuous charge distribution characterised by a charge density $\rho(\mathbf{r})$, we divide it, as before, into small volume elements each of size $\Delta v$ and carrying a charge $\rho \Delta v$. We then determine the potential due to each volume element and sum (strictly speaking, integrate) over all such contributions, and thus determine the potential due to the entire distribution.
+If we have a continuous charge distribution characterised by a charge density $\rho(\mathbf{r})$, we divide it, as before, into small volume elements each of size $\Delta v$ and carrying a charge $\rho\Delta v$. We then determine the potential due to each volume element and sum (strictly speaking, integrate) over all such contributions, and thus determine the potential due to the entire distribution.
 
 We have seen in Chapter 1 that for a uniformly charged spherical shell, the electric field outside the shell is as if the entire charge is concentrated at the centre. Thus, the potential outside the shell is given by
 
@@ -337,15 +337,10 @@ FIGURE 2.8
 # Solution
 
 (a) As \( V \propto \frac{1}{r} \), \( V_{P} > V_{Q} \). Thus, \( (V_{P} - V_{Q}) \) is positive. Also \( V_{B} \) is less negative than \( V_{A} \). Thus, \( V_{B} > V_{A} \) or \( (V_{B} - V_{A}) \) is positive.
-
 (b) A small negative charge will be attracted towards positive charge. The negative charge moves from higher potential energy to lower potential energy. Therefore the sign of potential energy difference of a small negative charge between Q and P is positive.
-
-Similarly,  \( (\mathrm{P.E.})_{\mathrm{A}} > (\mathrm{P.E.})_{\mathrm{B}} \)  and hence sign of potential energy differences is positive.
-
+Similarly,  \( (P.E.)_{A} > (P.E.)_{B} \)  and hence sign of potential energy differences is positive.
 (c) In moving a small positive charge from Q to P, work has to be done by an external agency against the electric field. Therefore, work done by the field is negative.
-
 (d) In moving a small negative charge from B to A work has to be done by the external agency. It is positive.
-
 (e) Due to force of repulsion on the negative charge, velocity decreases and hence the kinetic energy decreases in going from B to A.
 
 EXAMPLE 2.2
@@ -550,29 +545,37 @@ Electrostatic Potential and Capacitance
 
 Potential energy of q at r in an external field
 
-$$= qV(\mathbf{r}) \tag{2.27}$$
+\[
+= q V (\mathbf {r}) \tag {2.27}
+\]
 
-where V(r) is the external potential at the point r.
+where  \( V(\mathbf{r}) \)  is the external potential at the point r.
 
-Thus, if an electron with charge q = e = 1.6×10⁻¹⁹ C is accelerated by a potential difference of ΔV = 1 volt, it would gain energy of qΔV = 1.6 × 10⁻¹⁹ J. This unit of energy is defined as 1 electron volt or 1eV, i.e., 1 eV=1.6 × 10⁻¹⁹ J. The units based on eV are most commonly used in atomic, nuclear and particle physics, (1 keV = 10³eV = 1.6 × 10⁻¹⁶ J, 1 MeV = 10⁶eV = 1.6 × 10⁻¹³ J, 1 GeV = 10⁹eV = 1.6 × 10⁻¹⁰ J and 1 TeV = 10¹²eV = 1.6 × 10⁻⁷ J). [This has already been defined on Page 117, XI Physics Part I, Table 6.1.]
+Thus, if an electron with charge  \( q = e = 1.6 \times 10^{-19} \)  C is accelerated by a potential difference of  \( \Delta V = 1 \)  volt, it would gain energy of  \( q\Delta V = 1.6 \times 10^{-19} \)  J. This unit of energy is defined as 1 electron volt or 1eV, i.e.,  \( 1 \, eV = 1.6 \times 10^{-19} \, J \) . The units based on eV are most commonly used in atomic, nuclear and particle physics, ( \( 1 \, keV = 10^{3} \, eV = 1.6 \times 10^{-16} \, J \) ,  \( 1 \, MeV = 10^{6} \, eV = 1.6 \times 10^{-13} \, J \) ,  \( 1 \, GeV = 10^{9} \, eV = 1.6 \times 10^{-10} \, J \)  and  \( 1 \, TeV = 10^{12} \, eV = 1.6 \times 10^{-7} \, J \) ). [This has already been defined on Page 117, XI Physics Part I, Table 6.1.]
 
-### 2.8.2 Potential energy of a system of two charges in an external field
+#### 2.8.2 Potential energy of a system of two charges in an external field
 
-Next, we ask: what is the potential energy of a system of two charges q₁ and q₂ located at r₁ and r₂, respectively, in an external field? First, we calculate the work done in bringing the charge q₁ from infinity to r₁. Work done in this step is q₁ V(r₁), using Eq. (2.27). Next, we consider the work done in bringing q₂ to r₂. In this step, work is done not only against the external field E but also against the field due to q₁.
+Next, we ask: what is the potential energy of a system of two charges  \( q_{1} \)  and  \( q_{2} \)  located at  \( r_{1} \)  and  \( r_{2} \), respectively, in an external field? First, we calculate the work done in bringing the charge  \( q_{1} \)  from infinity to  \( r_{1} \). Work done in this step is  \( q_{1} V(\mathbf{r}_{1}) \), using Eq. (2.27). Next, we consider the work done in bringing  \( q_{2} \)  to  \( r_{2} \). In this step, work is done not only against the external field E but also against the field due to  \( q_{1} \).
 
-Work done on q₂ against the external field
+Work done on \(q_{2}\) against the external field
 
-$$= q_2 V(\mathbf{r}_2)$$
+\[
+= q _ {2} V \left(\mathbf {r} _ {2}\right)
+\]
 
-Work done on q₂ against the field due to q₁
+Work done on \(q_{2}\) against the field due to \(q_{1}\)
 
-$$= \frac{q_1 q_2}{4\pi\varepsilon_o r_{12}}$$
+\[
+= \frac {q _ {1} q _ {2}}{4 \pi \varepsilon_ {o} r _ {1 2}}
+\]
 
-where r₁₂ is the distance between q₁ and q₂. We have made use of Eqs. (2.27) and (2.22). By the superposition principle for fields, we add up the work done on q₂ against the two fields (E and that due to q₁):
+where  \( r_{12} \)  is the distance between  \( q_{1} \)  and  \( q_{2} \) . We have made use of Eqs. (2.27) and (2.22). By the superposition principle for fields, we add up the work done on  \( q_{2} \)  against the two fields (E and that due to  \( q_{1} \) ):
 
-Work done in bringing q₂ to r₂
+Work done in bringing \(q_{2}\) to \(\mathbf{r}_2\)
 
-$$= q_2 V(\mathbf{r}_2) + \frac{q_1 q_2}{4\pi\varepsilon_o r_{12}} \tag{2.28}$$
+\[
+= q _ {2} V \left(\mathbf {r} _ {2}\right) + \frac {q _ {1} q _ {2}}{4 \pi \varepsilon_ {o} r _ {1 2}} \tag {2.28}
+\]
 
 Thus,
 
@@ -580,12 +583,14 @@ Potential energy of the system
 
 = the total work done in assembling the configuration
 
-$$= q_1 V(\mathbf{r}_1) + q_2 V(\mathbf{r}_2) + \frac{q_1 q_2}{4\pi\varepsilon_o r_{12}} \tag{2.29}$$
+\[
+= q _ {1} V \left(\mathbf {r} _ {1}\right) + q _ {2} V \left(\mathbf {r} _ {2}\right) + \frac {q _ {1} q _ {2}}{4 \pi \varepsilon_ {0} r _ {1 2}} \tag {2.29}
+\]
 
 # Example 2.5
 
-- (a) Determine the electrostatic potential energy of a system consisting of two charges 7 μC and -2 μC (and with no external field) placed at (-9 cm, 0, 0) and (9 cm, 0, 0) respectively.
-- (b) How much work is required to separate the two charges infinitely away from each other?
+(a) Determine the electrostatic potential energy of a system consisting of two charges  \( 7 \mu C \)  and  \( -2 \mu C \)  (and with no external field) placed at  \( (-9 \text{ cm}, 0, 0) \)  and  \( (9 \text{ cm}, 0, 0) \)  respectively.
+(b) How much work is required to separate the two charges infinitely away from each other?
 
 EXAMPLE 2.5
 
@@ -701,7 +706,7 @@ electric field normal to the surface exists; this means potential will be differ
 
 In a system of conductors of arbitrary size, shape and charge configuration, each conductor is characterised by a constant value of potential, but this constant may differ from one conductor to the other.
 
-## 5. Electric field at the surface of a charged conductor
+### 5. Electric field at the surface of a charged conductor
 
 $$\mathbf{E} = \frac{\sigma}{\varepsilon_0} \hat{\mathbf{n}} \tag{2.35}$$
 
@@ -719,7 +724,7 @@ $$E = \frac{|\sigma|}{\varepsilon_0} \tag{2.36}$$
 
 Including the fact that electric field is normal to the surface, we get the vector relation, Eq. (2.35), which is true for both signs of $\sigma$. For $\sigma > 0$, electric field is normal to the surface outward; for $\sigma < 0$, electric field is normal to the surface inward.
 
-## 6. Electrostatic shielding
+### 6. Electrostatic shielding
 
 Consider a conductor with a cavity, with no charges inside the cavity. A remarkable result is that the electric field inside the cavity is zero, whatever be the size and shape of the cavity and whatever be the charge on the conductor and the external fields in which it might be placed. We have proved a simple case of this result already: the electric field inside a charged spherical shell is zero. The proof of the result for the shell makes use of the spherical symmetry of the shell (see Chapter 1). But the vanishing of electric field in the (charge-free) cavity of a conductor is, as mentioned above, a very general result. A related result is that even if the conductor
 
@@ -747,7 +752,7 @@ FIGURE 2.19 Some important electrostatic properties of a conductor.
 
 EXAMPLE 2.7
 
-# Example 2.7
+### Example 2.7
 
 (a) A comb run through one's dry hair attracts small bits of paper. Why?
 What happens if the hair is wet or if it is a rainy day? (Remember, a paper does not conduct electricity.)
@@ -755,7 +760,7 @@ What happens if the hair is wet or if it is a rainy day? (Remember, a paper does
 (c) Vehicles carrying inflammable materials usually have metallic ropes touching the ground during motion. Why?
 (d) A bird perches on a bare high power line, and nothing happens to the bird. A man standing on the ground touches the same line and gets a fatal shock. Why?
 
-# Solution
+### Solution
 
 (a) This is because the comb gets charged by friction. The molecules in the paper gets polarised by the charged comb, resulting in a net force of attraction. If the hair is wet, or if it is rainy day, friction between hair and the comb reduces. The comb does not get charged and thus it will not attract small bits of paper.
 
@@ -1217,9 +1222,7 @@ Note that Ad is the volume of the region between the plates (where electric fiel
 
 Energy density of electric field,
 
-\[
-u = (1 / 2) \varepsilon_ {0} E ^ {2} \tag {2.73}
-\]
+$$u = (1/2) \varepsilon_0 E^2 \tag{2.73}$$
 
 Though we derived Eq. (2.73) for the case of a parallel plate capacitor, the result on energy density of an electric field is, in fact, very general and holds true for electric field due to any configuration of charges.
 
@@ -1233,23 +1236,17 @@ FIGURE 2.31
 
 (a) The charge on the capacitor is
 
-\[
-Q = C V = 9 0 0 \times 1 0 ^ {- 1 2} \mathrm{F} \times 1 0 0 \mathrm{V} = 9 \times 1 0 ^ {- 8} \mathrm{C}
-\]
+$$Q = CV = 900 \times 10^{-12} \text{ F} \times 100 \text{ V} = 9 \times 10^{-8} \text{ C}$$
 
 The energy stored by the capacitor is
 
-\[
-= (1 / 2) C V ^ {2} = (1 / 2) Q V
-\]
+$$= (1/2) CV^2 = (1/2) QV$$
 
-\[
-= (1 / 2) \times 9 \times 1 0 ^ {- 8} \mathrm{C} \times 1 0 0 \mathrm{V} = 4. 5 \times 1 0 ^ {- 6} \mathrm{J}
-\]
+$$= (1/2) \times 9 \times 10^{-8} \text{ C} \times 100 \text{ V} = 4.5 \times 10^{-6} \text{ J}$$
 
 (b) In the steady situation, the two capacitors have their positive plates at the same potential, and their negative plates at the same potential. Let the common potential difference be V'. The
 
-Examine 2.10
+EXAMPLE 2.10
 
 75
 

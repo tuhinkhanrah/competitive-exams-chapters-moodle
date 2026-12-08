@@ -18,7 +18,7 @@ After studying this Unit, you will be able to
 
 # Unit 9 Amines
 
-"The chief commercial use of amines is as intermediates in the synthesis of medicines and fibres".
+*“The chief commercial use of amines is as intermediates in the synthesis of medicines and fibres”.*
 
 Amines constitute an important class of organic compounds derived by replacing one or more hydrogen atoms of ammonia molecule by alkyl/aryl group(s). In nature, they occur among proteins, vitamins, alkaloids and hormones. Synthetic examples include polymers, dye stuffs and drugs. Two biologically active compounds, namely adrenaline and ephedrine, both containing secondary amino group, are used to increase blood pressure. Novocain, a synthetic amino compound, is used as an anaesthetic in dentistry. Benadryl, a well known antihistaminic drug also contains tertiary amino group. Quaternary ammonium salts are used as surfactants. Diazonium salts are intermediates in the preparation of a variety of aromatic compounds including dyes. In this Unit, you will learn about amines and diazonium salts.
 
@@ -28,9 +28,9 @@ Amines can be considered as derivatives of ammonia, obtained by replacement of o
 
 For example:
 
-$$\mathrm{CH}_{3}-\mathrm{NH}_{2}, \mathrm{C}_{6}\mathrm{H}_{5}-\mathrm{NH}_{2}, \mathrm{CH}_{3}-\mathrm{NH}-\mathrm{CH}_{3}, \mathrm{CH}_{3}-\mathrm{N} \begin{array}{c} \mathrm{CH}_{3} \\ \mathrm{CH}_{3} \end{array}$$
+$$\text{CH}_3\text{-NH}_2, \text{C}_6\text{H}_5\text{-NH}_2, \text{CH}_3\text{-NH-CH}_3, \text{CH}_3\text{-N} \begin{array}{c} \text{CH}_3 \\ \diagdown \\ \text{CH}_3 \end{array}$$
 
-Like ammonia, nitrogen atom of amines is trivalent and carries an unshared pair of electrons. Nitrogen orbitals in amines are therefore, $sp^{3}$ hybridised and the geometry of amines is pyramidal. Each of the three $sp^{3}$ hybridised orbitals of nitrogen overlap with orbitals of hydrogen or carbon depending upon the composition of the amines. The fourth orbital of nitrogen in all amines contains an unshared pair of electrons. Due to the presence of unshared pair of electrons, the angle C–N–E, (where E is
+Like ammonia, nitrogen atom of amines is trivalent and carries an unshared pair of electrons. Nitrogen orbitals in amines are therefore, $sp^3$ hybridised and the geometry of amines is pyramidal. Each of the three $sp^3$ hybridised orbitals of nitrogen overlap with orbitals of hydrogen or carbon depending upon the composition of the amines. The fourth orbital of nitrogen in all amines contains an unshared pair of electrons. Due to the presence of unshared pair of electrons, the angle C–N–E, (where E is
 
 Reprint 2026-27
 
@@ -147,7 +147,7 @@ Example Q.1
 
 ![img-10.jpeg](img-10.jpeg)
 
-## 3. Reduction of nitriles
+### 3. Reduction of nitriles
 
 Nitriles on reduction with lithium aluminium hydride $(\mathrm{LiAlH}_4)$ or catalytic hydrogenation produce primary amines. This reaction is used for ascent of amine series, i.e., for preparation of amines containing one carbon atom more than the starting amine.
 
@@ -155,7 +155,7 @@ $$
 \mathrm {R} - \mathrm {C} \equiv \mathrm {N} \quad \xrightarrow [ \mathrm {N a (H g) / C _ {2} H _ {5} O H} ]{\mathrm {H _ {2} / N i}} \mathrm {R} - \mathrm {C H _ {2}} - \mathrm {N H _ {2}}
 $$
 
-## 4. Reduction of amides
+### 4. Reduction of amides
 
 The amides on reduction with lithium aluminium hydride yield amines.
 
@@ -163,9 +163,7 @@ $$
 \mathrm {R} - \stackrel {\mathrm {O}} {\mathrm {C}} - \mathrm {N H} _ {2} \xrightarrow [ (\mathrm {i i}) \mathrm {H} _ {2} \mathrm {O} ]{(\mathrm {i}) \mathrm {L i A 1 H} _ {4}} \mathrm {R} - \mathrm {C H} _ {2} - \mathrm {N H} _ {2}
 $$
 
-263
-
-Amines
+263 Amines
 
 Reprint 2026-27
 
@@ -307,15 +305,15 @@ $$
 $$
 
 $$
-K = \frac{[\mathrm{R - NH_3}][\mathrm{OH}]}{[\mathrm{R - NH_2}][\mathrm{H_2O}]}
+K = \frac{\left[ \mathrm{R - NH_3^-} \right] \left[ \mathrm{OH} \right]}{\left[ \mathrm{R - NH_2} \right] \left[ \mathrm{H_2O} \right]}
 $$
 
 $$
-\text{or } K[\mathrm{H_2O}] = \frac{[\mathrm{R - NH_3}][\bar{OH}]}{[\mathrm{R - NH_2}]}
+\text{or } K[\mathrm{H_2O}] = \frac{\left[ \mathrm{R - NH_3^-} \right] \left[ \bar{\mathrm{OH}} \right]}{\left[ \mathrm{R - NH_2} \right]}
 $$
 
 $$
-K_b = \frac{[\mathrm{R - NH_3}][\bar{OH}]}{[\mathrm{R - NH_2}]}
+K_b = \frac{\left[ \mathrm{R - NH_3^-} \right] \left[ \bar{\mathrm{OH}} \right]}{\left[ \mathrm{R - NH_2} \right]}
 $$
 
 $$
@@ -457,7 +455,7 @@ Chemistry
 
 Reprint 2026-27
 
-## 4. Carbylamine reaction
+# 4. Carbylamine reaction
 
 Aliphatic and aromatic primary amines on heating with chloroform and ethanolic potassium hydroxide form isocyanides or carbylamines which are foul smelling substances. Secondary and tertiary amines do not show this reaction. This reaction is known as **carbylamine reaction** or **isocyanide test** and is used as a test for primary amines.
 
@@ -465,7 +463,7 @@ $$
 \mathrm{R}-\mathrm{NH}_{2} + \mathrm{CHCl}_{3} + 3\mathrm{KOH} \xrightarrow{\text{Heat}} \mathrm{R}-\mathrm{NC} + 3\mathrm{KCl} + 3\mathrm{H}_{2}\mathrm{O}
 $$
 
-## 5. Reaction with nitrous acid
+# 5. Reaction with nitrous acid
 
 Three classes of amines react differently with nitrous acid which is prepared *in situ* from a mineral acid and sodium nitrite.
 
@@ -487,7 +485,7 @@ Benzenediazonium chloride
 
 Secondary and tertiary amines react with nitrous acid in a different manner.
 
-## 6. Reaction with arylsulphonyl chloride
+# 6. Reaction with arylsulphonyl chloride
 
 Benzenesulphonyl chloride ($\mathrm{C}_{6}\mathrm{H}_{5}\mathrm{SO}_{2}\mathrm{Cl}$), which is also known as **Hinsberg’s reagent**, reacts with primary and secondary amines to form sulphonamides.
 
@@ -613,9 +611,9 @@ Diazonium group being a very good leaving group, is substituted by other groups 
 
 $$
 \begin{array}{c}
-\mathrm{Cu_2Cl_2/HCl} \rightarrow \mathrm{ArCl} + \mathrm{N_2} \\
-\mathrm{ArN_2X} \xrightarrow{\mathrm{Cu_2Br_2/HBr}} \mathrm{ArBr} + \mathrm{N_2} \\
-\mathrm{CuCN^-/KCN} \rightarrow \mathrm{ArCN} + \mathrm{N_2}
+\mathrm{Cu_2Cl_2/HCl} \longrightarrow \mathrm{ArCl} + \mathrm{N_2} \\
+\mathrm{ArN_2X} \longrightarrow \mathrm{Cu_2Br_2/HBr} \longrightarrow \mathrm{ArBr} + \mathrm{N_2} \\
+\mathrm{CuCN^-/KCN} \longrightarrow \mathrm{ArCN} + \mathrm{N_2}
 \end{array}
 $$
 
@@ -623,7 +621,7 @@ Alternatively, chlorine or bromine can also be introduced in the benzene ring by
 
 $$
 \mathrm{ArN_2X} \xrightarrow{\mathrm{Cu/HCl}} \mathrm{ArCl} + \mathrm{N_2} + \mathrm{CuX} \\
-\mathrm{Cu/HBr} \rightarrow \mathrm{ArBr} + \mathrm{N_2} + \mathrm{CuX}
+\mathrm{Cu/HBr} \longrightarrow \mathrm{ArBr} + \mathrm{N_2} + \mathrm{CuX}
 $$
 
 The yield in Sandmeyer reaction is found to be better than Gattermann reaction.

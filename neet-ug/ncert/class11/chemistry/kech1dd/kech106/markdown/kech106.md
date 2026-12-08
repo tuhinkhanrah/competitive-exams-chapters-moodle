@@ -53,9 +53,10 @@ The extent of a reaction in equilibrium varies with the experimental conditions 
 
 The characteristics of system at equilibrium are better understood if we examine some physical processes. The most familiar examples are phase transformation processes, e.g.,
 
-solid ⇌ liquid
-liquid ⇌ gas
-solid ⇌ gas
+|  solid | ⇌ | liquid  |
+| --- | --- | --- |
+|  liquid | ⇌ | gas  |
+|  solid | ⇌ | gas  |
 
 ### 6.1.1 Solid-Liquid Equilibrium
 
@@ -224,21 +225,21 @@ Fig. 6.4 Depiction of equilibrium for the reaction
 
 $$\mathrm{N}_{2}(\mathrm{g}) + 3\mathrm{H}_{2}(\mathrm{g}) \rightleftharpoons 2\mathrm{NH}_{3}(\mathrm{g})$$
 
-equilibrium is attained, these two mixtures (H₂, N₂, NH₃ and D₂, N₂, ND₃) are mixed together and left for a while. Later, when this mixture is analysed, it is found that the concentration of ammonia is just the same as before. However, when this mixture is analysed by a mass spectrometer, it is found that ammonia and all deuterium containing forms of ammonia (NH₃, NH₄D, NHD₂ and ND₃) and dihydrogen and its deuterated forms (H₂, HD and D₃) are present. Thus one can conclude that scrambling of H and D atoms in the molecules must result from a continuation of the forward and reverse reactions in the mixture. If the reaction had simply stopped when they reached equilibrium, then there would have been no mixing of isotopes in this way.
+equilibrium is attained, these two mixtures ($\mathrm{H}_{2}$, $\mathrm{N}_{2}$, $\mathrm{NH}_{3}$ and $\mathrm{D}_{2}$, $\mathrm{N}_{2}$, $\mathrm{ND}_{3}$) are mixed together and left for a while. Later, when this mixture is analysed, it is found that the concentration of ammonia is just the same as before. However, when this mixture is analysed by a mass spectrometer, it is found that ammonia and all deuterium containing forms of ammonia ($\mathrm{NH}_{3}$, $\mathrm{NH}_{2}\mathrm{D}$, $\mathrm{NHD}_{2}$ and $\mathrm{ND}_{3}$) and dihydrogen and its deuterated forms ($\mathrm{H}_{2}$, $\mathrm{HD}$ and $\mathrm{D}_{3}$) are present. Thus one can conclude that scrambling of H and D atoms in the molecules must result from a continuation of the forward and reverse reactions in the mixture. If the reaction had simply stopped when they reached equilibrium, then there would have been no mixing of isotopes in this way.
 
-Use of isotope (deuterium) in the formation of ammonia clearly indicates that chemical reactions reach a state of dynamic equilibrium in which the rates of forward and reverse reactions are equal and there is no net change in composition.
+Use of isotope (deuterium) in the formation of ammonia clearly indicates that **chemical reactions reach a state of dynamic equilibrium in which the rates of forward and reverse reactions are equal and there is no net change in composition.**
 
-Equilibrium can be attained from both sides, whether we start reaction by taking, H₂(g) and N₂(g) and get NH₃(g) or by taking NH₃(g) and decomposing it into N₂(g) and H₂(g).
+Equilibrium can be attained from both sides, whether we start reaction by taking, $\mathrm{H}_{2}(\mathrm{g})$ and $\mathrm{N}_{2}(\mathrm{g})$ and get $\mathrm{NH}_{3}(\mathrm{g})$ or by taking $\mathrm{NH}_{3}(\mathrm{g})$ and decomposing it into $\mathrm{N}_{2}(\mathrm{g})$ and $\mathrm{H}_{2}(\mathrm{g})$.
 
 $$\mathrm{N}_{2}(\mathrm{g}) + 3\mathrm{H}_{2}(\mathrm{g}) \rightleftharpoons 2\mathrm{NH}_{3}(\mathrm{g})$$
 
 $$2\mathrm{NH}_{3}(\mathrm{g}) \rightleftharpoons \mathrm{N}_{2}(\mathrm{g}) + 3\mathrm{H}_{2}(\mathrm{g})$$
 
-Similarly let us consider the reaction, H₂(g) + I₂(g) ⇌ 2HI(g). If we start with equal initial concentration of H₂ and I₂, the reaction proceeds in the forward direction and the concentration of H₂ and I₂ decreases while that of HI increases, until all of these become constant at equilibrium (Fig. 6.5). We can also start with HI alone and make the reaction to proceed in the reverse direction; the concentration of HI will decrease and concentration of H₂ and I₂ will increase until they all become constant when equilibrium is reached (Fig. 6.5). If total number of H and I atoms are same in a given volume, the same equilibrium mixture is obtained whether we start it from pure reactants or pure product.
+Similarly let us consider the reaction, $\mathrm{H}_{2}(\mathrm{g}) + \mathrm{I}_{2}(\mathrm{g}) \rightleftharpoons 2\mathrm{HI}(\mathrm{g})$. If we start with equal initial concentration of $\mathrm{H}_{2}$ and $\mathrm{I}_{2}$, the reaction proceeds in the forward direction and the concentration of $\mathrm{H}_{2}$ and $\mathrm{I}_{2}$ decreases while that of HI increases, until all of these become constant at equilibrium (Fig. 6.5). We can also start with HI alone and make the reaction to proceed in the reverse direction; the concentration of HI will decrease and concentration of $\mathrm{H}_{2}$ and $\mathrm{I}_{2}$ will increase until they all become constant when equilibrium is reached (Fig. 6.5). If total number of H and I atoms are same in a given volume, the same equilibrium mixture is obtained whether we start it from pure reactants or pure product.
 
 ![img-5.jpeg](img-5.jpeg)
 
-Fig. 6.5 Chemical equilibrium in the reaction H₂(g) + I₂(g) ⇌ 2HI(g) can be attained from either direction
+Fig. 6.5 Chemical equilibrium in the reaction $\mathrm{H}_{2}(\mathrm{g}) + \mathrm{I}_{2}(\mathrm{g}) \rightleftharpoons 2\mathrm{HI}(\mathrm{g})$ can be attained from either direction
 
 ### 6.3 LAW OF CHEMICAL EQUILIBRIUM AND EQUILIBRIUM CONSTANT
 
@@ -337,9 +338,7 @@ $$K_{c} = [\mathrm{C}]^{\mathrm{a}}[\mathrm{D}]^{\mathrm{d}} / [\mathrm{A}]^{\ma
 
 where [A], [B], [C] and [D] are the equilibrium concentrations of the reactants and products.
 
-Equilibrium constant for the reaction,
-
-4NH₃(g) + 5O₂(g) ⇌ 4NO(g) + 6H₂O(g) is written as
+Equilibrium constant for the reaction, 4NH₃(g) + 5O₂(g) ⇌ 4NO(g) + 6H₂O(g) is written as
 
 $$K_{c} = [\mathrm{NO}]^{4}[\mathrm{H}_{2}\mathrm{O}]^{6} / [\mathrm{NH}_{3}]^{4} [\mathrm{O}_{2}]^{5}$$
 
@@ -363,7 +362,7 @@ $$\frac{1}{2} \mathrm{H}_{2}(\mathrm{g}) + \frac{1}{2} \mathrm{I}_{2}(\mathrm{g}
 
 the equilibrium constant for the above reaction is given by
 
-$$\begin{array}{l} K_{c}^{\prime\prime} = [\mathrm{HI}] / [\mathrm{H}_{2}]^{1/2}[\mathrm{I}_{2}]^{1/2} = \{[\mathrm{HI}]^{2} / [\mathrm{H}_{2}][\mathrm{I}_{2}]\}^{1/2} \\ \quad = \mathrm{x}^{1/2} = K_{c}^{1/2} \tag{6.10} \end{array}$$
+$$\begin{array}{l} K_{c}^{\prime\prime} = [\mathrm{HI}] / [\mathrm{H}_{2}]^{1/2}[\mathrm{I}_{2}]^{1/2} = \{[\mathrm{HI}]^{2} / [\mathrm{H}_{2}][\mathrm{I}_{2}]\}^{1/2} \\ = \mathrm{x}^{1/2} = K_{c}^{1/2} \tag{6.10} \end{array}$$
 
 On multiplying the equation (6.5) by n, we get
 
@@ -401,7 +400,7 @@ The equilibrium constant for the reaction,  \( N_{2}(g) + 3H_{2}(g) \rightleftha
 
 # Problem 6.2
 
-At equilibrium, the concentrations of  \( N_{2}=3.0 \times 10^{-3}M \) ,  \( O_{2}=4.2 \times 10^{-3}M \)  and  \( NO=2.8 \times 10^{-3}M \)  in a sealed vessel at 800K. What will be  \( K_{c} \)  for the reaction
+At equilibrium, the concentrations of  \( N_{2}=3.0\times10^{-3}M \) ,  \( O_{2}=4.2\times10^{-3}M \)  and  \( NO=2.8\times10^{-3}M \)  in a sealed vessel at 800K. What will be  \( K_{c} \)  for the reaction
 
 \[
 \mathrm{N} _ {2} (\mathrm{g}) + \mathrm{O} _ {2} (\mathrm{g}) \rightleftharpoons 2 \mathrm{NO} (\mathrm{g})
@@ -495,11 +494,11 @@ $$\mathrm{aA} + \mathrm{bB} \rightleftharpoons \mathrm{cC} + \mathrm{dD}$$
 
 $$\begin{array}{l} K_{p} = \frac{(p_{\mathrm{C}}^{c})(p_{\mathrm{D}}^{d})}{(p_{\mathrm{A}}^{a})(p_{\mathrm{B}}^{b})} = \frac{[\mathrm{C}]^{c}[\mathrm{D}]^{d}(\mathrm{RT})^{(c+d)}}{[\mathrm{A}]^{a}[\mathrm{B}]^{b}(\mathrm{RT})^{(a+b)}} \\ = \frac{[\mathrm{C}]^{c}[\mathrm{D}]^{d}}{[\mathrm{A}]^{a}[\mathrm{B}]^{b}}(\mathrm{RT})^{(c+d)-(a+b)} \\ = \frac{[\mathrm{C}]^{c}[\mathrm{D}]^{d}}{[\mathrm{A}]^{a}[\mathrm{B}]^{b}}(\mathrm{RT})^{\Delta n} = K_{c}(\mathrm{RT})^{\Delta n} \tag{6.15} \end{array}$$
 
-where Δn = (number of moles of gaseous products) – (number of moles of gaseous reactants) in the balanced chemical equation. It is necessary that while calculating the value of Kp, pressure should be expressed in bar because standard state for pressure is 1 bar. We know from Unit 1 that:
+where $$\Delta n$$ = (number of moles of gaseous products) - (number of moles of gaseous reactants) in the balanced chemical equation. It is necessary that while calculating the value of $$K_{p}$$, pressure should be expressed in bar because standard state for pressure is 1 bar. We know from Unit 1 that:
 
 1pascal, Pa=1Nm⁻², and 1bar = 10⁵ Pa
 
-Kp values for a few selected reactions at different temperatures are given in Table 6.5
+$$K_{p}$$ values for a few selected reactions at different temperatures are given in Table 6.5
 
 Table 6.5 Equilibrium Constants, Kp for a Few Selected Reactions
 
@@ -517,7 +516,7 @@ Table 6.5 Equilibrium Constants, Kp for a Few Selected Reactions
 
 ### Problem 6.3
 
-PCl₅, PCl₃ and Cl₂ are at equilibrium at 500 K and having concentration 1.59M PCl₃, 1.59M Cl₂ and 1.41 M PCl₅.
+PCl$_{5}$, PCl$_{3}$ and Cl$_{2}$ are at equilibrium at 500 K and having concentration 1.59M PCl$_{3}$, 1.59M Cl$_{2}$ and 1.41 M PCl$_{5}$.
 
 Reprint 2026-27
 
@@ -575,7 +574,7 @@ $$a = 3.24, b = -0.848, c = 0.0424$$
 
 (for quadratic equation $ax^2 + bx + c = 0$,
 
-$$x = \frac{(-b \pm \sqrt{b^2 - 4ac})}{2a}$$
+$$x = \frac{\left(-b \pm \sqrt{b^2 - 4ac}\right)}{2a}$$
 
 $$x = 0.848 \pm \sqrt{(0.848)^2 - 4(3.24)(0.0424)} / (3.24 \times 2)$$
 
@@ -836,7 +835,7 @@ Fig. 6.7 Predicting the direction of the reaction
 - If \( Q_{c} > K_{c} \), net reaction goes from right to left.
 - If \( Q_{c} = K_{c} \), no net reaction occurs.
 
-### Problem 6.7
+## Problem 6.7
 
 The value of $K_{c}$ for the reaction $2\mathrm{A} \rightleftharpoons \mathrm{B} + \mathrm{C}$ is $2 \times 10^{-3}$. At a given time, the composition of reaction mixture is $[\mathrm{A}] = [\mathrm{B}] = [\mathrm{C}] = 3 \times 10^{-4}\mathrm{M}$. In which direction the reaction will proceed?
 
@@ -989,11 +988,11 @@ K _ {c} = \left[ \mathrm{PCl} _ {3} \right] \left[ \mathrm{Cl} _ {2} \right] / \
 \]
 
 \[
-\left[ \mathrm{PCl} _ {3} \right] = 3. 0 - x = 3 - 1. 5 9 = 1. 4 1 \mathrm{M}
+[ \mathrm{PCl} _ {5} ] = 3. 0 - x = 3 - 1. 5 9 = 1. 4 1 \mathrm{M}
 \]
 
 \[
-\left[ \mathrm{PCl} _ {3} \right] = \left[ \mathrm{Cl} _ {2} \right] = x = 1. 5 9 \mathrm{M}
+[ \mathrm{PCl} _ {3} ] = [ \mathrm{Cl} _ {2} ] = x = 1. 5 9 \mathrm{M}
 \]
 
 ### 6.7 RELATIONSHIP BETWEEN EQUILIBRIUM CONSTANT K, REACTION QUOTIENT Q AND GIBBS ENERGY G
@@ -1196,7 +1195,7 @@ is an exothermic process. According to Le Chatelier's principle, raising the tem
 
 ### Effect of Temperature – An experiment
 
-Effect of temperature on equilibrium can be demonstrated by taking $\mathrm{NO}_3$ gas (brown in colour) which dimerises into $\mathrm{N}_2\mathrm{O}_4$ gas (colourless).
+Effect of temperature on equilibrium can be demonstrated by taking $\mathrm{NO}_2$ gas (brown in colour) which dimerises into $\mathrm{N}_2\mathrm{O}_4$ gas (colourless).
 
 $$
 2 \mathrm {N O} _ {2} (\mathrm {g}) \rightleftharpoons \mathrm {N} _ {2} \mathrm {O} _ {4} (\mathrm {g}); \Delta H = - 5 7. 2 \mathrm {k J} \mathrm {m o l} ^ {- 1}
@@ -1396,7 +1395,7 @@ G.N. Lewis in 1923 defined an acid as a species which accepts electron pair and 
 \mathrm{BF} _ {3} +: \mathrm{NH} _ {3} \rightarrow \mathrm{BF} _ {3}: \mathrm{NH} _ {3}
 \]
 
-Electron deficient species like  \( AlCl_{3} \) ,  \( Co^{3+} \) ,  \( Mg^{2+} \) , etc. can act as Lewis acids while species like  \( H_{2}O \) ,  \( NH_{3} \) ,  \( OH^{-} \) etc. which can donate a pair of electrons, can act as Lewis bases.
+Electron deficient species like  \( AlCl_{3} \) ,  \( Co^{3+} \) ,  \( Mg^{2+} \) , etc. can act as Lewis acids while species like  \( H_{2}O \) ,  \( NH_{3} \) ,  \( OH^{-} \)  etc. which can donate a pair of electrons, can act as Lewis bases.
 
 #### Problem 6.15
 
@@ -1431,66 +1430,66 @@ EQUILIBRIUM
 
 and weaker base because **the stronger acid donates a proton to the stronger base**.
 
-It follows that as a strong acid dissociates completely in water, the resulting base formed would be very weak i.e., **strong acids have very weak conjugate bases**. Strong acids like perchloric acid ($\mathrm{HClO_4}$), hydrochloric acid (HCl), hydrobromic acid (HBr), hydroiodic acid (HI), nitric acid ($\mathrm{HNO_3}$) and sulphuric acid ($\mathrm{H_2SO_4}$) will give conjugate base ions $\mathrm{ClO_4^-}$, Cl, $\mathrm{Br^-}$, $\mathrm{I^-}$, $\mathrm{NO_3^-}$ and $\mathrm{HSO_4^-}$, which are much weaker bases than $\mathrm{H_2O}$. Similarly a very strong base would give a very weak conjugate acid. On the other hand, a weak acid say HA is only partially dissociated in aqueous medium and thus, the solution mainly contains undissociated HA molecules. Typical weak acids are nitrous acid ($\mathrm{HNO_2}$), hydrofluoric acid (HF) and acetic acid ($\mathrm{CH_3COOH}$). It should be noted that the *weak acids have very strong conjugate bases*. For example, $\mathrm{NH_2^-}$, $\mathrm{O^{2-}}$ and $\mathrm{H^+}$ are very good proton acceptors and thus, much stronger bases than $\mathrm{H_2O}$.
+It follows that as a strong acid dissociates completely in water, the resulting base formed would be very weak i.e., **strong acids have very weak conjugate bases**. Strong acids like perchloric acid ($\mathrm{HClO}_4$), hydrochloric acid (HCl), hydrobromic acid (HBr), hydroiodic acid (HI), nitric acid ($\mathrm{HNO}_3$) and sulphuric acid ($\mathrm{H}_2\mathrm{SO}_4$) will give conjugate base ions $\mathrm{ClO}_4^-$, Cl, $\mathrm{Br}^-$, $\mathrm{I}^-$, $\mathrm{NO}_3^-$ and $\mathrm{HSO}_4^-$, which are much weaker bases than $\mathrm{H}_2\mathrm{O}$. Similarly a very strong base would give a very weak conjugate acid. On the other hand, a weak acid say HA is only partially dissociated in aqueous medium and thus, the solution mainly contains undissociated HA molecules. Typical weak acids are nitrous acid ($\mathrm{HNO}_3$), hydrofluoric acid (HF) and acetic acid ($\mathrm{CH}_3\mathrm{COOH}$). It should be noted that the *weak acids have very strong conjugate bases*. For example, $\mathrm{NH}_2^-$, $\mathrm{O}^{2-}$ and $\mathrm{H}^+$ are very good proton acceptors and thus, much stronger bases than $\mathrm{H}_2\mathrm{O}$.
 
-Certain water soluble organic compounds like phenolphthalein and bromothymol blue behave as weak acids and exhibit different colours in their acid (HIn) and conjugate base ($\mathrm{In^-}$) forms.
+Certain water soluble organic compounds like phenolphthalein and bromothymol blue behave as weak acids and exhibit different colours in their acid (HIn) and conjugate base ($\mathrm{In}^-$) forms.
 
 $$
-\begin{array}{l}
-\mathrm{HIn(aq)} + \mathrm{H_2O(l)} \rightleftharpoons \mathrm{H_3O^+(aq)} + \mathrm{In^-(aq)} \\
-\text{acid} \quad \quad \quad \quad \text{conjugate conjugate} \\
-\text{indicator} \quad \quad \quad \quad \text{acid} \quad \quad \quad \text{base} \\
-\text{colour A} \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \text{colour B}
+\begin{array}{c}
+\mathrm{HIn(aq)} + \mathrm{H}_2\mathrm{O(l)} \rightleftharpoons \mathrm{H}_3\mathrm{O}^+(\mathrm{aq}) + \mathrm{In}^-(\mathrm{aq}) \\
+\text{acid} \hspace{2cm} \text{conjugate conjugate} \\
+\text{indicator} \hspace{2cm} \text{acid} \hspace{2cm} \text{base} \\
+\text{colour A} \hspace{2cm} \text{colour B}
 \end{array}
 $$
 
-Such compounds are useful as indicators in acid-base titrations, and finding out $\mathrm{H^+}$ ion concentration.
+Such compounds are useful as indicators in acid-base titrations, and finding out $\mathrm{H}^+$ ion concentration.
 
 ### 6.11.1 The Ionization Constant of Water and its Ionic Product
 
-Some substances like water are unique in their ability of acting both as an acid and a base. We have seen this in case of water in section 6.10.2. In presence of an acid, HA it accepts a proton and acts as the base while in the presence of a base, $\mathrm{B^-}$ it acts as an acid by donating a proton. In pure water, one $\mathrm{H_2O}$ molecule donates proton and acts as an acid and another water molecules accepts a proton and acts as a base at the same time. The following equilibrium exists:
+Some substances like water are unique in their ability of acting both as an acid and a base. We have seen this in case of water in section 6.10.2. In presence of an acid, HA it accepts a proton and acts as the base while in the presence of a base, $\mathrm{B}^-$ it acts as an acid by donating a proton. In pure water, one $\mathrm{H}_2\mathrm{O}$ molecule donates proton and acts as an acid and another water molecules accepts a proton and acts as a base at the same time. The following equilibrium exists:
 
 $$
-\begin{array}{l}
-\mathrm{H_2O(l)} + \mathrm{H_2O(l)} \rightleftharpoons \mathrm{H_3O^+(aq)} + \mathrm{OH^-(aq)} \\
-\text{acid} \quad \text{base} \quad \text{conjugate} \quad \text{conjugate} \\
-\text{acid} \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \text{base}
+\begin{array}{c}
+\mathrm{H}_2\mathrm{O(l)} + \mathrm{H}_2\mathrm{O(l)} \rightleftharpoons \mathrm{H}_3\mathrm{O}^+(\mathrm{aq}) + \mathrm{OH}^-(\mathrm{aq}) \\
+\text{acid} \hspace{2cm} \text{base} \hspace{2cm} \text{conjugate} \hspace{2cm} \text{conjugate} \\
+\hspace{2cm} \text{acid} \hspace{2cm} \text{base}
 \end{array}
 $$
 
 The dissociation constant is represented by,
 
 $$
-K = [\mathrm{H_3O^+}][\mathrm{OH^-}] / [\mathrm{H_2O}] \tag{6.26}
+K = [\mathrm{H}_3\mathrm{O}^+][\mathrm{OH}^-] / [\mathrm{H}_2\mathrm{O}] \tag{6.26}
 $$
 
-The concentration of water is omitted from the denominator as water is a pure liquid and its concentration remains constant. $[\mathrm{H_2O}]$ is incorporated within the equilibrium constant to give a new constant, $K_w$, which is called the **ionic product of water**.
+The concentration of water is omitted from the denominator as water is a pure liquid and its concentration remains constant. $[\mathrm{H}_2\mathrm{O}]$ is incorporated within the equilibrium constant to give a new constant, $K_w$, which is called the **ionic product of water**.
 
 $$
-K_w = [\mathrm{H^+}][\mathrm{OH^-}] \tag{6.27}
+K_w = [\mathrm{H}^+][\mathrm{OH}^-] \tag{6.27}
 $$
 
-The concentration of $\mathrm{H^+}$ has been found out experimentally as $1.0 \times 10^{-7}$ M at 298 K. And, as dissociation of water produces equal number of $\mathrm{H^+}$ and $\mathrm{OH^-}$ ions, the concentration of hydroxyl ions, $[\mathrm{OH^-}] = [\mathrm{H^+}] = 1.0 \times 10^{-7}$ M. Thus, the value of $K_w$ at 298K,
+The concentration of $\mathrm{H}^+$ has been found out experimentally as $1.0 \times 10^{-7}$ M at 298 K. And, as dissociation of water produces equal number of $\mathrm{H}^+$ and $\mathrm{OH}^-$ ions, the concentration of hydroxyl ions, $[\mathrm{OH}^-] = [\mathrm{H}^+] = 1.0 \times 10^{-7}$ M. Thus, the value of $K_w$ at 298K,
 
 $$
-K_w = [\mathrm{H_3O^+}][\mathrm{OH^-}] = (1 \times 10^{-7})^2 = 1 \times 10^{-14} \text{ M}^2 \tag{6.28}
+K_w = [\mathrm{H}_3\mathrm{O}^+][\mathrm{OH}^-] = (1 \times 10^{-7})^2 = 1 \times 10^{-14} \text{ M}^2 \tag{6.28}
 $$
 
 The value of $K_w$ is temperature dependent as it is an equilibrium constant.
 
-The density of pure water is 1000 g / L and its molar mass is 18.0 g /mol. From this the molarity of pure water can be given as, $[\mathrm{H_2O}] = (1000 \text{ g / L})(1 \text{ mol} / 18.0 \text{ g}) = 55.55 \text{ M}$. Therefore, the ratio of dissociated water to that of undissociated water can be given as: $10^{-7} / (55.55) = 1.8 \times 10^{-9}$ or $\sim 2$ in $10^{-9}$ (thus, equilibrium lies mainly towards undissociated water)
+The density of pure water is 1000 g / L and its molar mass is 18.0 g /mol. From this the molarity of pure water can be given as, $[\mathrm{H}_2\mathrm{O}] = (1000 \text{ g / L})(1 \text{ mol} / 18.0 \text{ g}) = 55.55 \text{ M}$. Therefore, the ratio of dissociated water to that of undissociated water can be given as: $10^{-7} / (55.55) = 1.8 \times 10^{-9}$ or $\sim 2$ in $10^{-9}$ (thus, equilibrium lies mainly towards undissociated water)
 
-We can distinguish acidic, neutral and basic aqueous solutions by the relative values of the $\mathrm{H_3O^+}$ and $\mathrm{OH^-}$ concentrations:
+We can distinguish acidic, neutral and basic aqueous solutions by the relative values of the $\mathrm{H}_3\mathrm{O}^+$ and $\mathrm{OH}^-$ concentrations:
 
-Acidic: $[\mathrm{H_3O^+}] > [\mathrm{OH^-}]$
+Acidic: $[\mathrm{H}_3\mathrm{O}^+] > [\mathrm{OH}^-]$
 
-Neutral: $[\mathrm{H_3O^+}] = [\mathrm{OH^-}]$
+Neutral: $[\mathrm{H}_3\mathrm{O}^+] = [\mathrm{OH}^-]$
 
-Basic : $[\mathrm{H_3O^+}] < [\mathrm{OH^-}]$
+Basic : $[\mathrm{H}_3\mathrm{O}^+] < [\mathrm{OH}^-]$
 
 ### 6.11.2 The pH Scale
 
-Hydronium ion concentration in molarity is more conveniently expressed on a logarithmic scale known as the **pH scale**. The pH of a solution is defined as the negative logarithm to base 10 of the activity ($a_{\mathrm{H^+}}$) of hydrogen
+Hydronium ion concentration in molarity is more conveniently expressed on a logarithmic scale known as the **pH scale**. The pH of a solution is defined as the negative logarithm to base 10 of the activity ($a_{\mathrm{H}^+}$) of hydrogen
 
 Reprint 2026-27
 
@@ -1644,7 +1643,7 @@ Change (M)
 Equilibrium concentration (M)
 
 \[
-\mathrm{c-c} \alpha \quad \mathrm{c} \alpha \quad \mathrm{c} \alpha
+\mathrm{c} - \mathrm{c} \alpha \quad \mathrm{c} \alpha \quad \mathrm{c} \alpha
 \]
 
 Here, c = initial concentration of the undissociated acid, HX at time, t = 0.  \( \alpha \)  = extent up to which HX is ionized into ions. Using these notations, we can derive the
@@ -1827,7 +1826,7 @@ $$[\mathrm{H}^+] = [\mathrm{A}^-] = 3.16 \times 10^{-5}$$
 
 Thus, $K_a = [\mathrm{H}^+][\mathrm{A}^-] / [\mathrm{HA}]$
 
-$$[\mathrm{HA}]_{\text{eqlbm}} = 0.1 - (3.16 \times 10^{-5}) \simeq 0.1$$
+$$[\mathrm{HA}]_{\text{eqbm}} = 0.1 - (3.16 \times 10^{-5}) \simeq 0.1$$
 
 $$K_a = (3.16 \times 10^{-5})^2 / 0.1 = 1.0 \times 10^{-8}$$
 
@@ -1860,7 +1859,7 @@ equilibrium concentration (M)
 
 $$0.08 - x \quad x \quad x$$
 
-$$\begin{array}{l} K_a = \{[\mathrm{H_2O^+}][\mathrm{ClO^-}] / [\mathrm{HOCl}]\} \\ = x^2 / (0.08 - x) \end{array}$$
+$$K_a = \{[\mathrm{H_2O^+}][\mathrm{ClO^-}] / [\mathrm{HOCl}]\} = x^2 / (0.08 - x)$$
 
 As $x \ll 0.08$, therefore $0.08 - x \simeq 0.08$
 
@@ -2140,7 +2139,7 @@ CHEMISTRY
 
 $$K_{a_2} = \{[H^+][X^{2-}]\} / [HX^-]$$
 
-Here, $K_{a_2}$ and $K_{a_3}$ are called the first and second ionization constants respectively of the acid H$_2$ X. Similarly, for tribasic acids like H$_3$PO$_4$ we have three ionization constants. The values of the ionization constants for some common polyprotic acids are given in Table 6.8.
+Here, $K_{a_2}$ and $K_{a_3}$ are called the first and second ionization constants respectively of the acid $H_2X$. Similarly, for tribasic acids like $H_3PO_4$ we have three ionization constants. The values of the ionization constants for some common polyprotic acids are given in Table 6.8.
 
 Table 6.8 The Ionization Constants of Some Common Polyprotic Acids (298K)
 
@@ -2154,23 +2153,23 @@ Table 6.8 The Ionization Constants of Some Common Polyprotic Acids (298K)
 |  Citric Acid | $7.4 \times 10^{-4}$ | $1.7 \times 10^{-5}$ | $4.0 \times 10^{-7}$  |
 |  Phosphoric Acid | $7.5 \times 10^{-3}$ | $6.2 \times 10^{-8}$ | $4.2 \times 10^{-12}$  |
 
-It can be seen that higher order ionization constants ($K_{a_2}$, $K_{a_3}$) are smaller than the lower order ionization constant ($K_{a_4}$) of a polyprotic acid. The reason for this is that it is more difficult to remove a positively charged proton from a negative ion due to electrostatic forces. This can be seen in the case of removing a proton from the uncharged H$_2$CO$_3$ as compared from a negatively charged HCO$_3^-$. Similarly, it is more difficult to remove a proton from a doubly charged HPO$_4^{2-}$ anion as compared to H$_2$PO$_4^-$.
+It can be seen that higher order ionization constants ($K_{a_2}$, $K_{a_3}$) are smaller than the lower order ionization constant ($K_{a_4}$) of a polyprotic acid. The reason for this is that it is more difficult to remove a positively charged proton from a negative ion due to electrostatic forces. This can be seen in the case of removing a proton from the uncharged $H_2CO_3$ as compared from a negatively charged $HCO_3^-$. Similarly, it is more difficult to remove a proton from a doubly charged $HPO_4^{2-}$ anion as compared to $H_3PO_4^-$.
 
-Polyprotic acid solutions contain a mixture of acids like H$_2$A, HA$^-$ and A$^{2-}$ in case of a diprotic acid. H$_2$A being a strong acid, the primary reaction involves the dissociation of H$_2$A, and H$_3$O$^+$ in the solution comes mainly from the first dissociation step.
+Polyprotic acid solutions contain a mixture of acids like $H_2A$, $HA^-$ and $A^{2-}$ in case of a diprotic acid. $H_2A$ being a strong acid, the primary reaction involves the dissociation of $H_2A$, and $H_3O^+$ in the solution comes mainly from the first dissociation step.
 
 ### 6.11.7 Factors Affecting Acid Strength
 
-Having discussed quantitatively the strengths of acids and bases, we come to a stage where we can calculate the pH of a given acid solution. But, the curiosity rises about why should some acids be stronger than others? What factors are responsible for making them stronger? The answer lies in its being a complex phenomenon. But, broadly speaking we can say that the extent of dissociation of an acid depends on the **strength** and **polarity** of the H-A bond.
+Having discussed quantitatively the strengths of acids and bases, we come to a stage where we can calculate the pH of a given acid solution. But, the curiosity rises about why should some acids be stronger than others? What factors are responsible for making them stronger? The answer lies in its being a complex phenomenon. But, broadly speaking we can say that the extent of dissociation of an acid depends on the strength and polarity of the H-A bond.
 
 In general, when strength of H-A bond decreases, that is, the energy required to break the bond decreases, HA becomes a stronger acid. Also, when the H-A bond becomes more polar i.e., the electronegativity difference between the atoms H and A increases and there is marked charge separation, cleavage of the bond becomes easier thereby increasing the acidity.
 
-But it should be noted that while comparing elements in the same *group* of the periodic table, H-A bond strength is a more important factor in determining acidity than its polar nature. As the size of A increases down the group, H-A bond strength decreases and so the acid strength increases. For example,
+But it should be noted that while comparing elements in the same group of the periodic table, H-A bond strength is a more important factor in determining acidity than its polar nature. As the size of A increases down the group, H-A bond strength decreases and so the acid strength increases. For example,
 
 ![img-19.jpeg](img-19.jpeg)
 
-Similarly, H$_2$S is stronger acid than H$_2$O.
+Similarly, $H_2S$ is stronger acid than $H_2O$.
 
-But, when we discuss elements in the same *row* of the periodic table, H-A bond polarity becomes the deciding factor for determining the acid strength. As the electronegativity of A increases, the strength of the acid also increases. For example,
+But, when we discuss elements in the same row of the periodic table, H-A bond polarity becomes the deciding factor for determining the acid strength. As the electronegativity of A increases, the strength of the acid also increases. For example,
 
 ![img-20.jpeg](img-20.jpeg)
 
@@ -2178,13 +2177,13 @@ But, when we discuss elements in the same *row* of the periodic table, H-A bond 
 
 Consider an example of acetic acid dissociation equilibrium represented as:
 
-$$\text{CH}_3\text{COOH(aq)} \rightleftharpoons \text{H}^+\text{(aq)} + \text{CH}_3\text{COO}^-\text{(aq)}$$
+$$CH_3COOH(aq) \rightleftharpoons H^+(aq) + CH_3COO^-(aq)$$
 
-$$\text{or } \text{HAc(aq)} \rightleftharpoons \text{H}^+\text{(aq)} + \text{Ac}^-\text{(aq)}$$
+$$\text{or } HAc(aq) \rightleftharpoons H^+(aq) + Ac^-(aq)$$
 
-$$K_a = [\text{H}^+][\text{Ac}^-] / [\text{HAc}]$$
+$$K_a = [H^+][Ac^-] / [HAc]$$
 
-Addition of acetate ions to an acetic acid solution results in decreasing the concentration of hydrogen ions, [H$^+$]. Also, if H$^+$ ions are added from an external source then the equilibrium moves in the direction of undissociated acetic acid i.e., in a direction of reducing the concentration of hydrogen ions, [H$^+$]. This phenomenon is an example
+Addition of acetate ions to an acetic acid solution results in decreasing the concentration of hydrogen ions, $[H^+]$. Also, if $H^+$ ions are added from an external source then the equilibrium moves in the direction of undissociated acetic acid i.e., in a direction of reducing the concentration of hydrogen ions, $[H^+]$. This phenomenon is an example
 
 Reprint 2026-27
 
@@ -2362,15 +2361,15 @@ EQUILIBRIUM
 
 203
 
-solutions of known pH can be prepared from the knowledge of pKa of the acid or pKb of base and by controlling the ratio of the salt and acid or salt and base. A mixture of acetic acid and sodium acetate acts as buffer solution around pH 4.75 and a mixture of ammonium chloride and ammonium hydroxide acts as a buffer around pH 9.25. You will learn more about buffer solutions in higher classes.
+solutions of known pH can be prepared from the knowledge of pKₐ of the acid or pKₑ of base and by controlling the ratio of the salt and acid or salt and base. A mixture of acetic acid and sodium acetate acts as buffer solution around pH 4.75 and a mixture of ammonium chloride and ammonium hydroxide acts as a buffer around pH 9.25. You will learn more about buffer solutions in higher classes.
 
 ### 6.12.1 Designing Buffer Solution
 
-Knowledge of pKa, pKb and equilibrium constant help us to prepare the buffer solution of known pH. Let us see how we can do this.
+Knowledge of pKₐ, pKₑ and equilibrium constant help us to prepare the buffer solution of known pH. Let us see how we can do this.
 
 ### Preparation of Acidic Buffer
 
-To prepare a buffer of acidic pH we use weak acid and its salt formed with strong base. We develop the equation relating the pH, the equilibrium constant, Ka of weak acid and ratio of concentration of weak acid and its conjugate base. For the general case where the weak acid HA ionises in water,
+To prepare a buffer of acidic pH we use weak acid and its salt formed with strong base. We develop the equation relating the pH, the equilibrium constant, Kₐ of weak acid and ratio of concentration of weak acid and its conjugate base. For the general case where the weak acid HA ionises in water,
 
 $$\mathrm{HA} + \mathrm{H}_{2}\mathrm{O} \rightleftharpoons \mathrm{H}_{3}\mathrm{O}^{+} + \mathrm{A}^{-}$$
 
@@ -2394,11 +2393,11 @@ $$\mathrm{pH} = \mathrm{p}K_{a} + \log \frac{[\text{Conjugate base, A}^{-}]}{[\t
 
 The expression (6.40) is known as **Henderson–Hasselbalch equation**. The quantity $\frac{[\mathrm{A}^{-}]}{[\mathrm{HA}]}$ is the ratio of concentration of conjugate base (anion) of the acid and the
 
-acid present in the mixture. Since acid is a weak acid, it ionises to a very little extent and concentration of [HA] is negligibly different from concentration of acid taken to form buffer. Also, most of the conjugate base, [A$^{-}$], comes from the ionisation of salt of the acid. Therefore, the concentration of conjugate base will be negligibly different from the concentration of salt. Thus, equation (6.40) takes the form:
+acid present in the mixture. Since acid is a weak acid, it ionises to a very little extent and concentration of [HA] is negligibly different from concentration of acid taken to form buffer. Also, most of the conjugate base, [A⁻], comes from the ionisation of salt of the acid. Therefore, the concentration of conjugate base will be negligibly different from the concentration of salt. Thus, equation (6.40) takes the form:
 
 $$\mathrm{pH} = \mathrm{p}K_{a} + \log \frac{[\text{Salt}]}{[\text{Acid}]}$$
 
-In the equation (6.39), if the concentration of [A$^{-}$] is equal to the concentration of [HA], then pH = pKa because value of log 1 is zero. Thus if we take molar concentration of acid and salt (conjugate base) same, the pH of the buffer solution will be equal to the pKa of the acid. So for preparing the buffer solution of the required pH we select that acid whose pKa is close to the required pH. For acetic acid pKa value is 4.76, therefore pH of the buffer solution formed by acetic acid and sodium acetate taken in equal molar concentration will be around 4.76.
+In the equation (6.39), if the concentration of [A⁻] is equal to the concentration of [HA], then pH = pKₐ because value of log 1 is zero. Thus if we take molar concentration of acid and salt (conjugate base) same, the pH of the buffer solution will be equal to the pKₐ of the acid. So for preparing the buffer solution of the required pH we select that acid whose pKₐ is close to the required pH. For acetic acid pKₐ value is 4.76, therefore pH of the buffer solution formed by acetic acid and sodium acetate taken in equal molar concentration will be around 4.76.
 
 A similar analysis of a buffer made with a weak base and its conjugate acid leads to the result,
 
@@ -2406,7 +2405,7 @@ $$\mathrm{pOH} = \mathrm{p}K_{b} + \log \frac{[\text{Conjugate acid, BH}^{+}]}{[
 
 pH of the buffer solution can be calculated by using the equation pH + pOH = 14.
 
-We know that pH + pOH = pKw and pKa + pKb = pKw. On putting these values in equation (6.41) it takes the form as follows:
+We know that pH + pOH = pKₐ and pKₐ + pKₑ = pKₐ. On putting these values in equation (6.41) it takes the form as follows:
 
 $$\mathrm{p}K_{w} - \mathrm{pH} = \mathrm{p}K_{w} - \mathrm{p}K_{a} + \log \frac{[\text{Conjugate acid, BH}^{+}]}{[\text{Base, B}]}$$
 
@@ -2414,7 +2413,7 @@ or
 
 $$\mathrm{pH} = \mathrm{p}K_{a} + \log \frac{[\text{Conjugate acid, BH}^{+}]}{[\text{Base, B}]} \tag{6.42}$$
 
-If molar concentration of base and its conjugate acid (cation) is same then pH of the buffer solution will be same as pKa for the base. pKa value for ammonia is 9.25; therefore a buffer of pH close to 9.25 can be obtained by taking ammonia solution and ammonium
+If molar concentration of base and its conjugate acid (cation) is same then pH of the buffer solution will be same as pKₐ for the base. pKₐ value for ammonia is 9.25; therefore a buffer of pH close to 9.25 can be obtained by taking ammonia solution and ammonium
 
 Reprint 2026-27
 
@@ -2434,7 +2433,7 @@ We have already known that the solubility of ionic solids in water varies a grea
 
 |  Category I | Soluble | Solubility > 0.1M  |
 | --- | --- | --- |
-|  Category II | Slightly Soluble | 0.01M<Solubility< 0.1M  |
+|  Category II | Slightly Soluble | 0.01M < Solubility < 0.1M  |
 |  Category III | Sparingly Soluble | Solubility < 0.01M  |
 
 We shall now consider the equilibrium between the sparingly soluble ionic salt and its saturated aqueous solution.
@@ -2451,17 +2450,17 @@ $$K = \{[\mathrm{Ba}^{2+}][\mathrm{SO}_4^{2-}]\} / [\mathrm{BaSO}_4]$$
 
 For a pure solid substance the concentration remains constant and we can write
 
-$$K_{\mathrm{sp}} = K[\mathrm{BaSO}_4] = [\mathrm{Ba}^{2+}][\mathrm{SO}_4^{2-}] \tag{6.43}$$
+$$K_{\mathrm{sp}} = K[\mathrm{BaSO}_4] = [\mathrm{Ba}^{2+}][\mathrm{SO}_4^{2-}] \quad (6.43)$$
 
-We call $K_{\mathrm{sp}}$ the solubility product constant or simply solubility product. The experimental value of $K_{\mathrm{sp}}$ in above equation at 29SK is $1.1 \times 10^{-10}$. This means that for solid barium sulphate in equilibrium with its saturated solution, the product of the concentrations of barium and sulphate ions is equal to its solubility product constant. The concentrations of the two ions will be equal to the molar solubility of the barium sulphate. If molar solubility is S, then
+We call $K_{\mathrm{sp}}$ the *solubility product constant* or simply *solubility product*. The experimental value of $K_{\mathrm{sp}}$ in above equation at 29SK is $1.1 \times 10^{-10}$. This means that for solid barium sulphate in equilibrium with its saturated solution, the product of the concentrations of barium and sulphate ions is equal to its solubility product constant. The concentrations of the two ions will be equal to the molar solubility of the barium sulphate. If molar solubility is S, then
 
-$$\begin{array}{l} 1.1 \times 10^{-10} = (\mathrm{S})(\mathrm{S}) = \mathrm{S}^2 \\ \text{or} \quad \mathrm{S} = 1.05 \times 10^{-5}. \end{array}$$
+$$\begin{aligned} 1.1 \times 10^{-10} &= (\mathrm{S})(\mathrm{S}) = \mathrm{S}^2 \\ \text{or} \quad \mathrm{S} &= 1.05 \times 10^{-5}. \end{aligned}$$
 
 Thus, molar solubility of barium sulphate will be equal to $1.05 \times 10^{-5}$ mol L$^{-1}$.
 
-A salt may give on dissociation two or more than two anions and cations carrying different charges. For example, consider a salt like zirconium phosphate of molecular formula $(\mathrm{Zr}^{4+})_3(\mathrm{PO}_4^{3-})_4$. It dissociates into 3 zirconium cations of charge +4 and 4 phosphate anions of charge -3. If the molar solubility of zirconium phosphate is S, then it can be seen from the stoichiometry of the compound that
+A salt may give on dissociation two or more than two anions and cations carrying different charges. For example, consider a salt like *zirconium phosphate* of molecular formula $(\mathrm{Zr}^{4+})_3(\mathrm{PO}_4^{3-})_4$. It dissociates into 3 zirconium cations of charge +4 and 4 phosphate anions of charge -3. If the molar solubility of zirconium phosphate is S, then it can be seen from the stoichiometry of the compound that
 
-$$\begin{array}{l} [\mathrm{Zr}^{4+}] = 3\mathrm{S} \text{ and } [\mathrm{PO}_4^{3-}] = 4\mathrm{S} \\ \text{and } K_{\mathrm{sp}} = (3\mathrm{S})^3 (4\mathrm{S})^4 = 6912 (\mathrm{S})^7 \\ \text{or } \mathrm{S} = \{K_{\mathrm{sp}} / (3^3 \times 4^4)\}^{1/7} = \{K_{\mathrm{sp}} / 6912\}^{1/7} \end{array}$$
+$$\begin{aligned} [\mathrm{Zr}^{4+}] &= 3\mathrm{S} \text{ and } [\mathrm{PO}_4^{3-}] = 4\mathrm{S} \\ \text{and } K_{\mathrm{sp}} &= (3\mathrm{S})^3 (4\mathrm{S})^4 = 6912 (\mathrm{S})^7 \\ \text{or } \mathrm{S} &= \{K_{\mathrm{sp}} / (3^3 \times 4^4)\}^{1/7} = \{K_{\mathrm{sp}} / 6912\}^{1/7} \end{aligned}$$
 
 Reprint 2026-27
 
@@ -2789,7 +2788,7 @@ $$
 \mathrm {H} _ {2} (\mathrm {g}) + \mathrm {I} _ {2} (\mathrm {g}) \rightleftharpoons 2 \mathrm {H I} (\mathrm {g})
 $$
 
-is 54.8. If $0.5\mathrm{mol}L^{-1}$ of $\mathrm{HI(g)}$ is present at equilibrium at $700\mathrm{K}$ , what are the concentration of $\mathrm{H}_2(\mathrm{g})$ and $\mathrm{I}_2(\mathrm{g})$ assuming that we initially started with $\mathrm{HI(g)}$ and allowed it to reach equilibrium at $700\mathrm{K}$ ?
+is 54.8. If $0.5\mathrm{mol} \, \mathrm{L}^{-1}$ of $\mathrm{HI(g)}$ is present at equilibrium at $700\mathrm{K}$ , what are the concentration of $\mathrm{H}_2(\mathrm{g})$ and $\mathrm{I}_2(\mathrm{g})$ assuming that we initially started with $\mathrm{HI(g)}$ and allowed it to reach equilibrium at $700\mathrm{K}$ ?
 
 Reprint 2026-27
 
@@ -2800,7 +2799,7 @@ CHEMISTRY
 6.16 What is the equilibrium concentration of each of the substances in the equilibrium when the initial concentration of ICl was $0.78\mathrm{M}$ ?
 
 $$
-2 \mathrm {I C l} (\mathrm {g}) \rightleftharpoons \mathrm {I} _ {2} (\mathrm {g}) + \mathrm {C l} _ {2} (\mathrm {g}); \quad K _ {c} = 0. 1 4
+2 \mathrm {I C l} (\mathrm {g}) \rightleftharpoons \mathrm {I} _ {2} (\mathrm {g}) + \mathrm {C l} _ {2} (\mathrm {g}); K _ {c} = 0. 1 4
 $$
 
 6.17 $K_{p} = 0.04$ atm at $899\mathrm{K}$ for the equilibrium shown below. What is the equilibrium concentration of $\mathrm{C}_2\mathrm{H}_6$ when it is placed in a flask at 4.0 atm pressure and allowed to come to equilibrium?
@@ -2958,7 +2957,7 @@ a) \(\mathrm{Cl2(g)}\rightleftharpoons 2\mathrm{Cl(g)}\mathrm{Kc} = 5\times 10^{
 b) \(\mathrm{Cl2(g) + 2NO(g)}\rightleftharpoons 2\mathrm{NOCl(g)}\) \(\mathrm{Kc} = 3.7\times 108\)
 c) \(\mathrm{Cl2(g) + 2NO_2(g)}\rightleftharpoons 2\mathrm{NO}_2\mathrm{Cl(g)}\) \(K_{c} = 1.8\)
 
-6.33 The value of \(K_{\mathrm{c}}\) for the reaction \(3\mathrm{O}_2(\mathrm{g}) \rightleftharpoons 2\mathrm{O}_2(\mathrm{g})\) is \(2.0 \times 10^{-50}\) at \(25^{\circ}\mathrm{C}\). If the equilibrium concentration of \(\mathrm{O}_2\) in air at \(25^{\circ}\mathrm{C}\) is \(1.6 \times 10^{-3}\), what is the concentration of \(\mathrm{O}_3\)?
+6.33 The value of \(K_{\mathrm{c}}\) for the reaction \(3\mathrm{O}_2(\mathrm{g}) \rightleftharpoons 2\mathrm{O}_2(\mathrm{g})\) is \(2.0 \times 10^{-50}\) at \(25^{\circ}\mathrm{C}\). If the equilibrium concentration of \(\mathrm{O}_2\) in air at \(25^{\circ}\mathrm{C}\) is \(1.6 \times 10^{-2}\), what is the concentration of \(\mathrm{O}_2\)?
 6.34 The reaction, \(\mathrm{CO(g) + 3H_2(g)}\rightleftharpoons \mathrm{CH}_4(\mathrm{g}) + \mathrm{H}_2\mathrm{O}(\mathrm{g})\)
 
 is at equilibrium at 1300 K in a 1L flask. It also contain 0.30 mol of CO, 0.10 mol of H₂ and 0.02 mol of H₂O and an unknown amount of CH₄ in the flask. Determine the concentration of CH₄ in the mixture. The equilibrium constant, Kc for the reaction at the given temperature is 3.90.
@@ -2995,7 +2994,7 @@ EQUILIBRIUM
 6.54 The ionization constant of dimethylamine is \(5.4 \times 10^{-4}\). Calculate its degree of ionization in its 0.02M solution. What percentage of dimethylamine is ionized if the solution is also 0.1M in NaOH?
 6.55 Calculate the hydrogen ion concentration in the following biological fluids whose pH are given below: (a) Human muscle-fluid, 6.83 (b) Human stomach fluid, 1.2 (c) Human blood, 7.38 (d) Human saliva, 6.4.
 6.56 The pH of milk, black coffee, tomato juice, lemon juice and egg white are 6.8, 5.0, 4.2, 2.2 and 7.8 respectively. Calculate corresponding hydrogen ion concentration in each.
-6.57 If \(0.561\mathrm{g}\) of KOH is dissolved in water to give \(200~\mathrm{mL}\) of solution at \(298~\mathrm{K}\). Calculate the concentrations of potassium, hydrogen and hydroxyl ions. What is its pH?
+6.57 If \(0.561\mathrm{g}\) of KOH is dissolved in water to give \(200~\mathrm{mL}\) of solution at \(298\mathrm{K}\). Calculate the concentrations of potassium, hydrogen and hydroxyl ions. What is its pH?
 6.58 The solubility of \(\mathrm{Sr(OH)}_2\) at \(298\mathrm{K}\) is \(19.23\mathrm{g / L}\) of solution. Calculate the concentrations of strontium and hydroxyl ions and the pH of the solution.
 
 Reprint 2026-27

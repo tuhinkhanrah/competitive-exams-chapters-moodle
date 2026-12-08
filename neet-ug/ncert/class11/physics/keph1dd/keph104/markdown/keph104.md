@@ -28,11 +28,11 @@ In the preceding Chapter, our concern was to describe the motion of a particle i
 
 Let us first guess the answer based on our common experience. To move a football at rest, someone must kick it. To throw a stone upwards, one has to give it an upward push. A breeze causes the branches of a tree to swing; a strong wind can even move heavy objects. A boat moves in a flowing river without anyone rowing it. Clearly, some external agency is needed to provide force to move a body from rest. Likewise, an external force is needed also to retard or stop motion. You can stop a ball rolling down an inclined plane by applying a force against the direction of its motion.
 
-In these examples, the external agency of force (hands, wind, stream, etc) is in contact with the object. This is not always necessary. A stone released from the top of a building accelerates downward due to the gravitational pull of the earth. A bar magnet can attract an iron nail from a distance. This shows that external agencies (e.g. gravitational and magnetic forces) can exert force on a body even from a distance.
+In these examples, the external agency of force (hands, wind, stream, etc) is in contact with the object. This is not always necessary. A stone released from the top of a building accelerates downward due to the gravitational pull of the earth. A bar magnet can attract an iron nail from a distance. **This shows that external agencies (e.g. gravitational and magnetic forces) can exert force on a body even from a distance.**
 
 In short, a force is required to put a stationary body in motion or stop a moving body, and some external agency is needed to provide this force. The external agency may or may not be in contact with the body.
 
-So far so good. But what if a body is moving uniformly (e.g. a skater moving straight with constant speed on a horizontal ice slab)? Is an external force required to keep a body in uniform motion?
+So far so good. But what if a body is moving uniformly (e.g. a skater moving straight with constant speed on a horizontal ice slab)? **Is an external force required to keep a body in uniform motion?**
 
 Reprint 2026-27
 
@@ -559,7 +559,7 @@ where  \( \mu_{s} \)  is a constant of proportionality depending only on the nat
 f _ {\mathrm{s}} \leq \mu_ {\mathrm{s}} N \tag {4.14}
 \]
 
-If the applied force \( F \) exceeds \( \left(f_s\right)_{\max} \) the body begins to slide on the surface. It is found experimentally that when relative motion has started, the frictional force decreases from the static maximum value \( \left(f_s\right)_{\max} \). Frictional force that opposes relative motion between surfaces in contact is called kinetic or sliding friction and is denoted by \( \mathbf{f}_s \). Kinetic friction, like static friction, is found to be independent of the area of contact. Further, it is nearly independent of the velocity. It satisfies a law similar to that for static friction:
+If the applied force \( F \) exceeds \( \left(f_s\right)_{\max} \) the body begins to slide on the surface. It is found experimentally that when relative motion has started, the frictional force decreases from the static maximum value \( \left(f_s\right)_{\max} \). Frictional force that opposes relative motion between surfaces in contact is called kinetic or sliding friction and is denoted by \( \mathbf{f}_k \). Kinetic friction, like static friction, is found to be independent of the area of contact. Further, it is nearly independent of the velocity. It satisfies a law similar to that for static friction:
 
 \[
 \mathbf {f} _ {\mathrm{k}} = \mu_ {\mathrm{k}} \mathbf {N} \tag {4.15}
@@ -605,7 +605,7 @@ $$
 \tan \theta_ {m a x} = \mu_ {s} \text { or } \theta_ {m a x} = \tan^ {- 1} \mu_ {s}
 $$
 
-When $\theta$ becomes just a little more than $\theta_{max}$, there is a small net force on the block and it begins to slide. Note that $\theta_{max}$ depends only on $\mu_{s}$ and is independent of the mass of the block.
+When $\theta$ becomes just a little more than $\theta_{max}$, there is a small net force on the block and it begins to slide. Note that $\theta_{max}$ depends only on $\mu_s$ and is independent of the mass of the block.
 
 For $\theta_{max} = 15^{\circ}$,
 
@@ -749,7 +749,7 @@ We can reduce the contribution of friction to the circular motion of the car if 
 N \cos \theta = m g + f \sin \theta \tag {4.19a}
 \]
 
-The centripetal force is provided by the horizontal components of \(N\) and \(f\).
+The centripetal force is provided by the horizontal components of N and f.
 
 \[
 N \sin \theta + f \cos \theta = \frac {m v ^ {2}}{R} \tag {4.19b}
@@ -946,8 +946,8 @@ $\mu_s$ (co-efficient of static friction) and $\mu_k$ (co-efficient of kinetic f
 |  Momentum | **p** | kg m s^{-1} or N s | [MLT^{-1}] | Vector  |
 |  Force | **F** | N | [MLT^{-2}] | **F** = m **a** Second Law  |
 |  Impulse |  | kg m s^{-1} or N s | [M LT^{-1}] | Impulse = force × time = change in momentum  |
-|  Static friction | **f_{s}** | N | [MLT^{-2}] | **f_{s}** ≤ μ_{s}**N**  |
-|  Kinetic friction | **f_{k}** | N | [MLT^{-2}] | **f_{k}** = μ_{k}**N**  |
+|  Static friction | **f_{s}** | N | [MLT^{-2}] | **f_{s} ≤ μ_{s} N**  |
+|  Kinetic friction | **f_{k}** | N | [MLT^{-2}] | **f_{k} = μ_{k} N**  |
 
 ### POINTS TO PONDER
 

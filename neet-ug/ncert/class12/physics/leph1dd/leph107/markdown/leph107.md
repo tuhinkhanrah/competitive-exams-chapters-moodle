@@ -388,6 +388,8 @@ This current oscillates between +1.47A and -1.47 A, and is ahead of the voltage 
 
 If the frequency is doubled, the capacitive reactance is halved and consequently, the current is doubled.
 
+EXAMPLE 7.5
+
 Example 7.5 A light bulb and an open coil inductor are connected to an ac source through a key as shown in Fig. 7.9.
 
 ![img-11.jpeg](img-11.jpeg)
@@ -397,8 +399,6 @@ FIGURE 7.9
 The switch is closed and after sometime, an iron rod is inserted into the interior of the inductor. The glow of the light bulb (a) increases; (b) decreases; (c) is unchanged, as the iron rod is inserted. Give your answer with reasons.
 
 Solution As the iron rod is inserted, the magnetic field inside the coil magnetizes the iron increasing the magnetic field inside it. Hence, the inductance of the coil increases. Consequently, the inductive reactance of the coil increases. As a result, a larger fraction of the applied ac voltage appears across the inductor, leaving less voltage across the bulb. Therefore, the glow of the light bulb decreases.
-
-EXAMPLE 7.5
 
 ### 7.6 AC VOLTAGE APPLIED TO A SERIES LCR CIRCUIT
 
@@ -552,27 +552,27 @@ Example 7.6 A resistor of 200 Ω and a capacitor of 15.0 μF are connected in se
 
 Given
 
-$$R = 200 \Omega, C = 15.0 \mu F = 15.0 \times 10^{-6} F$$
+$$R = 200 \Omega, C = 15.0 \mu\text{F} = 15.0 \times 10^{-6} \text{F}$$
 
-$$V = 220 \text{ V}, \nu = 50 \text{ Hz}$$
+$$V = 220 \text{V}, \nu = 50 \text{Hz}$$
 
 (a) In order to calculate the current, we need the impedance of the circuit. It is
 
-$$\begin{aligned} Z &= \sqrt{R^2 + X_C^2} = \sqrt{R^2 + (2\pi \nu C)^{-2}} \\ &= \sqrt{(200 \Omega)^2 + (2 \times 3.14 \times 50 \times 15.0 \times 10^{-6} F)^{-2}} \\ &= \sqrt{(200 \Omega)^2 + (212.3 \Omega)^2} \\ &= 291.67 \Omega \end{aligned}$$
+$$\begin{aligned} Z &= \sqrt{R^2 + X_C^2} = \sqrt{R^2 + (2\pi\nu C)^{-2}} \\ &= \sqrt{(200 \Omega)^2 + (2 \times 3.14 \times 50 \times 15.0 \times 10^{-6} \text{F})^{-2}} \\ &= \sqrt{(200 \Omega)^2 + (212.3 \Omega)^2} \\ &= 291.67 \Omega \end{aligned}$$
 
 Therefore, the current in the circuit is
 
-$$I = \frac{V}{Z} = \frac{220 \text{ V}}{291.5 \Omega} = 0.755 \text{ A}$$
+$$I = \frac{V}{Z} = \frac{220 \text{V}}{291.5 \Omega} = 0.755 \text{A}$$
 
 (b) Since the current is the same throughout the circuit, we have
 
-$$V_R = IR = (0.755 \text{ A})(200 \Omega) = 151 \text{ V}$$
+$$V_R = IR = (0.755 \text{A})(200 \Omega) = 151 \text{V}$$
 
-$$V_C = I X_C = (0.755 \text{ A})(212.3 \Omega) = 160.3 \text{ V}$$
+$$V_C = I X_C = (0.755 \text{A})(212.3 \Omega) = 160.3 \text{V}$$
 
 The algebraic sum of the two voltages, $V_R$ and $V_C$ is 311.3 V which is more than the source voltage of 220 V. How to resolve this paradox? As you have learnt in the text, the two voltages are not in the same phase. Therefore, they cannot be added like ordinary numbers. The two voltages are out of phase by ninety degrees. Therefore, the total of these voltages must be obtained using the Pythagorean theorem:
 
-$$\begin{aligned} V_{R,C} &= \sqrt{V_R^2 + V_C^2} \\ &= 220 \text{ V} \end{aligned}$$
+$$\begin{aligned} V_{R,C} &= \sqrt{V_R^2 + V_C^2} \\ &= 220 \text{V} \end{aligned}$$
 
 Thus, if the phase difference between two voltages is properly taken into account, the total voltage across the resistor and the capacitor is equal to the voltage of the source.
 
@@ -580,7 +580,7 @@ EXAMPLE 7.6
 
 ### 7.7 POWER IN AC CIRCUIT: THE POWER FACTOR
 
-We have seen that a voltage $v = v_m \sin \omega t$ applied to a series RLC circuit drives a current in the circuit given by $i = i_m \sin(\omega t + \phi)$ where
+We have seen that a voltage $v = v_m \sin\omega t$ applied to a series RLC circuit drives a current in the circuit given by $i = i_m \sin(\omega t + \phi)$ where
 
 $$i_m = \frac{v_m}{Z} \text{ and } \phi = \tan^{-1} \left( \frac{X_C - X_L}{R} \right)$$
 
@@ -627,7 +627,7 @@ EXAMPLE 7.7
 
 Reprint 2026-27
 
-# Physics
+Physics
 
 ![img-18.jpeg](img-18.jpeg)
 
@@ -881,7 +881,7 @@ Physics
 |  Reactance: Inductive Capacitive | $$X_L$$ $$X_C$$ | [M L^{2} T^{-3} A^{-2}] [M L^{2} T^{-3} A^{-2}] |  | $$X_L = \omega L$$ $$X_C = 1/\omega C$$  |
 |  Impedance | Z | [M L^{2} T^{-3} A^{-2}] |  | Depends on elements present in the circuit.  |
 |  Resonant frequency | $$\omega_r$$ or $$\omega_0$$ | [T^{-1}] | Hz | $$\omega_0 = \frac{1}{\sqrt{LC}}$$ for a series RLC circuit  |
-|  Quality factor | Q | Dimensionless |  | $$Q = \frac{\omega_0 L}{R} = \frac{1}{\omega_0 C R}$$ for a series RLC circuit.  |
+|  Quality factor | Q | Dimensionless |  | $$Q = \frac{\omega_0 L}{R} = \frac{1}{\omega_0 CR}$$ for a series RLC circuit.  |
 |  Power factor |  | Dimensionless |  | = $$\cos\phi$$, $$\phi$$ is the phase difference between voltage applied and current in the circuit.  |
 
 ### POINTS TO PONDER

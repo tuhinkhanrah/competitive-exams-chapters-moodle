@@ -252,7 +252,7 @@ $$
 (\mathrm{NH}_4)_2\mathrm{SO}_4 + 2\mathrm{NaOH} \rightarrow 2\mathrm{NH}_3 + 2\mathrm{H}_2\mathrm{O} + \mathrm{Na}_2\mathrm{SO}_4
 $$
 
-175 The \(p\)-Block Elements
+175 The $p$-Block Elements
 
 2020-21
 
@@ -287,7 +287,7 @@ $$
 $$
 
 $$
-(\text {w h i t e p p t})
+\left(\text {w h i t e p p t}\right)
 $$
 
 $$
@@ -295,7 +295,7 @@ $$
 $$
 
 $$
-(b r o w n p p t)
+\left(\text {b r o w n p p t}\right)
 $$
 
 Chemistry 176
@@ -1150,7 +1150,7 @@ Several other modifications of sulphur containing 6-20 sulphur atoms per ring ha
 
 Which form of sulphur shows paramagnetic behaviour?
 
-In vapour state sulphur partly exists as $S_2$ molecule which has two unpaired electrons in the antibonding $\pi^*$ orbitals like $O_2$ and, hence, exhibits paramagnetism.
+In vapour state sulphur partly exists as $S_2$ molecule which has two unpaired electrons in the antibonding $\pi^*$ orbitals like $\mathrm{O}_2$ and, hence, exhibits paramagnetism.
 
 Example 7.12
 
@@ -1277,7 +1277,7 @@ A flow diagram for the manufacture of sulphuric acid is shown in (Fig. 7.7). The
 The key step in the manufacture of $\mathrm{H}_2\mathrm{SO}_4$ is the catalytic oxidation of $\mathrm{SO}_2$ with $\mathrm{O}_2$ to give $\mathrm{SO}_3$ in the presence of $\mathrm{V}_2\mathrm{O}_5$ (catalyst).
 
 $$
-2 \mathrm{SO}_2 (\mathrm{g}) + \mathrm{O}_2 (\mathrm{g}) \xrightarrow{\mathrm{V}_2\mathrm{O}_5} 2 \mathrm{SO}_3 (\mathrm{g}) \quad \Delta_{\mathrm{r}} H^{\ominus} = -196.6 \, \mathrm{kJmol}^{-1}
+2\mathrm{SO}_2(\mathrm{g}) + \mathrm{O}_2(\mathrm{g}) \xrightarrow{\mathrm{V}_2\mathrm{O}_5} 2\mathrm{SO}_3(\mathrm{g}) \quad \Delta_{\mathrm{r}}H^{\ominus} = -196.6\,\mathrm{kJ\,mol^{-1}}
 $$
 
 The reaction is exothermic, reversible and the forward reaction leads to a decrease in volume. Therefore, low temperature and high pressure are the favourable conditions for maximum yield. But the temperature should not be very low otherwise rate of reaction will become slow.
@@ -1285,7 +1285,7 @@ The reaction is exothermic, reversible and the forward reaction leads to a decre
 In practice, the plant is operated at a pressure of 2 bar and a temperature of 720 K. The $\mathrm{SO}_3$ gas from the catalytic converter is absorbed in concentrated $\mathrm{H}_2\mathrm{SO}_4$ to produce *oleum*. Dilution of oleum with water gives $\mathrm{H}_2\mathrm{SO}_4$ of the desired concentration. In the industry two steps are carried out simultaneously to make the process a continuous one and also to reduce the cost.
 
 $$
-\mathrm{SO}_3 + \mathrm{H}_2\mathrm{SO}_4 \rightarrow \mathrm{H}_2\mathrm{S}_2\mathrm{O}_7 \quad (\text{Oleum})
+\mathrm{SO}_3 + \mathrm{H}_2\mathrm{SO}_4 \rightarrow \mathrm{H}_2\mathrm{S}_2\mathrm{O}_7
 $$
 
 The sulphuric acid obtained by Contact process is 96-98% pure.
@@ -1294,7 +1294,7 @@ The sulphuric acid obtained by Contact process is 96-98% pure.
 
 Fig. 7.7: Flow diagram for the manufacture of sulphuric acid
 
-195 The \(p\) -Block Elements
+195 The \(p\)-Block Elements
 
 2020-21
 
@@ -1552,7 +1552,7 @@ $$
 
 The ionic character of the halides decreases in the order $\mathrm{MF} > \mathrm{MCl} > \mathrm{MBr} > \mathrm{MI}$ where M is a monovalent metal. If a metal exhibits more than one oxidation state, the halides in higher oxidation state will be more covalent than the one in lower oxidation state. For example, $\mathrm{SnCl}_4$, $\mathrm{PbCl}_4$, $\mathrm{SbCl}_5$ and $\mathrm{UF}_6$ are more covalent than $\mathrm{SnCl}_2$, $\mathrm{PbCl}_2$, $\mathrm{SbCl}_3$ and $\mathrm{UF}_4$ respectively.
 
-(iv) *Reactivity of halogens towards other halogens*: Halogens combine amongst themselves to form a number of compounds known as interhalogens of the types XX, XX₃, XX₅ and XX₇ where X is a larger size halogen and X is smaller size halogen.
+(iv) *Reactivity of halogens towards other halogens*: Halogens combine amongst themselves to form a number of compounds known as interhalogens of the types $\mathrm{XX}$, $\mathrm{XX}_3$, $\mathrm{XX}_5$ and $\mathrm{XX}_7$ where X is a larger size halogen and X is smaller size halogen.
 
 # Example 7.16
 
@@ -1560,7 +1560,7 @@ Fluorine exhibits only -1 oxidation state whereas other halogens exhibit +1, +3,
 
 # Solution
 
-Fluorine is the most electronegative element and cannot exhibit any positive oxidation state. Other halogens have *d* orbitals and therefore, can expand their octets and show +1, +3, +5 and +7 oxidation states also.
+Fluorine is the most electronegative element and cannot exhibit any positive oxidation state. Other halogens have $d$ orbitals and therefore, can expand their octets and show +1, +3, +5 and +7 oxidation states also.
 
 # Intext Questions
 

@@ -199,7 +199,7 @@ Step 2. The skeletal structure of CO is written as: C O
 Step 3. Draw a single bond (one shared electron pair) between C and O and complete the octet on O, the remaining two electrons are the lone pair on C.
 
 \[
-: \mathrm{C}: \ddot {\mathrm{O}}: \text {or} \quad : \mathrm{C} - \ddot {\mathrm{O}}:
+: \mathrm{C}: \ddot {\mathrm{O}}: \text {or}: \mathrm{C} - \ddot {\mathrm{O}}:
 \]
 
 This does not complete the octet on carbon and hence we have to resort to multiple bonding (in this case a triple bond) between C and O atoms. This satisfies the octet rule condition for both atoms.
@@ -431,15 +431,15 @@ $$\mathrm{H}_{2}(\mathrm{g}) \rightarrow \mathrm{H}(\mathrm{g}) + \mathrm{H}(\ma
 
 Similarly the bond enthalpy for molecules containing multiple bonds, for example O₂ and N₂ will be as under :
 
-$$\mathrm{O}_{2}(\mathrm{O} = \mathrm{O})(\mathrm{g}) \rightarrow \mathrm{O}(\mathrm{g}) + \mathrm{O}(\mathrm{g});$$
+$$\mathrm{O}_{2} (\mathrm{O} = \mathrm{O}) (\mathrm{g}) \rightarrow \mathrm{O}(\mathrm{g}) + \mathrm{O}(\mathrm{g});$$
 
 $$\Delta_{\mathrm{a}}H^{\circ} = 498 \mathrm{~kJ} \mathrm{~mol}^{-1}$$
 
-$$\mathrm{N}_{2}(\mathrm{N} \equiv \mathrm{N})(\mathrm{g}) \rightarrow \mathrm{N}(\mathrm{g}) + \mathrm{N}(\mathrm{g});$$
+$$\mathrm{N}_{2} (\mathrm{N} \equiv \mathrm{N}) (\mathrm{g}) \rightarrow \mathrm{N}(\mathrm{g}) + \mathrm{N}(\mathrm{g});$$
 
 $$\Delta_{\mathrm{a}}H^{\circ} = 946.0 \mathrm{~kJ} \mathrm{~mol}^{-1}$$
 
-It is important that larger the bond dissociation enthalpy, stronger will be the bond in the molecule. For a heteronuclear diatomic molecules like HCl, we have HCl(g) → H(g) + Cl(g); ΔₐH° = 431.0 kJ mol⁻¹
+It is important that larger the bond dissociation enthalpy, stronger will be the bond in the molecule. For a heteronuclear diatomic molecules like HCl, we have HCl (g) → H(g) + Cl (g); ΔₐH° = 431.0 kJ mol⁻¹
 
 In case of polyatomic molecules, the measurement of bond strength is more complicated. For example in case of H₂O molecule, the enthalpy needed to break the two O–H bonds is not the same.
 
@@ -744,7 +744,7 @@ CHEMICAL BONDING AND MOLECULAR STRUCTURE
 
 115
 
-**Table 4.7 Shape (geometry) of Some Simple Molecules/Ions with Central Ions having One or More Lone Pairs of Electrons(E).**
+Table 4.7 Shape (geometry) of Some Simple Molecules/Ions with Central Ions having One or More Lone Pairs of Electrons(E).
 
 |  Molecule type | No. of bonding pairs | No. of lone pairs | Arrangement of electron pairs | Shape | Examples  |
 | --- | --- | --- | --- | --- | --- |
@@ -817,23 +817,27 @@ Attractive forces tend to bring the two atoms close to each other whereas repuls
 
 ![img-45.jpeg](img-45.jpeg)
 
+Attractive Forces
+
 ![img-46.jpeg](img-46.jpeg)
+
+Repulsive Forces
 
 Fig. 4.7 Forces of attraction and repulsion during the formation of $H_{2}$ molecule
 
 Experimentally it has been found that the magnitude of new attractive force is more than the new repulsive forces. As a result, two atoms approach each other and potential energy decreases. Ultimately a stage is reached where the net force of attraction balances the force of repulsion and system acquires minimum energy. At this stage two hydrogen atoms are said to be bonded
 
-together to form a stable molecule having the bond length of 74 pm.
+together to form a stable molecule having the bond length of $74~\mathrm{pm}$.
 
-Since the energy gets released when the bond is formed between two hydrogen atoms, the hydrogen molecule is more stable than that of isolated hydrogen atoms. The energy so released is called as **bond enthalpy**, which is corresponding to minimum in the curve depicted in Fig. 4.8. Conversely, 435.8 kJ of energy is required to dissociate one mole of $\mathrm{H}_{2}$ molecule.
+Since the energy gets released when the bond is formed between two hydrogen atoms, the hydrogen molecule is more stable than that of isolated hydrogen atoms. The energy so released is called as **bond enthalpy**, which is corresponding to minimum in the curve depicted in Fig. 4.8. Conversely, $435.8\mathrm{kJ}$ of energy is required to dissociate one mole of $\mathrm{H}_{2}$ molecule.
 
 $$
-\mathrm{H}_{2}(\mathrm{g}) + 435.8 \mathrm{~kJ} \mathrm{~mol}^{-1} \rightarrow \mathrm{H}(\mathrm{g}) + \mathrm{H}(\mathrm{g})
+\mathrm {H} _ {2} (\mathrm {g}) + 4 3 5. 8 \mathrm {k J} \mathrm {m o l} ^ {- 1} \rightarrow \mathrm {H} (\mathrm {g}) + \mathrm {H} (\mathrm {g})
 $$
 
 ![img-47.jpeg](img-47.jpeg)
 
-Fig. 4.8 The potential energy curve for the formation of $H_{2}$ molecule as a function of internuclear distance of the $H$ atoms. The minimum in the curve corresponds to the most stable state of $H_{2}$.
+Fig. 4.8 The potential energy curve for the formation of \( H_{2} \) molecule as a function of internuclear distance of the \( H \) atoms. The minimum in the curve corresponds to the most stable state of \( H_{2} \).
 
 ## 4.5.1 Orbital Overlap Concept
 
@@ -871,6 +875,8 @@ Let us first consider the CH₄ (methane) molecule. The electronic configuration
 
 ![img-52.jpeg](img-52.jpeg)
 
+Fig.4.9 Positive, negative and zero overlaps of s and p atomic orbitals
+
 ![img-53.jpeg](img-53.jpeg)
 
 ![img-54.jpeg](img-54.jpeg)
@@ -880,10 +886,6 @@ Let us first consider the CH₄ (methane) molecule. The electronic configuration
 ![img-56.jpeg](img-56.jpeg)
 
 ![img-57.jpeg](img-57.jpeg)
-
-![img-58.jpeg](img-58.jpeg)
-
-Fig.4.9 Positive, negative and zero overlaps of s and p atomic orbitals
 
 hydrogen. The four atomic orbitals of carbon, each with an unpaired electron can overlap with the 1s orbitals of the four H atoms which are also singly occupied. This will result in the formation of four C-H bonds. It will, however, be observed that while the three p orbitals of carbon are at 90° to one another, the HCH angle for these will also be 90°. That is three C-H bonds will be oriented at 90° to one another. The 2s orbital of carbon and the 1s orbital of H are spherically symmetrical and they can overlap in any direction. Therefore the direction of the fourth C-H bond cannot be ascertained. This description does not fit in with the tetrahedral HCH angles of 109.5°. Clearly, it follows that simple atomic orbital overlap does not account for the directional characteristics of bonds in CH₄. Using similar procedure and arguments, it can be seen that in the case of NH₃ and H₂O molecules, the HNH
 
@@ -905,21 +907,21 @@ The covalent bond may be classified into two types depending upon the types of o
 
 - **s-s overlapping** : In this case, there is overlap of two half filled s-orbitals along the internuclear axis as shown below :
 
-![img-59.jpeg](img-59.jpeg)
+![img-58.jpeg](img-58.jpeg)
 
 - **s-p overlapping**: This type of overlap occurs between half filled s-orbitals of one atom and half filled p-orbitals of another atom.
 
-![img-60.jpeg](img-60.jpeg)
+![img-59.jpeg](img-59.jpeg)
 
 - **p-p overlapping** : This type of overlap takes place between half filled p-orbitals of the two approaching atoms.
 
-![img-61.jpeg](img-61.jpeg)
+![img-60.jpeg](img-60.jpeg)
 
 (ii) **pi(π) bond** : In the formation of π bond the atomic orbitals overlap in such a way that their axes remain parallel to each other and perpendicular to the internuclear axis. The orbitals formed due to sidewise overlapping consists of two saucer type charged clouds
 
 above and below the plane of the participating atoms.
 
-![img-62.jpeg](img-62.jpeg)
+![img-61.jpeg](img-61.jpeg)
 
 ## 4.5.5 Strength of Sigma and pi Bonds
 
@@ -964,13 +966,13 @@ The two $sp$ hybrids point in the opposite direction along the $z$-axis with pro
 
 vacant $2p$ orbital to account for its bivalency. One $2s$ and one $2p$-orbital gets hybridised to form two $sp$ hybridised orbitals. These two $sp$ hybrid orbitals are oriented in opposite direction forming an angle of $180^\circ$. Each of the $sp$ hybridised orbital overlaps with the $2p$-orbital of chlorine axially and form two Be-Cl sigma bonds. This is shown in Fig. 4.10.
 
-![img-63.jpeg](img-63.jpeg)
+![img-62.jpeg](img-62.jpeg)
 
 Fig.4.10 (a) Formation of sp hybrids from s and p orbitals; (b) Formation of the linear \(BeCl_{2}\) molecule
 
 **(II) $sp^2$ hybridisation:** In this hybridisation there is involvement of one $s$ and two $p$-orbitals in order to form three equivalent $sp^2$ hybridised orbitals. For example, in BCl$_3$ molecule, the ground state electronic configuration of central boron atom is $1s^2 2s^2 2p^1$. In the excited state, one of the $2s$ electrons is promoted to vacant $2p$ orbital as
 
-![img-64.jpeg](img-64.jpeg)
+![img-63.jpeg](img-63.jpeg)
 
 Fig.4.11 Formation of \(sp^2\) hybrids and the \(\mathsf{BCl}_3\) molecule
 
@@ -984,7 +986,7 @@ a result boron has three unpaired electrons. These three orbitals (one $2s$ and 
 
 **(III) $sp^3$ hybridisation:** This type of hybridisation can be explained by taking the example of $\mathrm{CH}_4$ molecule in which there is mixing of one $s$-orbital and three $p$-orbitals of the valence shell to form four $sp^3$ hybrid orbital of equivalent energies and shape. There is $25\%$ $s$-character and $75\%$ $p$-character in each $sp^3$ hybrid orbital. The four $sp^3$ hybrid orbitals so formed are directed towards the four corners of the tetrahedron. The angle between $sp^3$ hybrid orbital is $109.5^{\circ}$ as shown in Fig. 4.12.
 
-![img-65.jpeg](img-65.jpeg)
+![img-64.jpeg](img-64.jpeg)
 
 Fig.4.12 Formation of \(sp^3\) hybrids by the combination of \(s, p_s, p_y\) and \(p_s\) atomic orbitals of carbon and the formation of \(\mathsf{CH}_4\) molecule
 
@@ -992,13 +994,13 @@ The structure of $\mathrm{NH}_3$ and $\mathrm{H}_2\mathrm{O}$ molecules can also
 
 ground state is $2S^2 2p_x^1 2p_y^1 2p_z^1$ having three unpaired electrons in the $sp^3$ hybrid orbitals and a lone pair of electrons is present in the fourth one. These three hybrid orbitals overlap with 1s orbitals of hydrogen atoms to form three N-H sigma bonds. We know that the force of repulsion between a lone pair and a bond pair is more than the force of repulsion between two bond pairs of electrons. The molecule thus gets distorted and the bond angle is reduced to $107^{\circ}$ from $109.5^{\circ}$. The geometry of such a molecule will be pyramidal as shown in Fig. 4.13.
 
-![img-66.jpeg](img-66.jpeg)
+![img-65.jpeg](img-65.jpeg)
 
 Fig.4.13 Formation of \(NH_{3}\) molecule
 
 In case of $\mathrm{H}_2\mathrm{O}$ molecule, the four oxygen orbitals (one $2s$ and three $2p$) undergo $sp^3$ hybridisation forming four $sp^3$ hybrid orbitals out of which two contain one electron each and the other two contain a pair of electrons. These four $sp^3$ hybrid orbitals acquire a tetrahedral geometry, with two corners occupied by hydrogen atoms while the other two by the lone pairs. The bond angle in this case is reduced to $104.5^{\circ}$ from $109.5^{\circ}$ (Fig. 4.14) and the molecule thus acquires a V-shape or angular geometry.
 
-![img-67.jpeg](img-67.jpeg)
+![img-66.jpeg](img-66.jpeg)
 
 Fig.4.14 Formation of \(H_{2}O\) molecule
 
@@ -1018,6 +1020,8 @@ used for making $sp^2$-$s$ sigma bond with two hydrogen atoms. The unhybridised 
 
 Thus, in ethene molecule, the carbon-carbon bond consists of one $sp^2$-$sp^2$ sigma bond and one pi ($\pi$) bond between $p$ orbitals which are not used in the hybridisation and are perpendicular to the plane of molecule; the bond length 134 pm. The C–H bond is $sp^2$-$s$ sigma with bond length 108 pm. The H–C–H bond angle is $117.6^\circ$ while the H–C–C angle is $121^\circ$. The formation of sigma and pi bonds in ethene is shown in Fig. 4.15.
 
+![img-67.jpeg](img-67.jpeg)
+
 ![img-68.jpeg](img-68.jpeg)
 
 ![img-69.jpeg](img-69.jpeg)
@@ -1025,8 +1029,6 @@ Thus, in ethene molecule, the carbon-carbon bond consists of one $sp^2$-$sp^2$ s
 ![img-70.jpeg](img-70.jpeg)
 
 ![img-71.jpeg](img-71.jpeg)
-
-![img-72.jpeg](img-72.jpeg)
 
 Fig. 4.15 Formation of sigma and pi bonds in ethene
 
@@ -1046,15 +1048,15 @@ The elements present in the third period contain *d* orbitals in addition to *s*
 
 The important hybridisation schemes involving *s*, *p* and *d* orbitals are summarised below:
 
-![img-73.jpeg](img-73.jpeg)
+![img-72.jpeg](img-72.jpeg)
 
 (a)
 
-![img-74.jpeg](img-74.jpeg)
+![img-73.jpeg](img-73.jpeg)
 
 (b)
 
-![img-75.jpeg](img-75.jpeg)
+![img-74.jpeg](img-74.jpeg)
 
 Fig.4.16 Formation of sigma and pi bonds in ethyne
 
@@ -1067,11 +1069,11 @@ Fig.4.16 Formation of sigma and pi bonds in ethyne
 
 **(i) Formation of $\text{PCl}_5$ ($sp^3d$ hybridisation):** The ground state and the excited state outer electronic configurations of phosphorus (Z=15) are represented below.
 
+![img-75.jpeg](img-75.jpeg)
+
 ![img-76.jpeg](img-76.jpeg)
 
 ![img-77.jpeg](img-77.jpeg)
-
-![img-78.jpeg](img-78.jpeg)
 
 \(sp^3 d\) hybrid orbitals filled by electron pairs donated by five Cl atoms.
 
@@ -1083,19 +1085,19 @@ CHEMICAL BONDING AND MOLECULAR STRUCTURE
 
 Now the five orbitals (i.e., one $s$, three $p$ and one $d$ orbitals) are available for hybridisation to yield a set of five $sp^3d$ hybrid orbitals which are directed towards the five corners of a trigonal bipyramidal as depicted in the Fig. 4.17.
 
-![img-79.jpeg](img-79.jpeg)
+![img-78.jpeg](img-78.jpeg)
 
 Fig. 4.17 Trigonal bipyramidal geometry of $PCl_5$ molecule
 
-It should be noted that all the bond angles in trigonal bipyramidal geometry are not equivalent. In $\mathrm{PCl}_5$ the five $sp^3d$ orbitals of phosphorus overlap with the singly occupied $p$ orbitals of chlorine atoms to form five P–Cl sigma bonds. Three P–Cl bond lie in one plane and make an angle of $120^\circ$ with each other; these bonds are termed as equatorial bonds. The remaining two P–Cl bonds—one lying above and the other lying below the equatorial plane, make an angle of $90^\circ$ with the plane. These bonds are called axial bonds. As the axial bond pairs suffer more repulsive interaction from the equatorial bond pairs, therefore axial bonds have been found to be slightly longer and hence slightly weaker than the equatorial bonds; which makes $\mathrm{PCl}_5$ molecule more reactive.
+It should be noted that all the bond angles in trigonal bipyramidal geometry are not equivalent. In $\mathrm{PCl}_5$ the five $sp^3d$ orbitals of phosphorus overlap with the singly occupied $p$ orbitals of chlorine atoms to form five P-Cl sigma bonds. Three P-Cl bond lie in one plane and make an angle of $120^{\circ}$ with each other; these bonds are termed as equatorial bonds. The remaining two P-Cl bonds—one lying above and the other lying below the equatorial plane, make an angle of $90^{\circ}$ with the plane. These bonds are called axial bonds. As the axial bond pairs suffer more repulsive interaction from the equatorial bond pairs, therefore axial bonds have been found to be slightly longer and hence slightly weaker than the equatorial bonds; which makes $\mathrm{PCl}_5$ molecule more reactive.
 
 (ii) Formation of $\mathbf{SF}_6$ ($sp^3d^2$ hybridisation): In $\mathrm{SF}_6$ the central sulphur atom has the ground state outer electronic configuration $3s^2 3p^4$. In the exited state the available six orbitals i.e., one $s$, three $p$ and two $d$ are singly occupied by electrons. These orbitals hybridise to form six new $sp^3d^2$ hybrid orbitals, which are projected towards the six corners of a regular octahedron in $\mathrm{SF}_6$. These
 
-six $sp^3d^2$ hybrid orbitals overlap with singly occupied orbitals of fluorine atoms to form six S–F sigma bonds. Thus $\mathrm{SF}_6$ molecule has a regular octahedral geometry as shown in Fig. 4.18.
+six $sp^3d^2$ hybrid orbitals overlap with singly occupied orbitals of fluorine atoms to form six S-F sigma bonds. Thus $\mathrm{SF}_6$ molecule has a regular octahedral geometry as shown in Fig. 4.18.
+
+![img-79.jpeg](img-79.jpeg)
 
 ![img-80.jpeg](img-80.jpeg)
-
-![img-81.jpeg](img-81.jpeg)
 
 Fig. 4.18 Octahedral geometry of $SF_6$ molecule
 
@@ -1144,7 +1146,7 @@ Therefore, the two molecular orbitals \(\sigma\) and \(\sigma^{*}\) are formed a
 
 The molecular orbital  \( \sigma \)  formed by the addition of atomic orbitals is called the bonding molecular orbital while the molecular orbital  \( \sigma^{*} \)  formed by the subtraction of atomic orbital is called antibonding molecular orbital as depicted in Fig. 4.19.
 
-![img-82.jpeg](img-82.jpeg)
+![img-81.jpeg](img-81.jpeg)
 
 Fig.4.19 Formation of bonding ( \( \sigma \) ) and antibonding ( \( \sigma^{*} \) ) molecular orbitals by the linear combination of atomic orbitals  \( \psi_{A} \)  and  \( \psi_{B} \)  centered on two atoms A and B respectively.
 
@@ -1192,27 +1194,27 @@ CHEMISTRY
 
 (a)
 
-![img-83.jpeg](img-83.jpeg)
+![img-82.jpeg](img-82.jpeg)
 
 Antibonding sigma molecular orbital
 
-![img-84.jpeg](img-84.jpeg)
+![img-83.jpeg](img-83.jpeg)
 
 (b)
 
-![img-85.jpeg](img-85.jpeg)
+![img-84.jpeg](img-84.jpeg)
 
 Antibonding sigma molecular orbital
 
-![img-86.jpeg](img-86.jpeg)
+![img-85.jpeg](img-85.jpeg)
 
 (c)
 
-![img-87.jpeg](img-87.jpeg)
+![img-86.jpeg](img-86.jpeg)
 
 Antibonding pi molecular orbital
 
-![img-88.jpeg](img-88.jpeg)
+![img-87.jpeg](img-87.jpeg)
 
 Fig. 4.20 Contours and energies of bonding and antibonding molecular orbitals formed through combinations of (a) 1s atomic orbitals; (b)  \( 2p_{z} \)  atomic orbitals and (c)  \( 2p_{z} \)  atomic orbitals.
 
@@ -1351,7 +1353,7 @@ $$
 
 From the electronic configuration of $\mathrm{O}_2$ molecule it is clear that ten electrons are present in bonding molecular orbitals and six electrons are present in antibonding molecular orbitals. Its bond order, therefore, is
 
-Bond order $= \frac{1}{2} [\mathrm{N}_b - \mathrm{N}_a] = \frac{1}{2} [10 - 6] = 2$
+Bond order $= \frac{1}{2} [\mathrm{N_b} - \mathrm{N_a}] = \frac{1}{2} [10 - 6] = 2$
 
 So in oxygen molecule, atoms are held by a double bond. Moreover, it may be noted that it contains two unpaired electrons in $\pi^{*}2p_x$ and $\pi^{*}2p_y$ molecular orbitals, therefore, $\mathbf{O}_2$ molecule should be paramagnetic, a prediction that corresponds to experimental observation. In this way, the theory successfully explains the paramagnetic nature of oxygen.
 
@@ -1363,7 +1365,7 @@ CHEMICAL BONDING AND MOLECULAR STRUCTURE
 
 131
 
-![img-89.jpeg](img-89.jpeg)
+![img-88.jpeg](img-88.jpeg)
 
 Fig. 4.21 MO occupancy and molecular properties for $B_{2}$ through $Ne_{2}$.
 
@@ -1410,13 +1412,13 @@ H-bond in case of HF molecule, alcohol or water molecules, etc.
 
 **(2) Intramolecular hydrogen bond** : It is formed when hydrogen atom is in between the two highly electronegative (F, O, N) atoms present within the same molecule. For example, in *o*-nitrophenol the hydrogen is in between the two oxygen atoms.
 
-![img-90.jpeg](img-90.jpeg)
+![img-89.jpeg](img-89.jpeg)
 
 Fig. 4.22 Intramolecular hydrogen bonding in o-nitrophenol molecule
 
 ## SUMMARY
 
-Kossel's first insight into the mechanism of formation of electropositive and electronegative ions related the process to the attainment of noble gas configurations by the respective ions. Electrostatic attraction between ions is the cause for their stability. This gives the concept of **electrovalency**.
+Kössel's first insight into the mechanism of formation of electropositive and electronegative ions related the process to the attainment of noble gas configurations by the respective ions. Electrostatic attraction between ions is the cause for their stability. This gives the concept of **electrovalency**.
 
 The first description of **covalent bonding** was provided by Lewis in terms of the sharing of electron pairs between atoms and he related the process to the attainment of noble gas configurations by reacting atoms as a result of sharing of electrons. The Lewis dot symbols show the number of valence electrons of the atoms of a given element and Lewis dot structures show pictorial representations of bonding in molecules.
 
@@ -1472,7 +1474,11 @@ CHEMISTRY
 4.11 Explain the important aspects of resonance with reference to the \(\mathrm{CO}_{3}^{2-}\) ion.
 4.12 \(\mathrm{H}_3\mathrm{PO}_3\) can be represented by structures 1 and 2 shown below. Can these two structures be taken as the canonical forms of the resonance hybrid representing \(\mathrm{H}_3\mathrm{PO}_3\)? If not, give reasons for the same.
 
-![img-91.jpeg](img-91.jpeg)
+![img-90.jpeg](img-90.jpeg)
+
+(1)
+
+(2)
 
 4.13 Write the resonance structures for \(\mathrm{SO}_3\), \(\mathrm{NO}_3\) and \(\mathrm{NO}_3\).
 4.14 Use Lewis symbols to show electron transfer between the following atoms to form cations and anions: (a) K and S (b) Ca and O (c) Al and N.
@@ -1483,7 +1489,7 @@ CHEMISTRY
 4.19 Arrange the bonds in order of increasing ionic character in the molecules: LiF, \(\mathrm{K}_2\mathrm{O}\), \(\mathrm{N}_2\), \(\mathrm{SO}_2\) and \(\mathrm{ClF}_3\).
 4.20 The skeletal structure of \(\mathrm{CH}_3\mathrm{COOH}\) as shown below is correct, but some of the bonds are shown incorrectly. Write the correct Lewis structure for acetic acid.
 
-![img-92.jpeg](img-92.jpeg)
+![img-91.jpeg](img-91.jpeg)
 
 4.21 Apart from tetrahedral geometry, another possible geometry for \(\mathrm{CH}_4\) is square planar with the four H atoms at the corners of the square and the C atom at its centre. Explain why \(\mathrm{CH}_4\) is not square planar?
 4.22 Explain why \(\mathrm{BeH}_2\) molecule has a zero dipole moment although the Be-H bonds are polar.
@@ -1491,7 +1497,9 @@ CHEMISTRY
 4.24 What is meant by hybridisation of atomic orbitals? Describe the shapes of \(sp\), \(sp^2\), \(sp^3\) hybrid orbitals.
 4.25 Describe the change in hybridisation (if any) of the Al atom in the following reaction.
 
-$$\mathrm{AlCl}_3 + \mathrm{Cl}^- \rightarrow \mathrm{AlCl}_4^-$$
+$$
+\mathrm{AlCl}_3 + \mathrm{Cl}^- \rightarrow \mathrm{AlCl}_4^-
+$$
 
 Reprint 2026-27
 

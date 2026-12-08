@@ -243,11 +243,11 @@ $$
 $$
 
 $$
-\sum (\Delta m _ {i}) x _ {i} \rightarrow \int x d m,
+\sum \left(\Delta m _ {i}\right) x _ {i} \rightarrow \int x d m,
 $$
 
 $$
-\sum (\Delta m _ {i}) y _ {i} \rightarrow \int y d m,
+\sum \left(\Delta m _ {i}\right) y _ {i} \rightarrow \int y d m,
 $$
 
 and $\sum (\Delta m_{i})z_{i}\to \int z\mathrm{d}m$
@@ -290,7 +290,7 @@ The net contribution of every such pair to the integral and hence the integral $
 
 The same symmetry argument will apply to homogeneous rings, discs, spheres, or even thick rods of circular or rectangular cross section. For all such bodies you will realise that for every element $dm$ at a point $(x,y,z)$ one can always take an element of the same mass at the point $(-x, -y, -z)$ . (In other words, the origin is a point of reflection symmetry for these bodies.) As a result, the integrals in Eq. (6.5 a) all are zero. This means that for all the above bodies, their centre of mass coincides with their geometric centre.
 
-Example 6.1 Find the centre of mass of three particles at the vertices of an equilateral triangle. The masses of the particles are $100\mathrm{g}$ , $150\mathrm{g}$ , and $200\mathrm{g}$ respectively. Each side of the equilateral triangle is $0.5\mathrm{m}$ long.
+> **Example 6.1** Find the centre of mass of three particles at the vertices of an equilateral triangle. The masses of the particles are $100\mathrm{g}$ , $150\mathrm{g}$ , and $200\mathrm{g}$ respectively. Each side of the equilateral triangle is $0.5\mathrm{m}$ long.
 
 Answer
 
@@ -630,9 +630,9 @@ $$
 \mathbf {a} \times \mathbf {b} = \left| \begin{array}{c c c} \hat {\mathbf {i}} & \hat {\mathbf {j}} & \hat {\mathbf {k}} \\ a _ {x} & a _ {y} & a _ {z} \\ b _ {x} & b _ {y} & b _ {z} \end{array} \right|
 $$
 
-Example 6.4 Find the scalar and vector products of two vectors. $\mathbf{a} = (3\hat{\mathbf{i}} - 4\hat{\mathbf{j}} + 5\hat{\mathbf{k}})$ and $\mathbf{b} = (-2\hat{\mathbf{i}} + \hat{\mathbf{j}} + 3\hat{\mathbf{k}})$
+**Example 6.4** Find the scalar and vector products of two vectors. $\mathbf{a} = (3\hat{\mathbf{i}} - 4\hat{\mathbf{j}} + 5\hat{\mathbf{k}})$ and $\mathbf{b} = (-2\hat{\mathbf{i}} + \hat{\mathbf{j}} + 3\hat{\mathbf{k}})$
 
-Answer
+**Answer**
 
 $$
 \begin{array}{l} \mathbf {a} \cdot \mathbf {b} = (3 \hat {\mathbf {i}} - 4 \hat {\mathbf {j}} + 5 \hat {\mathbf {k}}) \cdot (- 2 \hat {\mathbf {i}} + \hat {\mathbf {j}} - 3 \hat {\mathbf {k}}) \\ = - 6 - 4 - 1 5 \\ = - 2 5 \\ \end{array}
@@ -744,7 +744,7 @@ PHYSICS
 
 ![img-22.jpeg](img-22.jpeg)
 
-Fig. 6.18 \(\tau = r \times F\), \(\tau\) is perpendicular to the plane containing \(r\) and \(F\), and its direction is given by the right handed screw rule.
+Fig. 6.18 \(\tau = \mathbf{r} \times \mathbf{F}\), \(\tau\) is perpendicular to the plane containing \(\mathbf{r}\) and \(\mathbf{F}\), and its direction is given by the right handed screw rule.
 
 If a force acts on a single particle at a point P whose position with respect to the origin O is given by the position vector r (Fig. 6.18), the moment of the force acting on the particle with respect to the origin O is defined as the vector product
 
@@ -752,7 +752,7 @@ If a force acts on a single particle at a point P whose position with respect to
 \boldsymbol {\tau} = \mathbf {r} \times \mathbf {F} \tag {6.23}
 \]
 
-The moment of force (or torque) is a vector quantity. The symbol \(\tau\) stands for the Greek letter tau. The magnitude of \(\tau\) is
+The moment of force (or torque) is a vector quantity. The symbol \(\pmb{\tau}\) stands for the Greek letter tau. The magnitude of \(\pmb{\tau}\) is
 
 \[
 \tau = r F \sin \theta \tag {6.24a}
@@ -878,7 +878,7 @@ where $\tau_{i}$ is the torque acting on the $i^{\mathrm{th}}$ particle;
 
 $$\tau_ {i} = \mathbf {r} _ {i} \times \mathbf {F} _ {i}$$
 
-The force $\mathbf{F}_i$ on the $i^{\mathrm{th}}$ particle is the vector sum of external forces $\mathbf{F}_i^{\mathrm{ext}}$ acting on the particle and the internal forces $\mathbf{F}_i^{\mathrm{int}}$ exerted on it by the other particles of the system. We may therefore separate the contribution of the external and the internal forces to the total torque
+The force $\mathbf{F}_{i}$ on the $i^{\mathrm{th}}$ particle is the vector sum of external forces $\mathbf{F}_{i}^{\mathrm{ext}}$ acting on the particle and the internal forces $\mathbf{F}_{i}^{\mathrm{int}}$ exerted on it by the other particles of the system. We may therefore separate the contribution of the external and the internal forces to the total torque
 
 $$\begin{array}{l} \tau = \sum_ {i} \tau_ {i} = \sum_ {i} \mathbf {r} _ {i} \times \mathbf {F} _ {i} \text { as } \\ \tau = \tau_ {\mathrm {e x f}} + \tau_ {\mathrm {i n t}}, \\ \end{array}$$
 
@@ -940,7 +940,7 @@ Answer Let the particle with velocity v be at point P at some instant t. We want
 
 Fig 6.19
 
-The angular momentum is  \( l = r \times mv \) . Its magnitude is  \( mvr \sin\theta \) , where  \( \theta \)  is the angle between r and v as shown in Fig. 6.19. Although the particle changes position with time, the line of direction of v remains the same and hence  \( OM = r \sin \theta \) . is a constant.
+The angular momentum is  \( l = r \times mv \) . Its magnitude is  \( mvr \sin\theta \) , where  \( \theta \)  is the angle between r and v as shown in Fig. 6.19. Although the particle changes position with time, the line of direction of v remains the same and hence  \( OM = r \sin\theta \) . is a constant.
 
 Further, the direction of l is perpendicular to the plane of r and v. It is into the page of the figure. This direction does not change with time.
 
@@ -980,13 +980,13 @@ Eq. (6.30a) and Eq. (6.30b), both, are vector equations. They are equivalent to 
 \sum_ {i = 1} ^ {n} F _ {i x} = 0, \sum_ {i = 1} ^ {n} F _ {i y} = 0 \text { and } \sum_ {i = 1} ^ {n} F _ {i z} = 0 \tag {6.31a}
 \]
 
-where  \( F_{ix} \) ,  \( F_{iy} \)  and  \( F_{iz} \)  are respectively the x, y and z components of the forces  \( F_{i} \) . Similarly, Eq. (6.30b) is equivalent to three scalar equations
+where \(F_{ix}, F_{iy}\) and \(F_{iz}\) are respectively the \(x, y\) and \(z\) components of the forces \(\mathbf{F}_i\). Similarly, Eq. (6.30b) is equivalent to three scalar equations
 
 \[
 \sum_ {i = 1} ^ {n} \tau_ {i x} = 0, \sum_ {i = 1} ^ {n} \tau_ {i y} = 0 \text { and } \sum_ {i = 1} ^ {n} \tau_ {i z} = 0 \tag {6.31b}
 \]
 
-where \(\tau_{ix},\tau_{iy}\) and \(\tau_{iz}\) are respectively the \(x,y\) and \(z\) components of the torque \(\pmb{\tau}_{i}\).
+where \(\tau_{ix},\tau_{iy}\) and \(\tau_{iz}\) are respectively the \(x,y\) and \(z\) components of the torque \(\pmb{\tau}_i\).
 
 Eq. (6.31a) and (6.31b) give six independent conditions to be satisfied for mechanical
 
@@ -1184,9 +1184,9 @@ $$
 \begin{array}{l} R _ {1} + R _ {2} - 4. 0 0 g - 6. 0 0 g = 0 \\ \text {o r} R _ {1} + R _ {2} = 1 0. 0 0 g \mathrm {N} \tag {iii} \\ = 9 8. 0 0 \mathrm {N} \\ \end{array}
 $$
 
-$$
-\begin{array}{l} \text {F r o m (i i)}, - 0. 2 5 R _ {1} + 0. 0 5 W _ {1} + 0. 2 5 R _ {2} = 0 \\ \text {o r} R _ {1} - R _ {2} = 1. 2 g \mathrm {N} = 1 1. 7 6 \mathrm {N} \tag {iv} \\ \text {F r o m (i i i) a n d (i v),} R _ {1} = 5 4. 8 8 \mathrm {N}, \\ \end{array}
-$$
+From (ii), \(-0.25R_{1} + 0.05W_{1} + 0.25R_{2} = 0\)
+or \(R_{1} - R_{2} = 1.2g\mathrm{N} = 11.76\mathrm{N}\) (iv)
+From (iii) and (iv), \(R_{1} = 54.88\mathrm{N}\)
 
 $$
 R _ {2} = 4 3. 1 2 \mathrm {N}
@@ -1329,7 +1329,7 @@ Table 6.1 Moments of inertia of some regular shaped bodies about specific axes
 
 ### 6.10 KINEMATICS OF ROTATIONAL MOTION ABOUT A FIXED AXIS
 
-We have already indicated the analogy between rotational motion and translational motion. For example, the angular velocity  \( \omega \)  plays the same role in rotation as the linear velocity v in
+We have already indicated the analogy between rotational motion and translational motion. For example, the angular velocity \(\omega\) plays the same role in rotation as the linear velocity \(\mathbf{v}\) in
 
 translation. We wish to take this analogy further. In doing so we shall restrict the discussion only to rotation about fixed axis. This case of motion involves only one degree of freedom, i.e., needs only one independent variable to describe the motion. This in translation corresponds to linear
 
@@ -1413,9 +1413,7 @@ Example 6.11 The angular speed of a motor wheel is increased from 1200 rpm to 31
 
 (i) We shall use \(\omega = \omega_0 + \alpha t\)
 
-\[
-\omega_ {0} = \text { initial   angular   speed   in   rad / s }
-\]
+\(\omega_0 =\) initial angular speed in rad/s
 
 Reprint 2026-27
 
@@ -1624,7 +1622,11 @@ Fig. 6.31
 the torque $\tau = FR$
 
 $$
-\begin{array}{l} = 2 5 \times 0. 2 0 \mathrm {N m} (\text {a s} R = 0. 2 0 \mathrm {m}) \\ = 5. 0 \mathrm {N m} \\ \end{array}
+= 2 5 \times 0. 2 0 \mathrm {N m} (\text {a s} R = 0. 2 0 \mathrm {m})
+$$
+
+$$
+= 5. 0 \mathrm {N m}
 $$
 
 $I =$ Moment of inertia of flywheel about its
@@ -1659,7 +1661,7 @@ $$
 \therefore \mathrm {K . E . g a i n e d} = \frac {1}{2} \times 0. 4 \times 2 5 0 = 5 0 \mathrm {J}
 $$
 
-(d) The answers are the same, i.e. the kinetic energy gained by the wheel $=$ work done by the force. There is no loss of energy due to friction.
+(d) The answers are the same, i.e. the kinetic energy gained by the wheel = work done by the force. There is no loss of energy due to friction.
 
 Reprint 2026-27
 
@@ -1679,39 +1681,39 @@ We first consider the angular momentum of a typical particle of the rotating rig
 
 For a typical particle $l = \mathbf{r} \times \mathbf{p}$. As seen in the last section $\mathbf{r} = \mathbf{OP} = \mathbf{OC} + \mathbf{CP}$ [Fig. 6.17(b)]. With $\mathbf{p} = m \mathbf{v}$,
 
-$$l = (\mathbf{OC} \times m \mathbf{v}) + (\mathbf{CP} \times m \mathbf{v})$$
+$$\mathbf{l} = (\mathbf{OC} \times m \mathbf{v}) + (\mathbf{CP} \times m \mathbf{v})$$
 
-The magnitude of the linear velocity $\mathbf{v}$ of the particle at P is given by $v = \omega r$, where $r_\perp$ is the length of CP or the perpendicular distance of P from the axis of rotation. Further, $\mathbf{v}$ is tangential at P to the circle which the particle describes. Using the right-hand rule one can check that $\mathbf{CP} \times \mathbf{v}$ is parallel to the fixed axis. The unit vector along the fixed axis (chosen as the z-axis) is $\hat{\mathbf{k}}$. Hence
+The magnitude of the linear velocity $\mathbf{v}$ of the particle at P is given by $v = \omega r$, where $r_{\perp}$ is the length of CP or the perpendicular distance of P from the axis of rotation. Further, $\mathbf{v}$ is tangential at P to the circle which the particle describes. Using the right-hand rule one can check that $\mathbf{CP} \times \mathbf{v}$ is parallel to the fixed axis. The unit vector along the fixed axis (chosen as the z-axis) is $\hat{\mathbf{k}}$. Hence
 
-$$\begin{array}{l} \mathbf{CP} \times m \mathbf{v} = r_\perp (mv) \hat{\mathbf{k}} \\ = m r_\perp^2 \omega \hat{\mathbf{k}} \quad (\text{since } v = \omega r_\perp) \end{array}$$
+$$\begin{array}{l} \mathbf{CP} \times m \mathbf{v} = r_{\perp} (mv) \hat{\mathbf{k}} \\ = m r_{\perp}^2 \omega \hat{\mathbf{k}} \quad (\text{since } v = \omega r_{\perp}) \end{array}$$
 
 Similarly, we can check that $\mathbf{OC} \times \mathbf{v}$ is perpendicular to the fixed axis. Let us denote the part of $l$ along the fixed axis (i.e. the z-axis) by $l_z$, then
 
-$$l_z = \mathbf{CP} \times m \mathbf{v} = m r_\perp^2 \omega \hat{\mathbf{k}}$$
+$$\mathbf{l}_z = \mathbf{CP} \times m \mathbf{v} = m r_{\perp}^2 \omega \hat{\mathbf{k}}$$
 
-and $l = l_z + \mathbf{OC} \times m \mathbf{v}$
+and $\mathbf{l} = \mathbf{l}_z + \mathbf{OC} \times m \mathbf{v}$
 
 We note that $l_z$ is parallel to the fixed axis, but $l$ is not. In general, for a particle, the angular momentum $l$ is not along the axis of rotation, i.e. for a particle, $l$ and $\omega$ are not necessarily parallel. Compare this with the corresponding fact in translation. For a particle, $\mathbf{p}$ and $\mathbf{v}$ are always parallel to each other.
 
 For computing the total angular momentum of the whole rigid body, we add up the contribution of each particle of the body.
 
-$$\text{Thus} \quad \mathbf{L} = \sum l_i = \sum l_{iz} + \sum \mathbf{OC}_i \times m_i \mathbf{v}_i$$
+Thus $\mathbf{L} = \sum \mathbf{l}_i = \sum \mathbf{l}_{iz} + \sum \mathbf{OC}_i \times m_i \mathbf{v}_i$
 
-We denote by $\mathbf{L}_\perp$ and $\mathbf{L}_z$ the components of $\mathbf{L}$ respectively perpendicular to the z-axis and along the z-axis;
+We denote by $\mathbf{L}_{\perp}$ and $\mathbf{L}_z$ the components of $\mathbf{L}$ respectively perpendicular to the z-axis and along the z-axis;
 
-$$\mathbf{L}_\perp = \sum \mathbf{OC}_i \times m_i \mathbf{v}_i \tag{6.42a}$$
+$$\mathbf{L}_{\perp} = \sum \mathbf{OC}_i \times m_i \mathbf{v}_i \tag{6.42a}$$
 
 where $m_i$ and $\mathbf{v}_i$ are respectively the mass and the velocity of the $i^{\text{th}}$ particle and $C_i$ is the centre of the circle described by the particle;
 
-$$\text{and} \quad \mathbf{L}_z = \sum l_{iz} = \left( \sum m_i r_i^2 \right) w \mathbf{k}$$
+and $\mathbf{L}_z = \sum \mathbf{l}_{iz} = \left( \sum m_i r_i^2 \right) w \mathbf{k}$
 
-$$\text{or} \quad \mathbf{L}_z = I \omega \hat{\mathbf{k}} \tag{6.42b}$$
+or $\mathbf{L}_z = I \omega \hat{\mathbf{k}}$ (6.42b)
 
 The last step follows since the perpendicular distance of the $i^{\text{th}}$ particle from the axis is $r_i$; and by definition the moment of inertia of the body about the axis of rotation is $I = \sum m_i r_i^2$.
 
-$$\text{Note} \quad \mathbf{L} = \mathbf{L}_z + \mathbf{L}_\perp \tag{6.42c}$$
+Note $\mathbf{L} = \mathbf{L}_z + \mathbf{L}_{\perp}$ (6.42c)
 
-The rigid bodies which we have mainly considered in this chapter are symmetric about the axis of rotation, i.e. the axis of rotation is one of their symmetry axes. For such bodies, for a given $\mathbf{OC}_i$, for every particle which has a velocity $\mathbf{v}_i$, there is another particle of velocity $-\mathbf{v}_i$ located diametrically opposite on the circle with centre $C_i$ described by the particle. Together such pairs will contribute zero to $\mathbf{L}_\perp$ and as a result for symmetric bodies $\mathbf{L}_\perp$ is zero, and hence
+The rigid bodies which we have mainly considered in this chapter are symmetric about the axis of rotation, i.e. the axis of rotation is one of their symmetry axes. For such bodies, for a given $\mathbf{OC}_i$, for every particle which has a velocity $\mathbf{v}_i$, there is another particle of velocity $-\mathbf{v}_i$ located diametrically opposite on the circle with centre $C_i$ described by the particle. Together such pairs will contribute zero to $\mathbf{L}_{\perp}$ and as a result for symmetric bodies $\mathbf{L}_{\perp}$ is zero, and hence
 
 $$\mathbf{L} = \mathbf{L}_z = I \omega \hat{\mathbf{k}} \tag{6.42d}$$
 
@@ -1822,31 +1824,35 @@ Reprint 2026-27
 
 PHYSICS
 
-$$\frac{d\mathbf{L}}{dt} = \boldsymbol{\tau}_{ext}$$
+\[
+\frac {d \mathbf {L}}{d t} = \boldsymbol {\tau} _ {e x t}
+\]
 
 11. A rigid body is in mechanical equilibrium if
 
-(1) it is in translational equilibrium, i.e., the total external force on it is zero : $$\sum \mathbf{F}_i = \mathbf{0}$$ , and
+(1) it is in translational equilibrium, i.e., the total external force on it is zero: \(\sum \mathbf{F}_i = \mathbf{0}\), and
 
-(2) it is in rotational equilibrium, i.e. the total external torque on it is zero : $$\sum \boldsymbol{\tau}_i = \sum \mathbf{r}_i \times \mathbf{F}_i = \mathbf{0}$$ .
+(2) it is in rotational equilibrium, i.e. the total external torque on it is zero: \(\sum \tau_{i} = \sum r_{i} \times F_{i} = 0\).
 
 12. The centre of gravity of an extended body is that point where the total gravitational torque on the body is zero.
 
-13. The moment of inertia of a rigid body about an axis is defined by the formula $$I = \sum m_i r_i^2$$ where $$r_i$$ is the perpendicular distance of the $$i$$th point of the body from the axis. The kinetic energy of rotation is $$K = \frac{1}{2} I \omega^2$$ .
+13. The moment of inertia of a rigid body about an axis is defined by the formula \( I = \sum m_{i}r_{i}^{2} \) where \( r_i \) is the perpendicular distance of the \( i \)th point of the body from the axis. The kinetic energy of rotation is \( K = \frac{1}{2} I\omega^2 \).
 
 |  Quantity | Symbols | Dimensions | Units | Remarks  |
 | --- | --- | --- | --- | --- |
-|  Angular velocity | ω | [T⁻¹] | rad s⁻ | v = ω × r  |
-|  Angular momentum | L | [ML² T⁻¹] | J s⁻ | L = r × p  |
-|  Torque | τ | [ML² T⁻²] | N m | τ = r × F  |
-|  Moment of inertia | I | [ML²] | kg m² | I = Σ mᵢ rᵢ²  |
+|  Angular velocity | \( \omega \) | \( [T^{-1}] \) | rad s\( ^{-1} \) | \( v = \omega \times r \)  |
+|  Angular momentum | L | \( [ML^{2} T^{-1}] \) | J s\( ^{-1} \) | \( L = r \times p \)  |
+|  Torque | \( \tau \) | \( [ML^{2} T^{-2}] \) | N m\( ^{-1} \) | \( \tau = r \times F \)  |
+|  Moment of inertia | I | \( [ML^{2}] \) | kg m\( ^{2} \) | \( I = \sum m_{i}r_{i}^{2} \)  |
 
-### POINTS TO PONDER
+# POINTS TO PONDER
 
 1. To determine the motion of the centre of mass of a system no knowledge of internal forces of the system is required. For this purpose we need to know only the external forces on the body.
-2. Separating the motion of a system of particles as the motion of the centre of mass, (i.e., the translational motion of the system) and motion about (i.e. relative to) the centre of mass of the system is a useful technique in dynamics of a system of particles. One example of this technique is separating the kinetic energy of a system of particles K as the kinetic energy of the system about its centre of mass K' and the kinetic energy of the centre of mass MV²/2.
+2. Separating the motion of a system of particles as the motion of the centre of mass, (i.e., the translational motion of the system) and motion about (i.e. relative to) the centre of mass of the system is a useful technique in dynamics of a system of particles. One example of this technique is separating the kinetic energy of a system of particles \( K \) as the kinetic energy of the system about its centre of mass \( K' \) and the kinetic energy of the centre of mass \( MV^2 / 2 \),
 
-$$K = K' + MV^2/2$$
+\[
+K = K ^ {\prime} + M V ^ {2} / 2
+\]
 
 3. Newton's Second Law for finite sized bodies (or systems of particles) is based in Newton's Second Law and also Newton's Third Law for particles.
 4. To establish that the time rate of change of the total angular momentum of a system of particles is the total external torque in the system, we need not only Newton's second law for particles, but also Newton's third law with the provision that the forces between any two particles act along the line joining the particles.
@@ -1862,7 +1868,7 @@ SYSTEMS OF PARTICLES AND ROTATIONAL MOTION
 
 8. The angular momentum $\mathbf{L}$ and the angular velocity $\omega$ are not necessarily parallel vectors. However, for the simpler situations discussed in this chapter when rotation is about a fixed axis which is an axis of symmetry of the rigid body, the relation $\mathbf{L} = I\omega$ holds good, where $I$ is the moment of the inertia of the body about the rotation axis.
 
-## EXERCISES
+# EXERCISES
 
 6.1 Give the location of the centre of mass of a (i) sphere, (ii) cylinder, (iii) ring, and (iv) cube, each of uniform mass density. Does the centre of mass of a body necessarily lie inside the body?
 6.2 In the HCl molecule, the separation between the nuclei of the two atoms is about \(1.27\AA\) \((1\AA = 10^{-10}\mathrm{m})\) . Find the approximate location of the CM of the molecule, given that a chlorine atom is about 35.5 times as massive as a hydrogen atom and nearly all the mass of an atom is concentrated in its nucleus.

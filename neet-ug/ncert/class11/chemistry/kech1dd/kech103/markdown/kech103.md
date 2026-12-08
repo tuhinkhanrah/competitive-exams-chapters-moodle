@@ -14,7 +14,7 @@ After studying this Unit, you will be able to
 - • understand the Periodic Law;
 - • understand the significance of atomic number and electronic configuration as the basis for periodic classification;
 - • name the elements with  $Z > 100$  according to IUPAC nomenclature;
-- • classify elements into  $s, p, d$ ,  $f$  blocks and learn their main characteristics;
+- • classify elements into  $s, p, d, f$  blocks and learn their main characteristics;
 - • recognise the periodic trends in physical and chemical properties of elements;
 - • compare the reactivity of elements and correlate it with their occurrence in nature;
 - • explain the relationship between ionization enthalpy and metallic character;
@@ -141,13 +141,13 @@ physical and chemical properties of elements and their compounds.
 
 Numerous forms of Periodic Table have been devised from time to time. Some forms emphasise chemical reactions and valence, whereas others stress the electronic configuration of elements. A modern version, the so-called "**long form**" of the **Periodic Table** of the elements (Fig. 3.2), is the most convenient and widely used. The horizontal rows (which Mendeleev called **series**) are called **periods** and the vertical columns, **groups**. Elements having similar outer electronic configurations in their atoms are arranged in vertical columns, referred to as **groups** or **families**. According to the recommendation of International Union of Pure and Applied Chemistry (IUPAC), the groups are numbered from 1 to 18 replacing the older notation of groups IA ... VIIA, VIII, IB ... VIIB and 0.
 
-There are altogether seven periods. The period number corresponds to the highest principal quantum number ($n$) of the elements in the period. The first period contains 2 elements. The subsequent periods consists of 8, 8, 18, 18 and 32 elements, respectively. The seventh period is incomplete and like the sixth period would have a theoretical maximum (on the basis of quantum numbers) of 32 elements. In this form of the Periodic Table, 14 elements of both sixth and seventh periods (lanthanoids and actinoids, respectively) are placed in separate panels at the bottom$^{\*}$.
+There are altogether seven periods. The period number corresponds to the highest principal quantum number ($n$) of the elements in the period. The first period contains 2 elements. The subsequent periods consists of 8, 8, 18, 18 and 32 elements, respectively. The seventh period is incomplete and like the sixth period would have a theoretical maximum (on the basis of quantum numbers) of 32 elements. In this form of the Periodic Table, 14 elements of both sixth and seventh periods (lanthanoids and actinoids, respectively) are placed in separate panels at the bottom\*.
 
 ### 3.4 NOMENCLATURE OF ELEMENTS WITH ATOMIC NUMBERS > 100
 
 The naming of the new elements had been traditionally the privilege of the discoverer (or discoverers) and the suggested name was ratified by the IUPAC. In recent years this has led to some controversy. The new elements with very high atomic numbers are so unstable that only minute quantities, sometimes only
 
-$^{\*}$ Glenn T. Seaborg's work in the middle of the 20$^{th}$ century starting with the discovery of plutonium in 1940, followed by those of all the transuranium elements from 94 to 102 led to reconfiguration of the periodic table placing the actinoids below the lanthanoids. In 1951, Seaborg was awarded the **Nobel Prize** in chemistry for his work. Element 106 has been named Seaborgium (Sg) in his honour.
+\* Glenn T. Seaborg's work in the middle of the 20$^{th}$ century starting with the discovery of plutonium in 1940, followed by those of all the transuranium elements from 94 to 102 led to reconfiguration of the periodic table placing the actinoids below the lanthanoids. In 1951, Seaborg was awarded the **Nobel Prize** in chemistry for his work. Element 106 has been named Seaborgium (Sg) in his honour.
 
 Reprint 2026-27
 
@@ -233,11 +233,11 @@ What would be the IUPAC name and symbol for the element with atomic number 120?
 
 From Table 3.4, the roots for 1, 2 and 0 are un, bi and nil, respectively. Hence, the symbol and the name respectively are Ubn and unbinilium.
 
-### 3.5 ELECTRONIC CONFIGURATIONS OF ELEMENTS AND THE PERIODIC TABLE
+# **3.5 ELECTRONIC CONFIGURATIONS OF ELEMENTS AND THE PERIODIC TABLE**
 
 In the preceding unit we have learnt that an electron in an atom is characterised by a set of four quantum numbers, and the principal quantum number ($n$) defines the main energy level known as **shell**. We have also studied about the filling of electrons into different subshells, also referred to as **orbitals** ($s$, $p$, $d$, $f$) in an atom. The distribution of electrons into orbitals of an atom is called its **electronic configuration**. An element's location in the Periodic Table reflects the quantum numbers of the last orbital filled. In this section we will observe a direct connection between the electronic configurations of the elements and the long form of the Periodic Table.
 
-#### (a) Electronic Configurations in Periods
+# **(a) Electronic Configurations in Periods**
 
 The period indicates the value of $n$ for the outermost or valence shell. In other words, successive period in the Periodic Table is associated with the filling of the next higher principal energy level ($n = 1$, $n = 2$, etc.). It can
 
@@ -742,7 +742,7 @@ N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺ and Al³⁺
 
 Hint : Requirements for comparison purposes.
 
-3.15 Energy of an electron in the ground state of the hydrogen atom is -2.18×10⁻¹⁸ J. Calculate the ionization enthalpy of atomic hydrogen in terms of J mol⁻¹.
+3.15 Energy of an electron in the ground state of the hydrogen atom is -2.18×10⁻¹⁸J. Calculate the ionization enthalpy of atomic hydrogen in terms of J mol⁻¹.
 
 Hint: Apply the idea of mole concept to derive the answer.
 

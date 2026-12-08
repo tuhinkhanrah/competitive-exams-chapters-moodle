@@ -252,8 +252,6 @@ Gause's '*Competitive Exclusion Principle*' states that two closely related spec
 
 Reprint 2026-27
 
-![img-12.jpeg](img-12.jpeg)
-
 BIOLOGY
 
 evolved in so many taxonomic groups from plants to higher vertebrates. Many parasites have evolved to be host-specific (they can parasitise only a single species of host) in such a way that both host and the parasite tend to co-evolve; that is, if the host evolves special mechanisms for rejecting or resisting the parasite, the parasite has to evolve mechanisms to counteract and neutralise them, in order to be successful with the same host species. In accordance with their life styles, parasites evolved special adaptations such as the loss of unnecessary sense organs, presence of adhesive organs or suckers to cling on to the host, loss of digestive system and high reproductive capacity. The life cycles of parasites are often complex, involving one or two intermediate hosts or vectors to facilitate parasitisation of its primary host. The human liver fluke (a trematode parasite) depends on two intermediate hosts (a snail and a fish) to complete its life cycle. The malarial parasite needs a vector (mosquito) to spread to other hosts. Majority of the parasites harm the host; they may reduce the survival, growth and reproduction of the host and reduce its population density. They might render the host more vulnerable to predation by making it physically weak. *Do you believe that an ideal parasite should be able to thrive within the host without harming it? Then why didn't natural selection lead to the evolution of such totally harmless parasites?*
@@ -270,17 +268,17 @@ Reprint 2026-27
 
 ORGANISMS AND POPULATIONS
 
-![img-13.jpeg](img-13.jpeg)
+![img-12.jpeg](img-12.jpeg)
 
 bird detecting the foreign eggs and ejecting them from the nest. Try to follow the movements of the cuckoo (koel) and the crow in your neighborhood park during the breeding season (spring to summer) and watch brood parasitism in action.
 
 (iv) Commensalism: This is the interaction in which one species benefits and the other is neither harmed nor benefited. An orchid growing as an epiphyte on a mango branch, and barnacles growing on the back of a whale benefit while neither the mango tree nor the whale derives any apparent benefit. The cattle egret and grazing cattle in close association, a sight you are most likely to catch if you live in farmed rural areas, is a classic example of commensalism. The egrets always forage close to where the cattle are grazing because the cattle, as they move, stir up and flush out insects from the vegetation that otherwise might be difficult for the egrets to find and catch. Another example of commensalism is the interaction between sea anemone that has stinging tentacles and the clown fish that lives among them. The fish gets protection from predators which stay away from the stinging tentacles. The anemone does not appear to derive any benefit by hosting the clown fish.
 
-![img-14.jpeg](img-14.jpeg)
+![img-13.jpeg](img-13.jpeg)
 
 (a)
 
-![img-15.jpeg](img-15.jpeg)
+![img-14.jpeg](img-14.jpeg)
 
 (b)
 
@@ -302,7 +300,7 @@ Orchids show a bewildering diversity of floral patterns many of which have evolv
 
 operates. If the female bee's colour patterns change even slightly for any reason during evolution, pollination success will be reduced unless the orchid flower co-evolves to maintain the resemblance of its petal to the female bee.
 
-![img-16.jpeg](img-16.jpeg)
+![img-15.jpeg](img-15.jpeg)
 
 **Figure 11.5** Showing bee-a pollinator on orchid flower
 
@@ -312,7 +310,7 @@ Reprint 2026-27
 
 ORGANISMS AND POPULATIONS
 
-![img-17.jpeg](img-17.jpeg)
+![img-16.jpeg](img-16.jpeg)
 
 ## SUMMARY
 

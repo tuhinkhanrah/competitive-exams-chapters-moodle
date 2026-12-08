@@ -12,7 +12,7 @@ Following this, there was intense experimentation. In 1864, the laws obeyed by e
 
 Reprint 2026-27
 
-# Physics
+Physics
 
 James Maxwell who then realised that light was electromagnetic waves. Radio waves were discovered by Hertz, and produced by J.C.Bose and G. Marconi by the end of the 19th century. A remarkable scientific and technological progress took place in the 20th century. This was due to our increased understanding of electromagnetism and the invention of devices for production, amplification, transmission and detection of electromagnetic waves.
 
@@ -115,7 +115,7 @@ where \( q \) is the value of the charge on a carrier. Now \( nq\mathbf{v}_d \) 
 \begin{array}{l} \mathbf {F} = \left[ \left(n q \mathbf {v} _ {d}\right) l A \right] \times \mathbf {B} = [ \mathbf {j} A l ] \times \mathbf {B} \\ = I \mathbf {I} \times \mathbf {B} \end{array} \tag {4.4}
 \]
 
-where \(\mathbf{l}\) is a vector of magnitude \(l\), the length of the rod, and with a direction identical to the current \(I\). Note that the current \(I\) is not a vector. In the last step leading to Eq. (4.4), we have transferred the vector sign from \(\mathbf{j}\) to \(\mathbf{l}\).
+where \( l \) is a vector of magnitude \( l \), the length of the rod, and with a direction identical to the current \( I \). Note that the current \( I \) is not a vector. In the last step leading to Eq. (4.4), we have transferred the vector sign from \( j \) to \( l \).
 
 Equation (4.4) holds for a straight rod. In this equation, \(\mathbf{B}\) is the external magnetic field. It is not the field produced by the current-carrying rod. If the wire has an arbitrary shape we can calculate the Lorentz force on it by considering it as a collection of linear strips \(\mathrm{d}\mathbf{l}_j\) and summing
 
@@ -918,7 +918,7 @@ In this section, we shall consider the elementary magnetic element: the current 
 B = \frac {\mu_ {0} I R ^ {2}}{2 (x ^ {2} + R ^ {2}) ^ {3 / 2}}
 \]
 
-and its direction is along the axis and given by the right-hand thumb rule (Fig. 4.10). Here, \( x \) is the distance along the axis from the centre of the loop. For \( x >> R \), we may drop the \( R^2 \) term in the denominator. Thus,
+and its direction is along the axis and given by the right-hand thumb rule (Fig. 4.10). Here, x is the distance along the axis from the centre of the loop. For  \( x \gg R \) , we may drop the  \( R^{2} \)  term in the denominator. Thus,
 
 \[
 B = \frac {\mu_ {0} I R ^ {2}}{2 x ^ {3}}
@@ -1207,9 +1207,9 @@ Reprint 2026-27
 |  Physical Quantity | Symbol | Nature | Dimensions | Units | Remarks  |
 | --- | --- | --- | --- | --- | --- |
 |  Permeability of free space | μ₀ | Scalar | [MLT⁻²A⁻²] | T m A⁻¹ | 4π × 10⁻⁷ T m A⁻¹  |
-|  Magnetic Field | **B** | Vector | [M T⁻²A⁻¹] | T (telsa) |   |
-|  Magnetic Moment | **m** | Vector | [L²A] | A m² or J/T |   |
-|  Torsion Constant | *k* | Scalar | [M L²T⁻²] | N m rad⁻¹ | Appears in MCG  |
+|  Magnetic Field | B | Vector | [M T⁻²A⁻¹] | T (telsa) |   |
+|  Magnetic Moment | m | Vector | [L²A] | A m² or J/T |   |
+|  Torsion Constant | k | Scalar | [M L²T⁻²] | N m rad⁻¹ | Appears in MCG  |
 
 ### POINTS TO PONDER
 
@@ -1220,15 +1220,15 @@ When currents vary with time Newton's third law is valid only if momentum carrie
 
 $$\mathbf{F} = q (\mathbf{v} \times \mathbf{B} + \mathbf{E})$$
 
-This velocity dependent force has occupied the attention of some of the greatest scientific thinkers. If one switches to a frame with instantaneous velocity **v**, the magnetic part of the force vanishes. The motion of the charged particle is then explained by arguing that there exists an appropriate electric field in the new frame. We shall not discuss the details of this mechanism. However, we stress that the resolution of this paradox implies that electricity and magnetism are linked phenomena (*electromagnetism*) and that the Lorentz force expression *does not* imply a universal preferred frame of reference in nature.
+This velocity dependent force has occupied the attention of some of the greatest scientific thinkers. If one switches to a frame with instantaneous velocity v, the magnetic part of the force vanishes. The motion of the charged particle is then explained by arguing that there exists an appropriate electric field in the new frame. We shall not discuss the details of this mechanism. However, we stress that the resolution of this paradox implies that electricity and magnetism are linked phenomena (electromagnetism) and that the Lorentz force expression does not imply a universal preferred frame of reference in nature.
 
 4. Ampere's Circuital law is not independent of the Biot-Savart law. It can be derived from the Biot-Savart law. Its relationship to the Biot-Savart law is similar to the relationship between Gauss's law and Coulomb's law.
 
 ## EXERCISES
 
-4.1 A circular coil of wire consisting of 100 turns, each of radius 8.0 cm carries a current of 0.40 A. What is the magnitude of the magnetic field **B** at the centre of the coil?
-4.2 A long straight wire carries a current of 35 A. What is the magnitude of the field **B** at a point 20 cm from the wire?
-4.3 A long straight wire in the horizontal plane carries a current of 50 A in north to south direction. Give the magnitude and direction of **B** at a point 2.5 m east of the wire.
+4.1 A circular coil of wire consisting of 100 turns, each of radius 8.0 cm carries a current of 0.40 A. What is the magnitude of the magnetic field B at the centre of the coil?
+4.2 A long straight wire carries a current of 35 A. What is the magnitude of the field B at a point 20 cm from the wire?
+4.3 A long straight wire in the horizontal plane carries a current of 50 A in north to south direction. Give the magnitude and direction of B at a point 2.5 m east of the wire.
 
 134
 

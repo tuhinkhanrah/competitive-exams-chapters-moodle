@@ -141,7 +141,7 @@ Reprint 2026-27
 
 PHYSICS
 
-$kx +$ constant. Thus, the shape of the wave (at any fixed instant) as a function of $x$ is a sine wave. Similarly, take a fixed location, say $x = x_0$. Then, the argument of the sine function in Equation (14.2) is constant $-\omega t$. The displacement $y$, at a fixed location, thus, varies sinusoidally with time. That is, the constituents of the medium at different positions execute simple harmonic motion. Finally, as $t$ increases, $x$ must increase in the positive direction to keep $kx - \omega t + \phi$ constant. Thus, Eq. (14.2) represents a sinusoidal (harmonic) wave travelling along the positive direction of the $x$-axis. On the other hand, a function
+$kx + \text{constant}$. Thus, the shape of the wave (at any fixed instant) as a function of $x$ is a sine wave. Similarly, take a fixed location, say $x = x_0$. Then, the argument of the sine function in Equation (14.2) is constant $-\omega t$. The displacement $y$, at a fixed location, thus, varies sinusoidally with time. That is, the constituents of the medium at different positions execute simple harmonic motion. Finally, as $t$ increases, $x$ must increase in the positive direction to keep $kx - \omega t + \phi$ constant. Thus, Eq. (14.2) represents a sinusoidal (harmonic) wave travelling along the positive direction of the $x$-axis. On the other hand, a function
 
 $$y(x,t) = a \sin(kx + \omega t + \phi) \tag{14.4}$$
 
@@ -311,7 +311,7 @@ the shape of the wave at two instants of time, which differ by a small time inte
 
 Fig. 14.8 Progression of a harmonic wave from time t to  \( t + \Delta t \) . where  \( \Delta t \)  is a small interval. The wave pattern as a whole shifts to the right. The crest of the wave (or a point with any fixed phase) moves right by the distance  \( \Delta x \)  in time  \( \Delta t \) .
 
-distance  \( \Delta x \)  in time  \( \Delta t \) . The speed of the wave is then  \( \Delta x/\Delta t \) . We can put the dot ( \( \bullet \) ) on a point with any other phase. It will move with the same speed v (otherwise the wave pattern will not remain fixed). The motion of a fixed phase point on the wave is given by
+distance \(\Delta x\) in time \(\Delta t\). The speed of the wave is then \(\Delta x / \Delta t\). We can put the dot (●) on a point with any other phase. It will move with the same speed \(\nu\) (otherwise the wave pattern will not remain fixed). The motion of a fixed phase point on the wave is given by
 
 \[
 k x - \omega t = \text { constant } \tag {14.10}
@@ -1131,9 +1131,9 @@ PHYSICS
 
 14.5 You have learnt that a travelling wave in one dimension is represented by a function $y = f(x, t)$ where $x$ and $t$ must appear in the combination $x - vt$ or $x + vt$, i.e. $y = f(x \pm vt)$. Is the converse true? Examine if the following functions for $y$ can possibly represent a travelling wave:
 
-(a) \((x - vt)^2\)
-(b) \(\log [(x + vt) / x_0]\)
-(c) \(1 / (x + vt)\)
+(a) $(x - vt)^2$
+(b) $\log [(x + vt)/x_0]$
+(c) $1/(x + vt)$
 
 14.6 A bat emits ultrasonic sound of frequency \(1000\mathrm{kHz}\) in air. If the sound meets a water surface, what is the wavelength of (a) the reflected sound, (b) the transmitted sound? Speed of sound in air is \(340\mathrm{ms}^{-1}\) and in water \(1486\mathrm{ms}^{-1}\).
 14.7 A hospital uses an ultrasonic scanner to locate tumours in a tissue. What is the wavelength of sound in the tissue in which the speed of sound is \(1.7\mathrm{km~s^{-1}}\) ? The operating frequency of the scanner is \(4.2\mathrm{MHz}\)
@@ -1167,7 +1167,7 @@ where $x$ and $y$ are in cm and $t$ in s. Calculate the phase difference between
 
 $$y(x, t) = 0.06 \sin \left(\frac{2\pi}{3} x\right) \cos (120 \pi t)$$
 
-where $x$ and $y$ are in m and $t$ in s. The length of the string is $1.5 \text{ m}$ and its mass is $3.0 \times 10^{-2} \text{ kg}$.
+where $x$ and $y$ are in m and $t$ in s. The length of the string is $1.5 \, \text{m}$ and its mass is $3.0 \times 10^{-2} \, \text{kg}$.
 
 Answer the following:
 

@@ -20,23 +20,23 @@ is not merely of theoretical or academic interest but also of practical utility.
 
 The discovery and understanding of electromagnetic induction are based on a long series of experiments carried out by Faraday and Henry. We shall now describe some of these experiments.
 
-# Experiment 6.1
+### Experiment 6.1
 
-Figure 6.1 shows a coil C₁* connected to a galvanometer G. When the North-pole of a bar magnet is pushed towards the coil, the pointer in the galvanometer deflects, indicating the presence of electric current in the coil. The deflection lasts as long as the bar magnet is in motion. The galvanometer does not show any deflection when the magnet is held stationary. When the magnet is pulled away from the coil, the galvanometer shows deflection in the opposite direction, which indicates reversal of the current's direction. Moreover, when the South-pole of the bar magnet is moved towards or away from the coil, the deflections in the galvanometer are opposite to that observed with the North-pole for similar movements. Further, the deflection (and hence current) is found to be larger when the magnet is pushed towards or pulled away from the coil faster. Instead, when the bar magnet is held fixed and the coil C₁ is moved towards or away from the magnet, the same effects are observed. It shows that it is the relative motion between the magnet and the coil that is responsible for generation (induction) of electric current in the coil.
+Figure 6.1 shows a coil $C_1^*$ connected to a galvanometer G. When the North-pole of a bar magnet is pushed towards the coil, the pointer in the galvanometer deflects, indicating the presence of electric current in the coil. The deflection lasts as long as the bar magnet is in motion. The galvanometer does not show any deflection when the magnet is held stationary. When the magnet is pulled away from the coil, the galvanometer shows deflection in the opposite direction, which indicates reversal of the current's direction. Moreover, when the South-pole of the bar magnet is moved towards or away from the coil, the deflections in the galvanometer are opposite to that observed with the North-pole for similar movements. Further, the deflection (and hence current) is found to be larger when the magnet is pushed towards or pulled away from the coil faster. Instead, when the bar magnet is held fixed and the coil $C_1$ is moved towards or away from the magnet, the same effects are observed. It shows that *it is the relative motion between the magnet and the coil that is responsible for generation (induction) of electric current in the coil.*
 
-# Experiment 6.2
+### Experiment 6.2
 
-In Fig. 6.2 the bar magnet is replaced by a second coil C₂ connected to a battery. The steady current in the coil C₂ produces a steady magnetic field. As coil C₂ is
+In Fig. 6.2 the bar magnet is replaced by a second coil $C_2$ connected to a battery. The steady current in the coil $C_2$ produces a steady magnetic field. As coil $C_2$ is
 
 ![img-1.jpeg](img-1.jpeg)
 
-Josheph Henry (1797 – 1878) American experimental physicist, professor at Princeton University and first director of the Smithsonian Institution. He made important improvements in electromagnets by winding coils of insulated wire around iron pole pieces and invented an electromagnetic motor and a new, efficient telegraph. He discovered self-induction and investigated how currents in one circuit induce currents in another.
+**Josheph Henry (1797 – 1878)** American experimental physicist, professor at Princeton University and first director of the Smithsonian Institution. He made important improvements in electromagnets by winding coils of insulated wire around iron pole pieces and invented an electromagnetic motor and a new, efficient telegraph. He discovered self-induction and investigated how currents in one circuit induce currents in another.
 
 JOSEPH HENRY (1797 – 1878)
 
 ![img-2.jpeg](img-2.jpeg)
 
-FIGURE 6.1 When the bar magnet is pushed towards the coil, the pointer in the galvanometer G deflects.
+**FIGURE 6.1** When the bar magnet is pushed towards the coil, the pointer in the galvanometer G deflects.
 
 * Wherever the term 'coil' or 'loop' is used, it is assumed that they are made up of conducting material and are prepared using wires which are coated with insulating material.
 
@@ -296,8 +296,6 @@ Since x is changing with time, the rate of change of flux  \( \Phi_{B} \)  will 
 
 Reprint 2026-27
 
-EXAMPLE 6.5
-
 Electromagnetic Induction
 
 where we have used dx/dt = -v which is the speed of the conductor PQ. The induced emf Blv is called motional emf. Thus, we are able to produce induced emf by moving a conductor instead of varying the magnetic field, that is, by changing the magnetic flux enclosed by the circuit.
@@ -338,29 +336,41 @@ Method I
 
 As the rod is rotated, free electrons in the rod move towards the outer end due to Lorentz force and get distributed over the ring. Thus, the resulting separation of charges produces an emf across the ends of the rod. At a certain value of emf, there is no more flow of electrons and a steady state is reached. Using Eq. (6.5), the magnitude of the emf generated across a length dr of the rod as it moves at right angles to the magnetic field is given by
 
-$$\mathrm{d}\varepsilon = Bv\mathrm{d}r. \text{ Hence,}$$
+\[
+\mathrm{d} \varepsilon = B v \mathrm{d} r. \text { Hence },
+\]
 
-$$\varepsilon = \int \mathrm{d}\varepsilon = \int_{0}^{R} Bv\mathrm{d}r = \int_{0}^{R} B\omega r\mathrm{d}r = \frac{B\omega R^2}{2}$$
+\[
+\varepsilon = \int d \varepsilon = \int_ {0} ^ {R} B v d r = \int_ {0} ^ {R} B \omega r d r = \frac {B \omega R ^ {2}}{2}
+\]
 
-Note that we have used $v = \omega r$. This gives
+Note that we have used \( v = \omega r \). This gives
 
-$$\varepsilon = \frac{1}{2} \times 1.0 \times 2\pi \times 50 \times (l^2)$$
+\[
+\varepsilon = \frac {1}{2} \times 1. 0 \times 2 \pi \times 5 0 \times (1 ^ {2})
+\]
 
-$$= 157 \text{ V}$$
+\[
+= 1 5 7 \mathrm{V}
+\]
 
 Method II
 
-To calculate the emf, we can imagine a closed loop OPQ in which point O and P are connected with a resistor R and OQ is the rotating rod. The potential difference across the resistor is then equal to the induced emf and equals $B \times$ (rate of change of area of loop). If $\theta$ is the angle between the rod and the radius of the circle at P at time t, the area of the sector OPQ is given by
+To calculate the emf, we can imagine a closed loop OPQ in which point O and P are connected with a resistor R and OQ is the rotating rod. The potential difference across the resistor is then equal to the induced emf and equals  \( B \times (\text{rate of change of area of loop}) \) . If  \( \theta \)  is the angle between the rod and the radius of the circle at P at time t, the area of the sector OPQ is given by
 
-$$\pi R^2 \times \frac{\theta}{2\pi} = \frac{1}{2} R^2 \theta$$
+\[
+\pi R ^ {2} \times \frac {\theta}{2 \pi} = \frac {1}{2} R ^ {2} \theta
+\]
 
-where R is the radius of the circle. Hence, the induced emf is
+where \(R\) is the radius of the circle. Hence, the induced emf is
 
-$$\varepsilon = B \times \frac{\mathrm{d}}{\mathrm{d}t} \left[ \frac{1}{2} R^2 \theta \right] = \frac{1}{2} B R^2 \frac{\mathrm{d}\theta}{\mathrm{d}t} = \frac{B\omega R^2}{2}$$
+\[
+\varepsilon = B \times \frac {\mathrm{d}}{\mathrm{d} t} \left[ \frac {1}{2} R ^ {2} \theta \right] = \frac {1}{2} B R ^ {2} \frac {\mathrm{d} \theta}{\mathrm{d} t} = \frac {B \omega R ^ {2}}{2}
+\]
 
-[Note: $\frac{\mathrm{d}\theta}{\mathrm{d}t} = \omega = 2\pi\nu$]
+[Note: \(\frac{\mathrm{d}\theta}{\mathrm{d}t} = \omega = 2\pi \nu ]\)
 
-This expression is identical to the expression obtained by Method I and we get the same value of $\varepsilon$.
+This expression is identical to the expression obtained by Method I and we get the same value of \(\varepsilon\).
 
 EXAMPLE 6.6
 
@@ -378,7 +388,7 @@ A wheel with 10 metallic spokes each 0.5 m long is rotated with a speed of 120 r
 
 Induced emf = $(1/2) \omega B R^2$
 
-$$\begin{aligned} &= (1/2) \times 4\pi \times 0.4 \times 10^{-4} \times (0.5)^2 \\ &= 6.28 \times 10^{-5} \text{ V} \end{aligned}$$
+$$\begin{array}{l} = (1/2) \times 4\pi \times 0.4 \times 10^{-4} \times (0.5)^2 \\ = 6.28 \times 10^{-5} \text{ V} \end{array}$$
 
 The number of spokes is immaterial because the emf's across the spokes are in parallel.
 
@@ -596,35 +606,28 @@ Reprint 2026-27
 
 Physics
 
-Interactive animation on ac generator: http://micro.magnet.lsu.edu/electromag/java/generator/ac.html
+Interactive animation on ac generator:
+http://micro.magnet.lsu.edu/electromag/java/generator/ac.html
 
 EXAMPLE 6.9
 
-\[
-\begin{array}{l} = \frac {1}{2} \left(\mu_ {0} n ^ {2} A l\right) \left(\frac {B}{\mu_ {0} n}\right) ^ {2} \quad [ \text { from   Eq.   (6.15) } ] \\ = \frac {1}{2 \mu_ {0}} B ^ {2} A l \\ \end{array}
-\]
+$$\begin{array}{l} = \frac{1}{2} (\mu_0 n^2 Al) \left( \frac{B}{\mu_0 n} \right)^2 \quad [\text{from Eq. (6.15)}] \\ = \frac{1}{2\mu_0} B^2 Al \end{array}$$
 
 (b) The magnetic energy per unit volume is,
 
-\[
-\begin{array}{l} u _ {B} = \frac {U _ {B}}{V} \quad (\text { where   } V \text {   is   volume   that   contains   flux }) \\ = \frac {U _ {B}}{A l} \\ = \frac {B ^ {2}}{2 \mu_ {0}} \tag {6.18} \\ \end{array}
-\]
+$$\begin{array}{l} u_B = \frac{U_B}{V} \quad (\text{where } V \text{ is volume that contains flux}) \\ = \frac{U_B}{Al} \\ = \frac{B^2}{2\mu_0} \tag{6.18} \end{array}$$
 
 We have already obtained the relation for the electrostatic energy stored per unit volume in a parallel plate capacitor (refer to Chapter 2, Eq. 2.73),
 
-\[
-u _ {E} = \frac {1}{2} \varepsilon_ {0} E ^ {2} \tag {2.73}
-\]
+$$u_E = \frac{1}{2} \varepsilon_0 E^2 \tag{2.73}$$
 
 In both the cases energy is proportional to the square of the field strength. Equations (6.18) and (2.73) have been derived for special cases: a solenoid and a parallel plate capacitor, respectively. But they are general and valid for any region of space in which a magnetic field or/and an electric field exist.
-
-PHYSICS
 
 ![img-15.jpeg](img-15.jpeg)
 
 FIGURE 6.13 AC Generator
 
-### 6.8 AC GENERATOR
+## 6.8 AC GENERATOR
 
 The phenomenon of electromagnetic induction has been technologically exploited in many ways. An exceptionally important application is the generation of alternating currents (ac). The modern ac generator with a typical output capacity of 100 MW is a highly evolved machine. In this section, we shall describe the basic principles behind this machine. The Yugoslav inventor Nicola Tesla is credited with the development of the machine. As was pointed out in Section 6.3, one method to induce an emf or current in a loop is through a change in the loop's orientation or a change in its effective area. As the coil rotates in a magnetic field B, the effective area of the loop (the face perpendicular to the field) is A cos θ, where θ is the angle between A and B. This method of producing a flux change is the principle of operation of a
 
@@ -696,69 +699,67 @@ Reprint 2026-27
 
 Electromagnetic Induction
 
-## SUMMARY
+# SUMMARY
 
-1. The magnetic flux through a surface of area \(\mathbf{A}\) placed in a uniform magnetic field \(\mathbf{B}\) is defined as,
+1. The magnetic flux through a surface of area $\mathbf{A}$ placed in a uniform magnetic field $\mathbf{B}$ is defined as,
 
-\[
-\Phi_ {\mathrm{B}} = \mathbf {B}. \mathbf {A} = B A \cos \theta
-\]
+$$
+\Phi_{\mathrm{B}} = \mathbf{B} \cdot \mathbf{A} = BA \cos \theta
+$$
 
-where \(\theta\) is the angle between \(\mathbf{B}\) and \(\mathbf{A}\).
+where $\theta$ is the angle between $\mathbf{B}$ and $\mathbf{A}$.
 
-2. Faraday's laws of induction imply that the emf induced in a coil of \( N \) turns is directly related to the rate of change of flux through it,
+2. Faraday's laws of induction imply that the emf induced in a coil of $N$ turns is directly related to the rate of change of flux through it,
 
-\[
-\varepsilon = - N \frac {\mathrm{d} \Phi_ {\mathrm{B}}}{\mathrm{d} t}
-\]
+$$
+\varepsilon = -N \frac{\mathrm{d}\Phi_{\mathrm{B}}}{\mathrm{d}t}
+$$
 
-Here \(\Phi_{\mathrm{B}}\) is the flux linked with one turn of the coil. If the circuit is closed, a current \(I = \varepsilon / R\) is set up in it, where \(R\) is the resistance of the circuit.
+Here $\Phi_{\mathrm{B}}$ is the flux linked with one turn of the coil. If the circuit is closed, a current $I = \varepsilon/R$ is set up in it, where $R$ is the resistance of the circuit.
 
 3. Lenz's law states that the polarity of the induced emf is such that it tends to produce a current which opposes the change in magnetic flux that produces it. The negative sign in the expression for Faraday's law indicates this fact.
+4. When a metal rod of length $l$ is placed normal to a uniform magnetic field $B$ and moved with a velocity $v$ perpendicular to the field, the induced emf (called motional emf) across its ends is
 
-4. When a metal rod of length \( l \) is placed normal to a uniform magnetic field \( B \) and moved with a velocity \( v \) perpendicular to the field, the induced emf (called motional emf) across its ends is
+$$
+\varepsilon = Blv
+$$
 
-\[
-\varepsilon = B l v
-\]
-
-5. Inductance is the ratio of the flux-linkage to current. It is equal to \( N\Phi / I \).
-
+5. Inductance is the ratio of the flux-linkage to current. It is equal to $N\Phi/I$.
 6. A changing current in a coil (coil 2) can induce an emf in a nearby coil (coil 1). This relation is given by,
 
-\[
-\varepsilon_ {1} = - M _ {1 2} \frac {\mathrm{d} I _ {2}}{\mathrm{d} t}
-\]
+$$
+\varepsilon_1 = -M_{12} \frac{\mathrm{d}I_2}{\mathrm{d}t}
+$$
 
-The quantity \( M_{12} \) is called mutual inductance of coil 1 with respect to coil 2. One can similarly define \( M_{21} \). There exists a general equality,
+The quantity $M_{12}$ is called mutual inductance of coil 1 with respect to coil 2. One can similarly define $M_{21}$. There exists a general equality,
 
-\[
-M _ {1 2} = M _ {2 1}
-\]
+$$
+M_{12} = M_{21}
+$$
 
 7. When a current in a coil changes, it induces a back emf in the same coil. The self-induced emf is given by,
 
-\[
-\varepsilon = - L \frac {\mathrm{d} I}{\mathrm{d} t}
-\]
+$$
+\varepsilon = -L \frac{\mathrm{d}I}{\mathrm{d}t}
+$$
 
-L is the self-inductance of the coil. It is a measure of the inertia of the coil against the change of current through it.
+$L$ is the self-inductance of the coil. It is a measure of the inertia of the coil against the change of current through it.
 
-8. The self-inductance of a long solenoid, the core of which consists of a magnetic material of relative permeability \(\mu_{r}\), is given by
+8. The self-inductance of a long solenoid, the core of which consists of a magnetic material of relative permeability $\mu_r$, is given by
 
-\[
-L = \mu_ {r} \mu_ {0} n ^ {2} A l
-\]
+$$
+L = \mu_r \mu_0 n^2 A l
+$$
 
-where \( A \) is the area of cross-section of the solenoid, \( l \) its length and \( n \) the number of turns per unit length.
+where $A$ is the area of cross-section of the solenoid, $l$ its length and $n$ the number of turns per unit length.
 
-9. In an ac generator, mechanical energy is converted to electrical energy by virtue of electromagnetic induction. If coil of \( N \) turn and area \( A \) is rotated at \( v \) revolutions per second in a uniform magnetic field \( B \), then the motional emf produced is
+9. In an ac generator, mechanical energy is converted to electrical energy by virtue of electromagnetic induction. If coil of $N$ turn and area $A$ is rotated at $v$ revolutions per second in a uniform magnetic field $B$, then the motional emf produced is
 
-\[
-\varepsilon = N B A (2 \pi v) \sin (2 \pi v t)
-\]
+$$
+\varepsilon = NBA (2\pi v) \sin (2\pi v t)
+$$
 
-where we have assumed that at time \( t = 0 \) s, the coil is perpendicular to the field.
+where we have assumed that at time $t = 0$ s, the coil is perpendicular to the field.
 
 173
 

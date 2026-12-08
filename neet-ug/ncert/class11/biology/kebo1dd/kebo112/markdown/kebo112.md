@@ -101,7 +101,7 @@ What then is the process by which organisms can carry out complete oxidation of 
 
 ![img-2.jpeg](img-2.jpeg)
 
-Figure 12.2 Major pathways of anaerobic respiration
+**Figure 12.2** Major pathways of anaerobic respiration
 
 Reprint 2026-27
 

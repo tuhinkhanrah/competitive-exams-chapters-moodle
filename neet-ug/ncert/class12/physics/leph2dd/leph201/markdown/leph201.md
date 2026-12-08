@@ -149,9 +149,9 @@ $$\mathrm{B}'\mathrm{P} = -v, \mathrm{FP} = -f, \mathrm{BP} = -u$$
 
 Using these in Eq. (9.6), we get
 
-$$\frac{-v + f}{-f} = \frac{-v}{-u}$$
+$$\frac{-v+f}{-f} = \frac{-v}{-u}$$
 
-$$\text{or } \frac{v - f}{f} = \frac{v}{u}$$
+$$\text{or } \frac{v-f}{f} = \frac{v}{u}$$
 
 $$\frac{v}{f} = 1 + \frac{v}{u}$$
 
@@ -350,21 +350,23 @@ Reprint 2026-27
 
 ![img-15.jpeg](img-15.jpeg)
 
-**FIGURE 9.11** Refraction and internal reflection of rays from a point A in the denser medium (water) incident at different angles at the interface with a rarer medium (air).
+FIGURE 9.11 Refraction and internal reflection of rays from a point A in the denser medium (water) incident at different angles at the interface with a rarer medium (air).
 
-refraction, till for the ray AO₃, the angle of refraction is π/2. The refracted ray is bent so much away from the normal that it grazes the surface at the interface between the two media. This is shown by the ray AO₃D in Fig. 9.11. If the angle of incidence is increased still further (e.g., the ray AO₄), refraction is not possible, and the incident ray is totally reflected. This is called *total internal reflection*. When light gets reflected by a surface, normally some fraction of it gets transmitted. The reflected ray, therefore, is always less intense than the incident ray, howsoever smooth the reflecting surface may be. In total internal reflection, on the other hand,
+refraction, till for the ray  \( AO_{3} \) , the angle of refraction is  \( \pi/2 \) . The refracted ray is bent so much away from the normal that it grazes the surface at the interface between the two media. This is shown by the ray  \( AO_{3}D \)  in Fig. 9.11. If the angle of incidence is increased still further (e.g., the ray  \( AO_{4} \) ), refraction is not possible, and the incident ray is totally reflected. This is called total internal reflection. When light gets reflected by a surface, normally some fraction of it gets transmitted. The reflected ray, therefore, is always less intense than the incident ray, howsoever smooth the reflecting surface may be. In total internal reflection, on the other hand,
 
 no transmission of light takes place.
 
-The angle of incidence corresponding to an angle of refraction 90°, say ∠AO₃N, is called the *critical angle* (i_c) for the given pair of media. We see from Snell's law [Eq. (9.10)] that if the relative refractive index of the refracting medium is less than one then, since the maximum value of sin r is unity, there is an upper limit to the value of sin i for which the law can be satisfied, that is, i = i_c such that
+The angle of incidence corresponding to an angle of refraction \(90^{\circ}\), say \(\angle \mathrm{AO}_3\mathrm{N}\), is called the critical angle \((i_c)\) for the given pair of media. We see from Snell's law [Eq. (9.10)] that if the relative refractive index of the refracting medium is less than one then, since the maximum value of sin \(r\) is unity, there is an upper limit to the value of sin \(i\) for which the law can be satisfied, that is, \(i = i_c\) such that
 
-$$\sin i_c = n_{21} \quad (9.12)$$
+\[
+\sin i _ {c} = n _ {2 1} \tag {9.12}
+\]
 
-For values of i larger than i_c, Snell's law of refraction cannot be satisfied, and hence no refraction is possible.
+For values of \( i \) larger than \( i_c \), Snell's law of refraction cannot be satisfied, and hence no refraction is possible.
 
-The refractive index of denser medium 1 with respect to rarer medium 2 will be n₁₂ = 1/sin i_c. Some typical critical angles are listed in Table 9.1.
+The refractive index of denser medium 1 with respect to rarer medium 2 will be  \( n_{12} = 1/\sin i_{c} \) . Some typical critical angles are listed in Table 9.1.
 
-**TABLE 9.1 CRITICAL ANGLE OF SOME TRANSPARENT MEDIA WITH RESPECT TO AIR**
+TABLE 9.1 CRITICAL ANGLE OF SOME TRANSPARENT MEDIA WITH RESPECT TO AIR
 
 |  Substance medium | Refractive index | Critical angle  |
 | --- | --- | --- |
@@ -751,13 +753,13 @@ Reprint 2026-27
 
 Ray Optics and Optical Instruments
 
-The image formed by the first lens serves as the object for the second. This is at a distance of  \( (15 - 5) \)  cm = 10 cm to the right of the second lens. Though the image is real, it serves as a virtual object for the second lens, which means that the rays appear to come from it for the second lens.
+The image formed by the first lens serves as the object for the second. This is at a distance of (15 - 5) cm = 10 cm to the right of the second lens. Though the image is real, it serves as a virtual object for the second lens, which means that the rays appear to come from it for the second lens.
 
 \[
 \frac {1}{v _ {2}} - \frac {1}{1 0} = \frac {1}{- 1 0}
 \]
 
-or \(v_{2} = \infty\)
+or  \( v_{2}=\infty \)
 
 The virtual image is formed at an infinite distance to the left of the second lens. This acts as an object for the third lens.
 
@@ -765,9 +767,9 @@ The virtual image is formed at an infinite distance to the left of the second le
 \frac {1}{v _ {3}} - \frac {1}{u _ {3}} = \frac {1}{f _ {3}}
 \]
 
-or \(\frac{1}{v_3} = \frac{1}{\infty} +\frac{1}{30}\)
+or  \( \frac{1}{v_{3}}=\frac{1}{\infty}+\frac{1}{30} \)
 
-or \(v_{3} = 30\mathrm{cm}\)
+or  \( v_{3}=30\ cm \)
 
 The final image is formed 30 cm to the right of the third lens.
 
@@ -893,9 +895,9 @@ than the focal length of the lens, the image is virtual and closer than infinity
 
 The linear magnification m, for the image formed at the near point D, by a simple microscope can be obtained by using the relation
 
-241
-
 Reprint 2026-27
+
+241
 
 # Physics
 
@@ -1093,7 +1095,7 @@ $$m = \frac{\beta}{\alpha} = \frac{f_o}{f_e}$$
 
 where f_0 and f_e are the focal lengths of the objective and eyepiece, respectively.
 
-# POINTS TO PONDER
+## POINTS TO PONDER
 
 1. The laws of reflection and refraction are true for all surfaces and pairs of media at the point of the incidence.
 2. The real image of an object placed between f and 2f from a convex lens can be seen on a screen placed at the image location. If the screen is removed, is the image still there? This question puzzles many, because it is difficult to reconcile ourselves with an image suspended in air without a screen. But the image does exist. Rays from a given point on the object are converging to an image point in space and diverging away. The screen simply diffuses these rays, some of which reach our eye and we see the image. This can be seen by the images formed in air during a laser show.
@@ -1229,13 +1231,14 @@ Reprint 2026-27
 
 Reprint 2026-27
 
-Ray Optics and Optical Instruments
+Ray Optics and
+Optical Instruments
 
 ![img-40.jpeg](img-40.jpeg)
 
 FIGURE 9.29
 
-9.31 Figure 9.30 shows an equiconvex lens (of refractive index 1.50) in contact with a liquid layer on top of a plane mirror. A small needle with its tip on the principal axis is moved along the axis until its inverted image is found at the position of the needle. The distance of the needle from the lens is measured to be 45.0 cm. The liquid is removed and the experiment is repeated. The new distance is measured to be 30.0 cm. What is the refractive index of the liquid?
+**9.31** Figure 9.30 shows an equiconvex lens (of refractive index 1.50) in contact with a liquid layer on top of a plane mirror. A small needle with its tip on the principal axis is moved along the axis until its inverted image is found at the position of the needle. The distance of the needle from the lens is measured to be 45.0 cm. The liquid is removed and the experiment is repeated. The new distance is measured to be 30.0 cm. What is the refractive index of the liquid?
 
 ![img-41.jpeg](img-41.jpeg)
 

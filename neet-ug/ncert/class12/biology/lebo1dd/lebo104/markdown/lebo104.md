@@ -89,7 +89,7 @@ Reprint 2026-27
 
 PRINCIPLES OF INHERITANCE AND VARIATION
 
-Table 4.1: Contrasting Traits Studied by Mendel in Pea
+**Table 4.1: Contrasting Traits Studied by Mendel in Pea**
 
 |  S.No. | Characters | Contrasting Traits  |
 | --- | --- | --- |
@@ -103,17 +103,15 @@ Table 4.1: Contrasting Traits Studied by Mendel in Pea
 
 ## 4.2 INHERITANCE OF ONE GENE
 
-Let us take the example of one such hybridisation experiment carried out by Mendel where he crossed tall and dwarf pea plants to study the inheritance of one gene (Figure 4.2). He collected the seeds produced as a result of this cross and grew them to generate plants of the first hybrid generation. This generation is also called the **Filial₁ progeny** or the **F₁**. Mendel observed that all the F₁ progeny plants were tall, like one of its parents; none were dwarf (Figure 4.3). He made similar observations for the other pairs of traits – he found that the F₁ always resembled either one of the parents, and that the trait of the other parent was not seen in them.
+Let us take the example of one such hybridisation experiment carried out by Mendel where he crossed tall and dwarf pea plants to study the inheritance of one gene (Figure 4.2). He collected the seeds produced as a result of this cross and grew them to generate plants of the first hybrid generation. This generation is also called the **Filial$_{1}$ progeny** or the **F$_{1}$**. Mendel observed that all the F$_{1}$ progeny plants were tall, like one of its parents; none were dwarf (Figure 4.3). He made similar observations for the other pairs of traits – he found that the F$_{1}$ always resembled either one of the parents, and that the trait of the other parent was not seen in them.
 
-Mendel then self-pollinated the tall F₁ plants and to his surprise found that in the Filial₂ generation some of the offspring were 'dwarf'; the character that was not seen in the F₁ generation was now expressed. The proportion of plants that were dwarf were
+Mendel then self-pollinated the tall F$_{1}$ plants and to his surprise found that in the Filial$_{2}$ generation some of the offspring were 'dwarf'; the character that was not seen in the F$_{1}$ generation was now expressed. The proportion of plants that were dwarf were 1/4$^{th}$ of the F$_{2}$ plants while 3/4$^{th}$ of the F$_{2}$ plants were tall. The tall and dwarf traits were identical to their parental type and did not show any blending, that is all the offspring were either tall or dwarf, none were of in-between height (Figure 4.3).
 
-1/4th of the F₂ plants while 3/4th of the F₂ plants were tall. The tall and dwarf traits were identical to their parental type and did not show any blending, that is all the offspring were either tall or dwarf, none were of in-between height (Figure 4.3).
-
-Similar results were obtained with the other traits that he studied: only one of the parental traits was expressed in the F₁ generation while at the F₂ stage both the traits were expressed in the proportion 3:1. The contrasting traits did not show any blending at either F₁ or F₂ stage.
+Similar results were obtained with the other traits that he studied: only one of the parental traits was expressed in the F$_{1}$ generation while at the F$_{2}$ stage both the traits were expressed in the proportion 3:1. The contrasting traits did not show any blending at either F$_{1}$ or F$_{2}$ stage.
 
 ![img-3.jpeg](img-3.jpeg)
 
-Figure 4.2 Steps in making a cross in pea
+**Figure 4.2** Steps in making a cross in pea
 
 55
 
@@ -249,33 +247,35 @@ Table 4.2: Table Showing the Genetic Basis of Blood Groups in Human Population
 
 |  Allele from Parent 1 | Allele from Parent 2 | Genotype of offspring | Blood types of offspring  |
 | --- | --- | --- | --- |
-|  Iᴬ | Iᴬ | IᴬIᴬ | A  |
-|  Iᴬ | Iᴮ | IᴬIᴮ | AB  |
-|  Iᴬ | i | Iᴬi | A  |
-|  Iᴮ | Iᴬ | IᴬIᴮ | AB  |
-|  Iᴮ | Iᴮ | IᴮIᴮ | B  |
-|  Iᴮ | i | Iᴮi | B  |
+|  I^{A} | I^{A} | I^{A}I^{A} | A  |
+|  I^{A} | I^{B} | I^{A}I^{B} | AB  |
+|  I^{A} | i | I^{A}i | A  |
+|  I^{B} | I^{A} | I^{A}I^{B} | AB  |
+|  I^{B} | I^{B} | I^{B}I^{B} | B  |
+|  I^{B} | i | I^{B}i | B  |
 |  i | i | ii | O  |
 
 61
 
 Reprint 2026-27
 
+![img-11.jpeg](img-11.jpeg)
+
 BIOLOGY
 
-Do you realise that the example of ABO blood grouping also provides a good example of **multiple alleles**? Here you can see that there are more than two, i.e., three alleles, governing the same character. Since in an individual only two alleles can be present, multiple alleles can be found only when population studies are made.
+Do you realise that the example of ABO blood grouping also provides a good example of multiple alleles? Here you can see that there are more than two, i.e., three alleles, governing the same character. Since in an individual only two alleles can be present, multiple alleles can be found only when population studies are made.
 
-Occasionally, a single gene product may produce more than one effect. For example, starch synthesis in pea seeds is controlled by one gene. It has two alleles (**B** and **b**). Starch is synthesised effectively by **BB** homozygotes and therefore, large starch grains are produced. In contrast, **bb** homozygotes have lesser efficiency in starch synthesis and produce smaller starch grains. After maturation of the seeds, **BB** seeds are round and the **bb** seeds are wrinkled. Heterozygotes produce round seeds, and so **B** seems to be the dominant allele. But, the starch grains produced are of intermediate size in **Bb** seeds. So if starch grain size is considered as the phenotype, then from this angle, the alleles show incomplete dominance.
+Occasionally, a single gene product may produce more than one effect. For example, starch synthesis in pea seeds is controlled by one gene. It has two alleles (B and b). Starch is synthesised effectively by BB homozygotes and therefore, large starch grains are produced. In contrast, bb homozygotes have lesser efficiency in starch synthesis and produce smaller starch grains. After maturation of the seeds, BB seeds are round and the bb seeds are wrinkled. Heterozygotes produce round seeds, and so B seems to be the dominant allele. But, the starch grains produced are of intermediate size in Bb seeds. So if starch grain size is considered as the phenotype, then from this angle, the alleles show incomplete dominance.
 
 Therefore, dominance is not an autonomous feature of a gene or the product that it has information for. It depends as much on the gene product and the production of a particular phenotype from this product as it does on the particular phenotype that we choose to examine, in case more than one phenotype is influenced by the same gene.
 
 ### 4.3 INHERITANCE OF TWO GENES
 
-Mendel also worked with and crossed pea plants that differed in two characters, as is seen in the cross between a pea plant that has seeds with yellow colour and round shape and one that had seeds of green colour and wrinkled shape (Figure 4.7). Mendel found that the seeds resulting from the crossing of the parents, had yellow coloured and round shaped seeds. *Here can you tell which of the characters in the pairs yellow/green colour and round/wrinkled shape was dominant?*
+Mendel also worked with and crossed pea plants that differed in two characters, as is seen in the cross between a pea plant that has seeds with yellow colour and round shape and one that had seeds of green colour and wrinkled shape (Figure 4.7). Mendel found that the seeds resulting from the crossing of the parents, had yellow coloured and round shaped seeds. Here can you tell which of the characters in the pairs yellow/green colour and round/wrinkled shape was dominant?
 
 Thus, yellow colour was dominant over green and round shape dominant over wrinkled. These results were identical to those that he got when he made separate monohybrid crosses between yellow and green seeded plants and between round and wrinkled seeded plants.
 
-Let us use the genotypic symbols **Y** for dominant yellow seed colour and **y** for recessive green seed colour, **R** for round shaped seeds and **r** for wrinkled seed shape. The genotype of the parents can then be written as **RRYY** and **rryy**. The cross between the two plants can be written down as in Figure 4.7 showing the genotypes of the parent plants. The gametes **RY** and **ry** unite on fertilisation to produce the F₁ hybrid **RrYy**. When Mendel self hybridised the F₁ plants he found that 3/4th of F₂ plants had yellow seeds and 1/4th had green. The yellow and green colour segregated in a 3:1 ratio. Round and wrinkled seed shape also segregated in a 3:1 ratio; just like in a monohybrid cross.
+Let us use the genotypic symbols Y for dominant yellow seed colour and y for recessive green seed colour, R for round shaped seeds and r for wrinkled seed shape. The genotype of the parents can then be written as RRYY and rryy. The cross between the two plants can be written down as in Figure 4.7 showing the genotypes of the parent plants. The gametes RY and ry unite on fertilisation to produce the F₁ hybrid RrYy. When Mendel self hybridised the F₁ plants he found that 3/4th of F₂ plants had yellow seeds and 1/4th had green. The yellow and green colour segregated in a 3:1 ratio. Round and wrinkled seed shape also segregated in a 3:1 ratio; just like in a monohybrid cross.
 
 62
 
@@ -283,7 +283,7 @@ Reprint 2026-27
 
 PRINCIPLES OF INHERITANCE AND VARIATION
 
-![img-11.jpeg](img-11.jpeg)
+![img-12.jpeg](img-12.jpeg)
 
 Phenotypic ratio : round yellow : round green : wrinkled yellow : wrinkled green
 9 3 3 1
@@ -294,7 +294,7 @@ Figure 4.7 Results of a dihybrid cross where the two parents differed in two pai
 
 Reprint 2026-27
 
-![img-12.jpeg](img-12.jpeg)
+![img-13.jpeg](img-13.jpeg)
 
 BIOLOGY
 
@@ -326,13 +326,13 @@ Reprint 2026-27
 
 PRINCIPLES OF INHERITANCE AND VARIATION
 
-![img-13.jpeg](img-13.jpeg)
+![img-14.jpeg](img-14.jpeg)
 
 communication was not easy (as it is now) in those days and his work could not be widely publicised. Secondly, his concept of **genes** (or **factors**, in Mendel's words) as stable and discrete units that controlled the expression of traits and, of the pair of alleles which did not 'blend' with each other, was not accepted by his contemporaries as an explanation for the apparently continuous variation seen in nature. Thirdly, Mendel's approach of using mathematics to explain biological phenomena was totally new and unacceptable to many of the biologists of his time. Finally, though Mendel's work suggested that factors (genes) were discrete units, he could not provide any physical proof for the existence of factors or say what they were made of.
 
 In 1900, three Scientists (de Vries, Correns and von Tschermak) independently rediscovered Mendel's results on the inheritance of characters. Also, by this time due to advancements in microscopy that were taking place, scientists were able to carefully observe cell division. This led to the discovery of structures in the nucleus that appeared to double and divide just before each cell division. These were called **chromosomes** (*colored bodies*, as they were visualised by staining). By 1902, the chromosome movement during meiosis had been worked out. Walter Sutton and Theodore Boveri noted that the behaviour of chromosomes was parallel to the behaviour of genes and used chromosome movement (Figure 4.8) to explain Mendel's laws (Table 4.3). Recall that you have studied the behaviour of chromosomes during mitosis (equational division) and during meiosis (reduction division). The important things to remember are that chromosomes as well as genes occur in pairs. The two alleles of a gene pair are located on homologous sites on homologous chromosomes.
 
-![img-14.jpeg](img-14.jpeg)
+![img-15.jpeg](img-15.jpeg)
 
 **Figure 4.8** Meiosis and germ cell formation in a cell with four chromosomes. Can you see how chromosomes segregate when germ cells are formed?
 
@@ -365,35 +365,35 @@ One long orange and short red chromosome and long yellow and short green chromos
 
 Meiosis I - anaphase
 
-![img-15.jpeg](img-15.jpeg)
+![img-16.jpeg](img-16.jpeg)
 
 Meiosis I - anaphase
 
-![img-16.jpeg](img-16.jpeg)
+![img-17.jpeg](img-17.jpeg)
 
 Meiosis II - anaphase
-
-![img-17.jpeg](img-17.jpeg)
 
 ![img-18.jpeg](img-18.jpeg)
 
-Meiosis II - anaphase
-
 ![img-19.jpeg](img-19.jpeg)
+
+Meiosis II - anaphase
 
 ![img-20.jpeg](img-20.jpeg)
 
-Germ cells
-
 ![img-21.jpeg](img-21.jpeg)
+
+Germ cells
 
 ![img-22.jpeg](img-22.jpeg)
 
-Germ cells
-
 ![img-23.jpeg](img-23.jpeg)
 
+Germ cells
+
 ![img-24.jpeg](img-24.jpeg)
+
+![img-25.jpeg](img-25.jpeg)
 
 Figure 4.9 Independent assortment of chromosomes
 
@@ -413,7 +413,7 @@ Morgan carried out several dihybrid crosses in *Drosophila* to study genes that 
 
 Morgan and his group knew that the genes were located on the X chromosome (Section 4.4) and saw quickly that when the two genes in a dihybrid cross were situated on the same chromosome, the proportion of parental gene combinations were much higher than the non-parental type. Morgan attributed this due to the physical association or linkage of the two genes and coined the term **linkage** to describe this physical association of genes on a chromosome and the term **recombination** to describe the generation of non-parental gene combinations (Figure 4.11). Morgan and his group also found that even when genes were grouped on the same chromosome, some genes were very tightly linked (showed very low recombination) (Figure 4.11, Cross A) while others were loosely linked (showed higher recombination) (Figure 4.11, Cross B). For example he found that the genes white and yellow were very tightly linked and showed only 1.3 per cent recombination while white and miniature wing showed 37.2 per cent recombination. His student Alfred Sturtevant used the frequency of recombination between gene pairs on the same chromosome as a measure of the distance between genes and 'mapped' their position on the chromosome. Today genetic maps
 
-![img-25.jpeg](img-25.jpeg)
+![img-26.jpeg](img-26.jpeg)
 
 Figure 4.10 *Drosophila melanogaster* (a) Male (b) Female
 
@@ -427,7 +427,7 @@ BIOLOGY
 
 are extensively used as a starting point in the sequencing of whole genomes as was done in the case of the Human Genome Sequencing Project, described later.
 
-![img-26.jpeg](img-26.jpeg)
+![img-27.jpeg](img-27.jpeg)
 
 Figure 4.11 Linkage: Results of two dihybrid crosses conducted by Morgan. Cross A shows crossing between gene y and w; Cross B shows crossing between genes w and m. Here dominant wild type alleles are represented with (+) sign in superscript Note: The strength of linkage between y and w is higher than w and m.
 
@@ -451,19 +451,13 @@ The mechanism of sex determination has always been a puzzle before the geneticis
 
 Reprint 2026-27
 
-\( \therefore m = \frac{3}{11} \)
-
 BIOLOGY
-
-![img-27.jpeg](img-27.jpeg)
 
 ![img-28.jpeg](img-28.jpeg)
 
 ![img-29.jpeg](img-29.jpeg)
 
 ![img-30.jpeg](img-30.jpeg)
-
-![img-31.jpeg](img-31.jpeg)
 
 Figure 4.12 Determination of sex by chromosomal differences: (a,b) Both in humans and in Drosophila, the female has a pair of XX chromosomes (homogametic) and the male XY (heterogametic) composition; (c) In many birds, female has a pair of dissimilar chromosomes ZW and male two similar ZZ chromosomes
 
@@ -495,7 +489,7 @@ chromosomes and males are haploid, i.e., having 16 chromosomes. This is called a
 
 How is the sex-determination mechanism different in the birds? Is the sperm or the egg responsible for the sex of the chicks?
 
-![img-32.jpeg](img-32.jpeg)
+![img-31.jpeg](img-31.jpeg)
 
 Figure 4.13 Sex determination in honey bee
 
@@ -519,7 +513,7 @@ In addition to the above, mutation also arise due to change in a single base pai
 
 The mechanism of mutation is beyond the scope of this discussion, at this level. However, there are many chemical and physical factors that induce mutations. These are referred to as mutagens. UV radiations can cause mutations in organisms – it is a mutagen.
 
-![img-33.jpeg](img-33.jpeg)
+![img-32.jpeg](img-32.jpeg)
 
 Figure 4.13 Symbols used in the human pedigree analysis
 
@@ -541,7 +535,7 @@ Reprint 2026-27
 
 PRINCIPLES OF INHERITANCE AND VARIATION
 
-![img-34.jpeg](img-34.jpeg)
+![img-33.jpeg](img-33.jpeg)
 
 in the chromosome. DNA is the carrier of genetic information. It is hence transmitted from one generation to the other without any change or alteration. However, changes or alteration do take place occasionally. Such an alteration or change in the genetic material is referred to as mutation. A number of disorders in human beings have been found to be associated with the inheritance of changed or altered genes or chromosomes.
 
@@ -549,9 +543,9 @@ in the chromosome. DNA is the carrier of genetic information. It is hence transm
 
 Broadly, genetic disorders may be grouped into two categories – Mendelian disorders and Chromosomal disorders. Mendelian disorders are mainly determined by alteration or mutation in the single gene. These disorders are transmitted to the offspring on the same lines as we have studied in the principle of inheritance. The pattern of inheritance of such Mendelian disorders can be traced in a family by the pedigree analysis. Most common and prevalent Mendelian disorders are Haemophilia, Cystic fibrosis, Sickle-cell anaemia, Colour blindness, Phenylketonuria, Thalassemia, etc. It is important to mention here that such Mendelian disorders may be dominant or recessive. By pedigree analysis one can easily understand whether the trait in question is dominant or recessive. Similarly, the trait may also be linked to the sex chromosome as in case of haemophilia. It is evident that this X-linked recessive trait shows transmission from carrier female to male progeny. A representative pedigree is shown in Figure 4.14 for dominant and recessive traits. Discuss with your teacher and design pedigrees for characters linked to both autosomes and sex chromosome.
 
-![img-35.jpeg](img-35.jpeg)
+![img-34.jpeg](img-34.jpeg)
 
-![img-36.jpeg](img-36.jpeg)
+![img-35.jpeg](img-35.jpeg)
 
 Figure 4.14 Representative pedigree analysis of (a) Autosomal dominant trait (for example: Myotonic dystrophy) (b) Autosomal recessive trait (for example: Sickle-cell anaemia)
 
@@ -569,13 +563,13 @@ the gene has a 50 per cent chance of being colour blind. The mother is not herse
 
 **Sickle-cell anaemia** : This is an autosome linked recessive trait that can be transmitted from parents to the offspring when both the partners are carrier for the gene (or heterozygous). The disease is controlled by a single pair of allele, Hb$^{A}$ and Hb$^{S}$. Out of the three possible genotypes only homozygous individuals for Hb$^{S}$ (Hb$^{S}$Hb$^{S}$) show the diseased phenotype. Heterozygous (Hb$^{A}$Hb$^{S}$) individuals appear apparently unaffected but they are carrier of the disease as there is 50 per cent probability of transmission of the mutant gene to the progeny, thus exhibiting sickle-cell trait (Figure 4.15). The defect is caused by the substitution of Glutamic acid
 
+![img-36.jpeg](img-36.jpeg)
+
 ![img-37.jpeg](img-37.jpeg)
 
 ![img-38.jpeg](img-38.jpeg)
 
 ![img-39.jpeg](img-39.jpeg)
-
-![img-40.jpeg](img-40.jpeg)
 
 74
 
@@ -613,7 +607,7 @@ Many "loops" on finger tips
 
 Palm crease
 
-![img-41.jpeg](img-41.jpeg)
+![img-40.jpeg](img-40.jpeg)
 
 Broad flat face
 
@@ -621,17 +615,17 @@ Big and wrinkled tongue
 
 Congenital heart disease
 
-![img-42.jpeg](img-42.jpeg)
+![img-41.jpeg](img-41.jpeg)
 
 Figure 4.16 A representative figure showing an individual inflicted with Down's syndrome and the corresponding chromosomes of the individual
 
-![img-43.jpeg](img-43.jpeg)
+![img-42.jpeg](img-42.jpeg)
 
 (a)
 
 Tall stature with feminised character
 
-![img-44.jpeg](img-44.jpeg)
+![img-43.jpeg](img-43.jpeg)
 
 (b)
 
@@ -669,13 +663,13 @@ Mutation is defined as change in the genetic material. A point mutation is a cha
 
 Reprint 2026-27
 
-![img-45.jpeg](img-45.jpeg)
+![img-44.jpeg](img-44.jpeg)
 
 BIOLOGY
 
 chromosomes (polyploidy) or change in a subset of chromosome number (aneuploidy). This helped in understanding the mutational basis of genetic disorders. Down's syndrome is due to trisomy of chromosome 21, where there is an extra copy of chromosome 21 and consequently the total number of chromosome becomes 47. In Turner's syndrome, one X chromosome is missing and the sex chromosome is as XO, and in Klinefelter's syndrome, the condition is XXY. These can be easily studied by analysis of Karyotypes.
 
-## EXERCISES
+# EXERCISES
 
 1. Mention the advantages of selecting pea plant for experiment by Mendel.
 2. Differentiate between the following –

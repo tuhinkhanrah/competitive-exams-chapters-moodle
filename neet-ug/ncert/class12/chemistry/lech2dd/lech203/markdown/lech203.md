@@ -100,7 +100,7 @@ Chemistry 228
 
 Reprint 2026-27
 
-The common names of ketones are derived by naming two alkyl or aryl groups bonded to the carbonyl group. The locations of substituents are indicated by Greek letters, $\alpha \alpha^{\prime}$ , $\beta \beta^{\prime}$ and so on beginning with the carbon atoms next to the carbonyl group, indicated as $\alpha \alpha^{\prime}$ . Some ketones have historical common names, the simplest dimethyl ketone is called acetone. Alkyl phenyl ketones are usually named by adding the name of acyl group as prefix to the word phenone. For example
+The common names of ketones are derived by naming two alkyl or aryl groups bonded to the carbonyl group. The locations of substituents are indicated by Greek letters, $\alpha \alpha^{\prime}$, $\beta \beta^{\prime}$ and so on beginning with the carbon atoms next to the carbonyl group, indicated as $\alpha \alpha^{\prime}$. Some ketones have historical common names, the simplest dimethyl ketone is called acetone. Alkyl phenyl ketones are usually named by adding the name of acyl group as prefix to the word phenone. For example
 
 ![img-13.jpeg](img-13.jpeg)
 
@@ -211,7 +211,7 @@ Reprint 2026-27
 
 ketones or a mixture of both depending on the substitution pattern of the alkene (Unit 9, Class XI).
 
-(ii) *By hydration of alkynes*: Addition of water to ethyne in the presence of $\mathrm{H}_2\mathrm{SO}_4$ and $\mathrm{HgSO_4}$ gives acetaldehyde. All other alkynes give ketones in this reaction (Unit 9, Class XI).
+(ii) *By hydration of alkynes*: Addition of water to ethyne in the presence of $\mathrm{H}_2\mathrm{SO}_4$ and $\mathrm{HgSO}_4$ gives acetaldehyde. All other alkynes give ketones in this reaction (Unit 9, Class XI).
 
 ## 8.2.2 Preparation of Aldehydes
 
@@ -251,7 +251,7 @@ $$
 
 Aromatic aldehydes (benzaldehyde and its derivatives) are prepared from aromatic hydrocarbons by the following methods:
 
-# (i) By oxidation of methylbenzene
+(i) *By oxidation of methylbenzene*
 
 Strong oxidising agents oxidise toluene and its derivatives to benzoic acids. However, it is possible to stop the oxidation at the aldehyde stage with suitable reagents that convert the methyl group to an intermediate that is difficult to oxidise further. The following methods are used for this purpose.
 
@@ -350,7 +350,7 @@ Give names of the reagents to bring about the following transformations:
 
 (ii) $(\mathrm{C_6H_5CH_2})_2\mathrm{Cd} + 2\mathrm{CH_3COCl} \rightarrow$
 
-(iii) $\mathrm{H_3C-C\equiv C-H} \xrightarrow{\mathrm{Hg^{2+}}, \mathrm{H_2SO_4}}$
+(iii) $\mathrm{H}_3\mathrm{C}-\mathrm{C}\equiv\mathrm{C}-\mathrm{H} \xrightarrow{\mathrm{Hg}^{2+}, \mathrm{H}_2\mathrm{SO}_4}$
 
 (iv)
 
@@ -475,11 +475,11 @@ ketones due to steric reasons. The hydrogensulphite addition compound is water s
 
 give a gem-dialkoxy compound known as acetal as shown in the reaction.
 
-![img-39.jpeg](img-39.jpeg)
-
 Ketones react with ethylene glycol under similar conditions to form cyclic products known as ethylene glycol ketals.
 
 Dry hydrogen chloride protonates the oxygen of the carbonyl compounds and therefore, increases the electrophilicity of the carbonyl carbon facilitating
+
+![img-39.jpeg](img-39.jpeg)
 
 ![img-40.jpeg](img-40.jpeg)
 
@@ -506,10 +506,10 @@ Table 8.2: Some N-Substituted Derivatives of Aldehydes and Ketones ($>\mathrm{C}
 |  -H | Ammonia | $\mathrm{C}=\mathrm{NH}$ | Imine  |
 |  -R | Amine | $\mathrm{C}=\mathrm{NR}$ | Substituted imine (Schiff's base)  |
 |  —OH | Hydroxylamine | $\mathrm{C}=\mathrm{N}-\mathrm{OH}$ | Oxime  |
-|  —NH₂ | Hydrazine | $\mathrm{C}=\mathrm{N}-\mathrm{NH}_2$ | Hydrazone  |
-|  —HN— | Phenylhydrazine | $\mathrm{C}=\mathrm{N}-\mathrm{NH}$ | Phenylhydrazone  |
-|  —HN—$\mathrm{O}_2\mathrm{N}$—$\mathrm{NO}_2$ | 2,4-Dinitrophenylhydrazine | $\mathrm{C}=\mathrm{N}-\mathrm{NH}$ | 2,4 Dinitrophenylhydrazone  |
-|  —NH—$\mathrm{O}$—$\mathrm{C}$—$\mathrm{NH}_2$ | Semicarbazide | $\mathrm{C}=\mathrm{N}-\mathrm{NH}$ | Semicarbazone  |
+|  —$\mathrm{NH}_2$ | Hydrazine | $\mathrm{C}=\mathrm{N}-\mathrm{NH}_2$ | Hydrazone  |
+|  —$\mathrm{HN}-\mathrm{C}_6\mathrm{H}_5\mathrm{NH}_2$ | Phenylhydrazine | $\mathrm{C}=\mathrm{N}-\mathrm{NH}-\mathrm{C}_6\mathrm{H}_5\mathrm{NH}_2$ | Phenylhydrazone  |
+|  —$\mathrm{HN}-\mathrm{C}_6\mathrm{H}_5\mathrm{NH}_2-\mathrm{C}_6\mathrm{H}_5\mathrm{NO}_2$ | 2,4-Dinitrophenylhydrazine | $\mathrm{C}=\mathrm{N}-\mathrm{NH}-\mathrm{C}_6\mathrm{H}_5\mathrm{NH}_2-\mathrm{C}_6\mathrm{H}_5\mathrm{NO}_2$ | 2,4 Dinitrophenylhydrazone  |
+|  —$\mathrm{NH}-\mathrm{C}(=\mathrm{O})-\mathrm{NH}_2$ | Semicarbazide | $\mathrm{C}=\mathrm{N}-\mathrm{NH}-\mathrm{C}(=\mathrm{O})-\mathrm{NH}_2$ | Semicarbazone  |
 
 * 2,4-DNP-derivatives are yellow, orange or red solids, useful for characterisation of aldehydes and ketones.
 
@@ -980,11 +980,11 @@ $$\mathrm{CF}_{3}\mathrm{COOH} > \mathrm{CCl}_{3}\mathrm{COOH} > \mathrm{CHCl}_{
 
 $$\mathrm{FCH}_{2}\mathrm{COOH} > \mathrm{ClCH}_{2}\mathrm{COOH} > \mathrm{BrCH}_{2}\mathrm{COOH} > \mathrm{HCOOH} > \mathrm{ClCH}_{2}\mathrm{CH}_{2}\mathrm{COOH} >$$
 
-(continue)
+$$(\text{continue}) \leftarrow$$
 
 $$\mathrm{C}_{6}\mathrm{H}_{5}\mathrm{COOH} > \mathrm{C}_{6}\mathrm{H}_{5}\mathrm{CH}_{2}\mathrm{COOH} > \mathrm{CH}_{3}\mathrm{COOH} > \mathrm{CH}_{3}\mathrm{CH}_{2}\mathrm{COOH}$$
 
-(continue)
+$$(\text{continue}) \leftarrow$$
 
 Direct attachment of groups such as phenyl or vinyl to the carboxylic acid, increases the acidity of corresponding carboxylic acid, contrary to the decrease expected due to resonance effect shown below:
 
@@ -1088,22 +1088,15 @@ Alkali metal salts of carboxylic acids also undergo decarboxylation on electroly
 
 Carboxylic acids having an $\alpha$-hydrogen are halogenated at the $\alpha$-position on treatment with chlorine or bromine in the presence of small amount of red phosphorus to give $\alpha$-halocarboxylic acids. The reaction is known as Hell-Volhard-Zelinsky reaction.
 
-$$
-\mathrm{R-CH_2-COOH} \xrightarrow[\text{(ii) } \mathrm{H_2O}]{\text{(i) } \mathrm{X_2/Red\ phosphorus}} \mathrm{R-CH-COOH} \\
-\phantom{\mathrm{R-CH_2-COOH}} \underset{\text{(ii) } \mathrm{H_2O}}{\overset{\text{(ii) } \mathrm{X_2/Red\ phosphorus}}{|}} \\
-\phantom{\mathrm{R-CH_2-COOH}} \mathrm{X} = \mathrm{Cl}, \mathrm{Br} \\
-\alpha - \text{Halocarboxylic acid}
-$$
+![img-79.jpeg](img-79.jpeg)
 
-253 Aldehydes, Ketones and Carboxylic Acids
+253. Aldehydes, Ketones and Carboxylic Acids
 
 Reprint 2026-27
 
 ## 2. Ring substitution
 
 Aromatic carboxylic acids undergo electrophilic substitution reactions in which the carboxyl group acts as a deactivating and meta-directing group. They however, do not undergo **Friedel-Crafts reaction** (because the carboxyl group is deactivating and the catalyst aluminium chloride (Lewis acid) gets bonded to the carboxyl group).
-
-![img-79.jpeg](img-79.jpeg)
 
 ![img-80.jpeg](img-80.jpeg)
 
@@ -1115,9 +1108,9 @@ Aromatic carboxylic acids undergo electrophilic substitution reactions in which 
 
 (iii) $\mathrm{CH}_2\mathrm{FCH}_2\mathrm{CH}_2\mathrm{CO}_2\mathrm{H}$ or $\mathrm{CH}_3\mathrm{CHFCH}_2\mathrm{CO}_2\mathrm{H}$
 
-(iv) $\mathrm{F}_3\mathrm{C} - \mathrm{COOH}$ or $\mathrm{H}_2\mathrm{C} - \mathrm{COOH}$
+(iv) $\mathrm{F}_3\mathrm{C} - \text{benzoic acid} - \mathrm{COOH}$ or $\mathrm{H}_2\mathrm{C} - \text{benzoic acid} - \mathrm{COOH}$
 
-## 8.10 *Uses of Carboxylic Acids*
+### 8.10 *Uses of Carboxylic Acids*
 
 Methanoic acid is used in rubber, textile, dyeing, leather and electroplating industries. Ethanoic acid is used as solvent and as vinegar in food industry. Hexanedioic acid is used in the manufacture of nylon-6, 6. Esters of benzoic acid are used in perfumery. Sodium benzoate is used as a food preservative. Higher fatty acids are used for the manufacture of soaps and detergents.
 
@@ -1338,6 +1331,19 @@ Reprint 2026-27
 
 ![img-82.jpeg](img-82.jpeg)
 
+8.18 Give plausible explanation for each of the following:
+
+(i) Cyclohexanone forms cyanohydrin in good yield but 2,2,6-trimethylcyclohexanone does not.
+(ii) There are two \(-\mathrm{NH}_2\) groups in semicarbazide. However, only one is involved in the formation of semicarbazones.
+(iii) During the preparation of esters from a carboxylic acid and an alcohol in the presence of an acid catalyst, the water or the ester should be removed as soon as it is formed.
+
+8.19 An organic compound contains \(69.77\%\) carbon, \(11.63\%\) hydrogen and rest oxygen. The molecular mass of the compound is 86. It does not reduce Tollens' reagent but forms an addition compound with sodium hydrogensulphite and give positive iodoform test. On vigorous oxidation it gives ethanoic and propanoic acid. Write the possible structure of the compound.
+8.20 Although phenoxide ion has more number of resonating structures than carboxylate ion, carboxylic acid is a stronger acid than phenol. Why?
+
+# Answers to Some Intext Questions
+
+8.1
+
 ![img-83.jpeg](img-83.jpeg)
 
 ![img-84.jpeg](img-84.jpeg)
@@ -1350,40 +1356,6 @@ Reprint 2026-27
 
 ![img-88.jpeg](img-88.jpeg)
 
-![img-89.jpeg](img-89.jpeg)
-
-![img-90.jpeg](img-90.jpeg)
-
-![img-91.jpeg](img-91.jpeg)
-
-![img-92.jpeg](img-92.jpeg)
-
-8.18 Give plausible explanation for each of the following:
-
-(i) Cyclohexanone forms cyanohydrin in good yield but 2,2,6-trimethylcyclohexanone does not.
-(ii) There are two \(-\mathrm{NH}_2\) groups in semicarbazide. However, only one is involved in the formation of semicarbazones.
-(iii) During the preparation of esters from a carboxylic acid and an alcohol in the presence of an acid catalyst, the water or the ester should be removed as soon as it is formed.
-
-8.19 An organic compound contains $69.77\%$ carbon, $11.63\%$ hydrogen and rest oxygen. The molecular mass of the compound is 86. It does not reduce Tollens' reagent but forms an addition compound with sodium hydrogensulphite and give positive iodoform test. On vigorous oxidation it gives ethanoic and propanoic acid. Write the possible structure of the compound.
-
-8.20 Although phenoxide ion has more number of resonating structures than carboxylate ion, carboxylic acid is a stronger acid than phenol. Why?
-
-# Answers to Some Intext Questions
-
-8.1
-
-![img-93.jpeg](img-93.jpeg)
-
-![img-94.jpeg](img-94.jpeg)
-
-![img-95.jpeg](img-95.jpeg)
-
-![img-96.jpeg](img-96.jpeg)
-
-![img-97.jpeg](img-97.jpeg)
-
-![img-98.jpeg](img-98.jpeg)
-
 257 Aldehydes, Ketones and Carboxylic Acids
 
 Reprint 2026-27
@@ -1392,19 +1364,19 @@ Reprint 2026-27
 
 (i)
 
-![img-99.jpeg](img-99.jpeg)
+![img-89.jpeg](img-89.jpeg)
 
 (ii)
 
-![img-100.jpeg](img-100.jpeg)
+![img-90.jpeg](img-90.jpeg)
 
 (iii)
 
-![img-101.jpeg](img-101.jpeg)
+![img-91.jpeg](img-91.jpeg)
 
 (iv)
 
-![img-102.jpeg](img-102.jpeg)
+![img-92.jpeg](img-92.jpeg)
 
 8.3 \(\mathrm{CH}_3\mathrm{CH}_2\mathrm{CH}_3 <   \mathrm{CH}_3\mathrm{OCH}_3 <   \mathrm{CH}_3\mathrm{CHO} <   \mathrm{CH}_3\mathrm{CH}_2\mathrm{OH}\)
 8.4 (i) Butanone \(<\) Propanone \(<\) Propanal \(<\) Ethanal
@@ -1414,19 +1386,19 @@ Reprint 2026-27
 
 (i)
 
-![img-103.jpeg](img-103.jpeg)
+![img-93.jpeg](img-93.jpeg)
 
 (ii)
 
-![img-104.jpeg](img-104.jpeg)
+![img-94.jpeg](img-94.jpeg)
 
 (iii)
 
-![img-105.jpeg](img-105.jpeg)
+![img-95.jpeg](img-95.jpeg)
 
 (iv)
 
-![img-106.jpeg](img-106.jpeg)
+![img-96.jpeg](img-96.jpeg)
 
 8.6
 
@@ -1442,35 +1414,35 @@ Reprint 2026-27
 
 (i)
 
-![img-107.jpeg](img-107.jpeg)
+![img-97.jpeg](img-97.jpeg)
 
-![img-108.jpeg](img-108.jpeg)
+![img-98.jpeg](img-98.jpeg)
 
-![img-109.jpeg](img-109.jpeg)
+![img-99.jpeg](img-99.jpeg)
 
 (ii)
 
-![img-110.jpeg](img-110.jpeg)
+![img-100.jpeg](img-100.jpeg)
 
-![img-111.jpeg](img-111.jpeg)
+![img-101.jpeg](img-101.jpeg)
 
-![img-112.jpeg](img-112.jpeg)
+![img-102.jpeg](img-102.jpeg)
 
 (iii)
 
-![img-113.jpeg](img-113.jpeg)
+![img-103.jpeg](img-103.jpeg)
 
-![img-114.jpeg](img-114.jpeg)
+![img-104.jpeg](img-104.jpeg)
 
-![img-115.jpeg](img-115.jpeg)
+![img-105.jpeg](img-105.jpeg)
 
-![img-116.jpeg](img-116.jpeg)
+![img-106.jpeg](img-106.jpeg)
 
 (iv)
 
-![img-117.jpeg](img-117.jpeg)
+![img-107.jpeg](img-107.jpeg)
 
-![img-118.jpeg](img-118.jpeg)
+![img-108.jpeg](img-108.jpeg)
 
 8.8
 

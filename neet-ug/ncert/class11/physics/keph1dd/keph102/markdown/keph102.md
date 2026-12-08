@@ -2,8 +2,6 @@ CHAPTER TWO
 
 ![img-0.jpeg](img-0.jpeg)
 
-11086CH03
-
 # MOTION IN A STRAIGHT LINE
 
 2.1 Introduction
@@ -311,7 +309,7 @@ $$
 v = v_0 + at
 $$
 
-Further, $v = \frac{dx}{dt}$
+Further,
 
 $$
 dx = v\,dt
@@ -328,11 +326,11 @@ $$
 $$
 
 $$
-x - x_0 = v_0 t + \frac{1}{2}at^2
+x - x_0 = v_0\,t + \frac{1}{2}at^2
 $$
 
 $$
-x = x_0 + v_0 t + \frac{1}{2}at^2
+x = x_0 + v_0\,t + \frac{1}{2}at^2
 $$
 
 We can write
@@ -403,79 +401,80 @@ MOTION IN A STRAIGHT LINE
 
 Fig. 2.6
 
-**FIRST METHOD**: In the first method, we split the path in two parts: the upward motion (A to B) and the downward motion (B to C) and calculate the corresponding time taken $t_1$ and $t_2$. Since the velocity at B is zero, we have:
+FIRST METHOD : In the first method, we split the path in two parts : the upward motion (A to B) and the downward motion (B to C) and calculate the corresponding time taken  \( t_{1} \)  and  \( t_{2} \) . Since the velocity at B is zero, we have :
 
-$$
-v = v_0 + at
-$$
+\[
+v = v _ {0} + a t
+\]
 
-$$
-0 = 20 - 10t_1
-$$
+\[
+0 = 2 0 - 1 0 t _ {1}
+\]
 
-Or, $t_1 = 2\,\mathrm{s}$
+Or,  \( t_{1}=2\ s \)
 
-This is the time in going from $A$ to $B$. From $B$, or the point of the maximum height, the ball falls freely under the acceleration due to gravity. The ball is moving in negative $y$ direction. We use equation
+This is the time in going from A to B. From B, or the point of the maximum height, the ball falls freely under the acceleration due to gravity. The ball is moving in negative y direction. We use equation
 
-$$
-y = y_0 + v_0 t + \frac{1}{2}at^2
-$$
+\[
+y = y _ {0} + v _ {0} t + \frac {1}{2} a t ^ {2}
+\]
 
-We have, $y_0 = 45\,\mathrm{m}$, $y = 0$, $v_0 = 0$, $a = -g = -10\,\mathrm{m\,s^{-2}}$
+We have, \( y_0 = 45 \mathrm{~m} \), \( y = 0 \), \( v_0 = 0 \), \( a = -g = -10 \mathrm{~m} \mathrm{~s}^{-2} \)
 
-$$
-0 = 45 + \left(\frac{1}{2}\right)(-10)t_2^2
-$$
+\[
+0 = 4 5 + (1 / 2) (- 1 0) t _ {2} ^ {2}
+\]
 
-Solving, we get $t_2 = 3\,\mathrm{s}$
+Solving, we get  \( t_{2}=3 \)  s
 
-Therefore, the total time taken by the ball before it hits the ground $= t_1 + t_2 = 2\,\mathrm{s} + 3\,\mathrm{s} = 5\,\mathrm{s}$.
+Therefore, the total time taken by the ball before it hits the ground =  \( t_{1} + t_{2} = 2 \)  s + 3 s = 5 s.
 
-**SECOND METHOD**: The total time taken can also be calculated by noting the coordinates of initial and final positions of the ball with respect to the origin chosen and using equation
+SECOND METHOD : The total time taken can also be calculated by noting the coordinates of initial and final positions of the ball with respect to the origin chosen and using equation
 
-$$
-y = y_0 + v_0 t + \frac{1}{2}at^2
-$$
+\[
+y = y _ {0} + v _ {0} t + \frac {1}{2} a t ^ {2}
+\]
 
-Now $y_0 = 25\,\mathrm{m}$ $y = 0\,\mathrm{m}$ $v_0 = 20\,\mathrm{m\,s^{-1}}$, $a = -10\,\mathrm{m\,s^{-2}}$, $t = ?$
+Now  \( y_{0}=25\ m \)   \( y=0\ m \) 
+ \( v_{0}=20\ m\ s^{-1},\quad a=-10m\ s^{-2},\quad t=? \)
 
-$$
-0 = 25 + 20t + \left(\frac{1}{2}\right)(-10)t^2
-$$
+\[
+0 = 2 5 + 2 0 t + (1 / 2) (- 1 0) t ^ {2}
+\]
 
-Or, $5t^2 - 20t - 25 = 0$
+Or,  \( 5t^{2}-20t-25=0 \)
 
-Solving this quadratic equation for $t$, we get
+Solving this quadratic equation for \( t \), we get
 
-$$
-t = 5\,\mathrm{s}
-$$
+\[
+t = 5 \mathrm{s}
+\]
 
 Note that the second method is better since we do not have to worry about the path of the motion as the motion is under constant acceleration.
 
-**Example 2.4 Free-fall**: Discuss the motion of an object under free fall. Neglect air resistance.
+Example 2.4 Free-fall : Discuss the motion of an object under free fall. Neglect air resistance.
 
-**Answer** An object released near the surface of the Earth is accelerated downward under the influence of the force of gravity. The magnitude of acceleration due to gravity is represented by $g$. If air resistance is neglected, the object is said to be in **free fall**. If the height through which the object falls is small compared to the earth's radius, $g$ can be taken to be constant, equal to $-9.8\,\mathrm{m\,s^{-2}}$. Free fall is thus a case of motion with uniform acceleration.
+Answer An object released near the surface of the Earth is accelerated downward under the influence of the force of gravity. The magnitude of acceleration due to gravity is represented by g. If air resistance is neglected, the object is said to be in free fall. If the height through which the object falls is small compared to the earth's radius, g can be taken to be constant, equal to  \( -9.8 \, m s^{-2} \) . Free fall is thus a case of motion with uniform acceleration.
 
-We assume that the motion is in $y$-direction, more correctly in $-y$-direction because we choose upward direction as positive. Since the acceleration due to gravity is always downward, it is in the negative direction and we have
+We assume that the motion is in y-direction, more correctly in -y-direction because we choose upward direction as positive. Since the acceleration due to gravity is always downward, it is in the negative direction and we have
 
-$$
-a = -g = -9.8\,\mathrm{m\,s^{-2}}
-$$
+\[
+a = - g = - 9. 8 \mathrm{ms} ^ {- 2}
+\]
 
-The object is released from rest at $y = 0$. Therefore, $v_0 = 0$ and the equations of motion become:
+The object is released from rest at y=0. Therefore,  \( v_{0}=0 \)  and the equations of motion become:
 
-$$
-v = 0 - gt = -9.8t\,\mathrm{m\,s^{-1}}
-$$
+\[
+v = 0 - g t \quad = - 9. 8 t \quad \mathrm{ms} ^ {- 1}
+\]
 
-$$
-y = 0 - \frac{1}{2}gt^2 = -4.9t^2\,\mathrm{m}
-$$
+\[
+y = 0 - \frac {1}{2} g t ^ {2} = - 4. 9 t ^ {2} \mathrm{m}
+\]
 
-$$
-v^2 = 0 - 2gy = -19.6y\,\mathrm{m^2\,s^{-2}}
-$$
+\[
+v ^ {2} = 0 - 2 g y = - 1 9. 6 y \mathrm{m} ^ {2} \mathrm{s} ^ {- 2}
+\]
 
 These equations give the velocity and the distance travelled as a function of time and also the variation of velocity with distance. The variation of acceleration, velocity, and distance, with time have been plotted in Fig. 2.7(a), (b) and (c).
 
@@ -628,7 +627,7 @@ if the position of the object at time \( t = 0 \) is 0. If the particle starts a
 | --- | --- | --- | --- | --- |
 |  Path length |  | [L] | m |   |
 |  Displacement | \( \Delta x \) | [L] | m | \( = {x}_{0} - {x}_{1} \)In one dimension, its sign indicates the direction.  |
-|  Velocity(a) Average(b) Instantaneous | \( \bar{v} \)\( v \) | \( [LT^{-1}] \) | \( m\;s^{-1} \) | \( = \frac{\Delta x}{\Delta t} \)\( = \lim_{\Delta t\rightarrow 0}\frac{\Delta x}{\Delta t}=\frac{dx}{dt} \)In one dimension, its sign indicates the direction.  |
+|  Velocity(a) Average(b) Instantaneous | \( \bar{v} \)\( v \) | \( [LT^{-1}] \) | \( m\ s^{-1} \) | \( = \frac{\Delta x}{\Delta t} \)\( = \lim_{\Delta t \to 0}\frac{\Delta x}{\Delta t} = \frac{dx}{dt} \)In one dimension, its sign indicates the direction.  |
 
 Reprint 2026-27
 
@@ -640,7 +639,7 @@ MOTION IN A STRAIGHT LINE
 | --- | --- | --- | --- | --- |
 |  Acceleration (a) Average (b) Instantaneous | $$\overline{a}$$ $$a$$ | [LT^{-1}] | m s^{-2} | = $$\frac{\Delta v}{\Delta t}$$ = $$\lim_{\Delta t \to 0} \frac{\Delta v}{\Delta t} = \frac{\mathrm{d}v}{\mathrm{d}t}$$ In one dimension, its sign indicates the direction.  |
 
-### POINTS TO PONDER
+# POINTS TO PONDER
 
 1. The origin and the positive direction of an axis are a matter of choice. You should first specify this choice before you assign signs to quantities like displacement, velocity and acceleration.
 2. If a particle is speeding up, acceleration is in the direction of velocity; if its speed is decreasing, acceleration is in the direction opposite to that of the velocity. This statement is independent of the choice of the origin and the axis.

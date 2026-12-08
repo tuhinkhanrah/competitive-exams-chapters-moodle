@@ -176,7 +176,7 @@ The velocity of the revolving electron can be computed from Eq. (12.3) with m = 
 
 $$v = \frac{e}{\sqrt{4\pi\varepsilon_0 m r}} = 2.2 \times 10^6 \text{ m/s}.$$
 
-## 12.3 ATOMIC SPECTRA
+### 12.3 ATOMIC SPECTRA
 
 As mentioned in Section 12.1, each element has a characteristic spectrum of radiation, which it emits. When an atomic gas or vapour is excited at low pressure, usually by passing an electric current through it, the emitted radiation has a spectrum which contains certain specific wavelengths only. A spectrum of this kind is termed as emission line spectrum and it
 
@@ -280,49 +280,55 @@ Total energy, E (eV)
 
 FIGURE 12.7 The energy level diagram for the hydrogen atom. The electron in a hydrogen atom at room temperature spends most of its time in the ground state. To ionise a hydrogen atom an electron from the ground state. 13.6 eV of energy must be supplied. (The horizontal lines specify the presence of allowed energy states.)
 
-### 12.4.1 Energy levels
+#### 12.4.1 Energy levels
 
-The energy of an atom is the least (largest negative value) when its electron is revolving in an orbit closest to the nucleus i.e., the one for which n = 1. For n = 2, 3, ... the absolute value of the energy E is smaller, hence the energy is progressively larger in the outer orbits. The lowest state of the atom, called the ground state, is that of the lowest energy, with the electron revolving in the orbit of smallest radius, the Bohr radius, a₀. The energy of this state (n = 1), E₁ is -13.6 eV. Therefore, the minimum energy required to free the electron from the ground state of the hydrogen atom is 13.6 eV. It is called the ionisation energy of the hydrogen atom. This prediction of the Bohr's model is in excellent agreement with the experimental value of ionisation energy.
+The energy of an atom is the least (largest negative value) when its electron is revolving in an orbit closest to the nucleus i.e., the one for which n = 1. For n = 2, 3, ... the absolute value of the energy E is smaller, hence the energy is progressively larger in the outer orbits. The lowest state of the atom, called the ground state, is that of the lowest energy, with the electron revolving in the orbit of smallest radius, the Bohr radius,  \( a_{0} \) . The energy of this state (n = 1),  \( E_{1} \)  is -13.6 eV. Therefore, the minimum energy required to free the electron from the ground state of the hydrogen atom is 13.6 eV. It is called the ionisation energy of the hydrogen atom. This prediction of the Bohr's model is in excellent agreement with the experimental value of ionisation energy.
 
-At room temperature, most of the hydrogen atoms are in ground state. When a hydrogen atom receives energy by processes such as electron collisions, the atom may acquire sufficient energy to raise the electron to higher energy states. The atom is then said to be in an excited state. From Eq. (12.10), for n = 2; the energy E₂ is -3.40 eV. It means that the energy required to excite an electron in hydrogen atom to its first excited state, is an energy equal to E₂ - E₁ = -3.40 eV - (-13.6) eV = 10.2 eV. Similarly, E₃ = -1.51 eV and E₃ - E₁ = 12.09 eV, or to excite the hydrogen atom from its ground state (n = 1) to second excited state (n = 3), 12.09 eV energy is required, and so on. From these excited states the electron can then fall back to a state of lower energy, emitting a photon in the process. Thus, as the excitation of hydrogen atom increases (that is as n increases) the value of minimum energy required to free the electron from the excited atom decreases.
+At room temperature, most of the hydrogen atoms are in ground state. When a hydrogen atom receives energy by processes such as electron collisions, the atom may acquire sufficient energy to raise the electron to higher energy states. The atom is then said to be in an excited state. From Eq. (12.10), for n = 2; the energy  \( E_{2} \)  is -3.40 eV. It means that the energy required to excite an electron in hydrogen atom to its first excited state, is an energy equal to  \( E_{2} - E_{1} = -3.40 \, eV - (-13.6) \, eV = 10.2 \, eV \) . Similarly,  \( E_{3} = -1.51 \, eV \)  and  \( E_{3} - E_{1} = 12.09 \, eV \) , or to excite the hydrogen atom from its ground state (n = 1) to second excited state (n = 3), 12.09 eV energy is required, and so on. From these excited states the electron can then fall back to a state of lower energy, emitting a photon in the process. Thus, as the excitation of hydrogen atom increases (that is as n increases) the value of minimum energy required to free the electron from the excited atom decreases.
 
 The energy level diagram* for the stationary states of a hydrogen atom, computed from Eq. (12.10), is given in
 
-Fig. 12.7. The principal quantum number n labels the stationary states in the ascending order of energy. In this diagram, the highest energy state corresponds to n = ∞ in Eq. (12.10) and has an energy of 0 eV. This is the energy of the atom when the electron is completely removed (r = ∞) from the nucleus and is at rest. Observe how the energies of the excited states come closer and closer together as n increases.
+Fig. 12.7. The principal quantum number n labels the stationary states in the ascending order of energy. In this diagram, the highest energy state corresponds to  \( n = \infty \)  in Eq. (12.10) and has an energy of 0 eV. This is the energy of the atom when the electron is completely removed ( \( r = \infty \) ) from the nucleus and is at rest. Observe how the energies of the excited states come closer and closer together as n increases.
 
-## 12.5 THE LINE SPECTRA OF THE HYDROGEN ATOM
+### 12.5 THE LINE SPECTRA OF THE HYDROGEN ATOM
 
-According to the third postulate of Bohr's model, when an atom makes a transition from the higher energy state with quantum number nᵢ to the lower energy state with quantum number nⱼ (nⱼ < nᵢ), the difference of energy is carried away by a photon of frequency νᵢⱼ such that
+According to the third postulate of Bohr's model, when an atom makes a transition from the higher energy state with quantum number \( n_i \) to the lower energy state with quantum number \( n_f \) (\( n_f < n_i \)), the difference of energy is carried away by a photon of frequency \( v_{ij} \) such that
 
 300
 
-* An electron can have any total energy above E = 0 eV. In such situations the electron is free. Thus there is a continuum of energy states above E = 0 eV, as shown in Fig. 12.7.
+* An electron can have any total energy above \( E = 0 \) eV. In such situations the electron is free. Thus there is a continuum of energy states above \( E = 0 \) eV, as shown in Fig. 12.7.
 
 Reprint 2026-27
 
 Atoms
 
-$$h v_{if} = E_{ni} - E_{nf} \tag{12.11}$$
+\[
+h v _ {i f} = E _ {n i} - E _ {n f}
+\]
 
-Since both $n_f$ and $n_i$ are integers, this immediately shows that in transitions between different atomic levels, light is radiated in various discrete frequencies.
+(12.11)
+
+Since both  \( n_{f} \)  and  \( n_{i} \)  are integers, this immediately shows that in transitions between different atomic levels, light is radiated in various discrete frequencies.
 
 The various lines in the atomic spectra are produced when electrons jump from higher energy state to a lower energy state and photons are emitted. These spectral lines are called emission lines. But when an atom absorbs a photon that has precisely the same energy needed by the electron in a lower energy state to make transitions to a higher energy state, the process is called absorption. Thus if photons with a continuous range of frequencies pass through a rarefied gas and then are analysed with a spectrometer, a series of dark spectral absorption lines appear in the continuous spectrum. The dark lines indicate the frequencies that have been absorbed by the atoms of the gas.
 
 The explanation of the hydrogen atom spectrum provided by Bohr's model was a brilliant achievement, which greatly stimulated progress towards the modern quantum theory. In 1922, Bohr was awarded Nobel Prize in Physics.
 
-## 12.6 DE BROGLIE'S EXPLANATION OF BOHR'S SECOND POSTULATE OF QUANTISATION
+### 12.6 DE BROGLIE'S EXPLANATION OF BOHR'S SECOND POSTULATE OF QUANTISATION
 
-Of all the postulates, Bohr made in his model of the atom, perhaps the most puzzling is his second postulate. It states that the angular momentum of the electron orbiting around the nucleus is quantised (that is, $L_n = nh/2\pi$; $n = 1, 2, 3 \dots$). Why should the angular momentum have only those values that are integral multiples of $h/2\pi$? The French physicist Louis de Broglie explained this puzzle in 1923, ten years after Bohr proposed his model.
+Of all the postulates, Bohr made in his model of the atom, perhaps the most puzzling is his second postulate. It states that the angular momentum of the electron orbiting around the nucleus is quantised (that is,  \( L_{n} = nh/2\pi \) ; n = 1, 2, 3 ...). Why should the angular momentum have only those values that are integral multiples of  \( h/2\pi \) ? The French physicist Louis de Broglie explained this puzzle in 1923, ten years after Bohr proposed his model.
 
-We studied, in Chapter 11, about the de Broglie's hypothesis that material particles, such as electrons, also have a wave nature. C. J. Davisson and L. H. Germer later experimentally verified the wave nature of electrons in 1927. Louis de Broglie argued that the electron in its circular orbit, as proposed by Bohr, must be seen as a particle wave. In analogy to waves travelling on a string, particle waves too can lead to standing waves under resonant conditions. From Chapter 14 of Class XI Physics textbook, we know that when a string is plucked, a vast number of wavelengths are excited. However only those wavelengths survive which have nodes at the ends and form the standing wave in the string. It means that in a string, standing waves are formed when the total distance travelled by a wave down the string and back is one wavelength, two wavelengths, or any integral number of wavelengths. Waves with other wavelengths interfere with themselves upon reflection and their amplitudes quickly drop to zero. For an electron moving in $n^{\text{th}}$ circular orbit of radius $r_n$, the total distance is the circumference of the orbit, $2\pi r_n$. Thus
+We studied, in Chapter 11, about the de Broglie's hypothesis that material particles, such as electrons, also have a wave nature. C. J. Davisson and L. H. Germer later experimentally verified the wave nature of electrons in 1927. Louis de Broglie argued that the electron in its circular orbit, as proposed by Bohr, must be seen as a particle wave. In analogy to waves travelling on a string, particle waves too can lead to standing waves under resonant conditions. From Chapter 14 of Class XI Physics textbook, we know that when a string is plucked, a vast number of wavelengths are excited. However only those wavelengths survive which have nodes at the ends and form the standing wave in the string. It means
+
+that in a string, standing waves are formed when the total distance travelled by a wave down the string and back is one wavelength, two wavelengths, or any integral number of wavelengths. Waves with other wavelengths interfere with themselves upon reflection and their amplitudes quickly drop to zero. For an electron moving in  \( n^{th} \)  circular orbit of radius  \( r_{n} \) , the total distance is the circumference of the orbit,  \( 2\pi r_{n} \) . Thus
 
 ![img-10.jpeg](img-10.jpeg)
 
-**FIGURE 12.8** A standing wave is shown on a circular orbit where four de Broglie wavelengths fit into the circumference of the orbit.
-
-301
+FIGURE 12.8 A standing wave is shown on a circular orbit where four de Broglie wavelengths fit into the circumference of the orbit.
 
 Reprint 2026-27
+
+301
 
 Physics
 

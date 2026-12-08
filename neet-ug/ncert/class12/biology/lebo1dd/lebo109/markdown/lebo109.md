@@ -134,9 +134,9 @@ $$
 
 Restriction enzymes cut the strand of DNA a little away from the centre of the palindrome sites, but between the same two bases on the opposite strands. This leaves single stranded portions at the ends. There are overhanging stretches called sticky ends on each strand (Figure 9.1). These are named so because they form hydrogen bonds with their complementary cut counterparts. This stickiness of the ends facilitates the action of the enzyme DNA ligase.
 
-Restriction endonucleases are used in genetic engineering to form ‘recombinant’ molecules of DNA, which are composed of DNA from different sources/genomes.
+Restriction endonucleases are used in genetic engineering to form 'recombinant' molecules of DNA, which are composed of DNA from different sources/genomes.
 
-When cut by the same restriction enzyme, the resultant DNA fragments have the same kind of ‘sticky-ends’ and, these can be joined together (end-to-end) using DNA ligases (Figure 9.2).
+When cut by the same restriction enzyme, the resultant DNA fragments have the same kind of 'sticky-ends' and, these can be joined together (end-to-end) using DNA ligases (Figure 9.2).
 
 ![img-5.jpeg](img-5.jpeg)
 

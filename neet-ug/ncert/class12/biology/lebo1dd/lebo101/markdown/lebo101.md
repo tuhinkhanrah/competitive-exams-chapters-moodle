@@ -183,9 +183,9 @@ Reprint 2026-27
 
 SEXUAL REPRODUCTION IN FLOWERING PLANTS
 
-[Non-Text]
-
 ![img-18.jpeg](img-18.jpeg)
+
+![img-19.jpeg](img-19.jpeg)
 
 Figure 1.7 (a) A dissected flower of Hibiscus showing pistil (other floral parts have been removed); (b) Multicarpellary, syncarpous pistil of Papaver; (c) A multicarpellary, apocarpous gynoecium of Michelia; (d) A diagrammatic view of a typical anatropous ovule
 
@@ -203,15 +203,15 @@ Reprint 2026-27
 
 BIOLOGY
 
-![img-19.jpeg](img-19.jpeg)
-
 ![img-20.jpeg](img-20.jpeg)
 
 ![img-21.jpeg](img-21.jpeg)
 
+![img-22.jpeg](img-22.jpeg)
+
 (a)
 
-![img-22.jpeg](img-22.jpeg)
+![img-23.jpeg](img-23.jpeg)
 
 Figure 1.8 (a) Parts of the ovule showing a large megaspore mother cell, a dyad and a tetrad of megaspores; (b) 2, 4, and 8-nucleate stages of embryo sac and a mature embryo sac; (c) A diagrammatic representation of the mature embryo sac.
 
@@ -245,15 +245,15 @@ Reprint 2026-27
 
 BIOLOGY
 
-![img-23.jpeg](img-23.jpeg)
+![img-24.jpeg](img-24.jpeg)
 
 (a)
 
-![img-24.jpeg](img-24.jpeg)
+![img-25.jpeg](img-25.jpeg)
 
 (b)
 
-![img-25.jpeg](img-25.jpeg)
+![img-26.jpeg](img-26.jpeg)
 
 (c)
 
@@ -277,7 +277,7 @@ Pollination by water is quite rare in flowering plants and is limited to about 3
 
 Both wind and water pollinated flowers are not very colourful and do not produce nectar. *What would be the reason for this?*
 
-![img-26.jpeg](img-26.jpeg)
+![img-27.jpeg](img-27.jpeg)
 
 **Figure 1.10** A wind-pollinated plant showing compact inflorescence and well-exposed stamens
 
@@ -287,11 +287,11 @@ Reprint 2026-27
 
 BIOLOGY
 
-![img-27.jpeg](img-27.jpeg)
+![img-28.jpeg](img-28.jpeg)
 
 (a)
 
-![img-28.jpeg](img-28.jpeg)
+![img-29.jpeg](img-29.jpeg)
 
 (b)
 
@@ -327,23 +327,23 @@ Reprint 2026-27
 
 BIOLOGY
 
-![img-29.jpeg](img-29.jpeg)
+![img-30.jpeg](img-30.jpeg)
 
 (a)
 
-![img-30.jpeg](img-30.jpeg)
+![img-31.jpeg](img-31.jpeg)
 
 (b)
 
-![img-31.jpeg](img-31.jpeg)
+![img-32.jpeg](img-32.jpeg)
 
 (c)
 
-![img-32.jpeg](img-32.jpeg)
+![img-33.jpeg](img-33.jpeg)
 
 (d)
 
-![img-33.jpeg](img-33.jpeg)
+![img-34.jpeg](img-34.jpeg)
 
 Figure 1.12
 
@@ -379,7 +379,7 @@ BIOLOGY
 
 After entering one of the synergids, the pollen tube releases the two male gametes into the cytoplasm of the synergid. One of the male gametes moves towards the egg cell and fuses with its nucleus thus completing the syngamy. This results in the formation of a diploid cell, the zygote. The other male gamete moves towards the two polar nuclei located in the central cell and fuses with them to produce a triploid primary endosperm nucleus (PEN) (Figure 1.13a). As this involves the fusion of three haploid nuclei it is termed triple fusion. Since two types of fusions, syngamy and triple fusion take place in an embryo sac the phenomenon is termed double fertilisation, an event unique to flowering plants. The central cell after triple fusion becomes the primary endosperm cell (PEC) and develops into the endosperm while the zygote develops into an embryo.
 
-![img-34.jpeg](img-34.jpeg)
+![img-35.jpeg](img-35.jpeg)
 
 Figure 1.13 (a) Fertilised embryo sac showing zygote and Primary Endosperm Nucleus (PEN); (b) Stages in embryo development in a dicot [shown in reduced size as compared to (a)]
 
@@ -409,11 +409,11 @@ A typical dicotyledonous embryo (Figure 1.14a), consists of an **embryonal axis*
 
 Embryos of monocotyledons (Figure 1.14 b) possess only one cotyledon. In the grass family the cotyledon is called **scutellum** that is situated towards one side (lateral) of the embryonal axis. At its lower end, the embryonal axis has the
 
-![img-35.jpeg](img-35.jpeg)
+![img-36.jpeg](img-36.jpeg)
 
 (a)
 
-![img-36.jpeg](img-36.jpeg)
+![img-37.jpeg](img-37.jpeg)
 
 (b)
 
@@ -445,19 +445,19 @@ Reprint 2026-27
 
 SEXUAL REPRODUCTION IN FLOWERING PLANTS
 
-![img-37.jpeg](img-37.jpeg)
-
 ![img-38.jpeg](img-38.jpeg)
 
 ![img-39.jpeg](img-39.jpeg)
 
 ![img-40.jpeg](img-40.jpeg)
 
-(a)
-
 ![img-41.jpeg](img-41.jpeg)
 
+(a)
+
 ![img-42.jpeg](img-42.jpeg)
+
+![img-43.jpeg](img-43.jpeg)
 
 (b)
 
@@ -471,7 +471,7 @@ Seeds offer several advantages to angiosperms. Firstly, since reproductive proce
 
 Reprint 2026-27
 
-![img-43.jpeg](img-43.jpeg)
+![img-44.jpeg](img-44.jpeg)
 
 BIOLOGY
 
@@ -513,7 +513,7 @@ The pistil has three parts – the stigma, style and the ovary. Ovules are prese
 
 Reprint 2026-27
 
-![img-44.jpeg](img-44.jpeg)
+![img-45.jpeg](img-45.jpeg)
 
 BIOLOGY
 
@@ -545,7 +545,7 @@ Reprint 2026-27
 
 SEXUAL REPRODUCTION IN FLOWERING PLANTS
 
-![img-45.jpeg](img-45.jpeg)
+![img-46.jpeg](img-46.jpeg)
 
 7. What are chasmogamous flowers? Can cross-pollination occur in cleistogamous flowers? Give reasons for your answer.
 8. Mention two strategies evolved to prevent self-pollination in flowers.

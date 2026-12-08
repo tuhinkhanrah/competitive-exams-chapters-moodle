@@ -104,33 +104,33 @@ Figure 6.3 Example of homologous organs in (a) Plants and (b) Animals
 
 Reprint 2026-27
 
-![img-6.jpeg](img-6.jpeg)
-
 BIOLOGY
 
-![img-7.jpeg](img-7.jpeg)
+![img-6.jpeg](img-6.jpeg)
 
 (a)
 
-![img-8.jpeg](img-8.jpeg)
+![img-7.jpeg](img-7.jpeg)
 
 (b)
 
-**Figure 6.4** Figure showing white - winged moth and dark - winged moth (melanised) on a tree trunk (a) In unpolluted area (b) In polluted area
+Figure 6.4 Figure showing white - winged moth and dark - winged moth (melanised) on a tree trunk (a) In unpolluted area (b) In polluted area
 
-The explanation put forth for this observation was that 'predators will spot a moth against a contrasting background'. During post-industrialisation period, the tree trunks became dark due to industrial smoke and soots. Under this condition the white-winged moth did not survive due to predators, dark-winged or melanised moth survived. Before industrialisation set in, thick growth of almost white-coloured lichen covered the trees - in that background the white winged moth survived but the dark-coloured moth were picked out by predators. *Do you know that lichens can be used as industrial pollution indicators?* They will not grow in areas that are polluted. Hence, moths that were able to camouflage themselves, i.e., hide in the background, survived (Figure 6.4). This understanding is supported by the fact that in areas where industrialisation did not occur e.g., in rural areas, the count of melanic moths was low. This showed that in a mixed population, those that can better-adapt, survive and increase in population size. Remember that no variant is completely wiped out.
+The explanation put forth for this observation was that 'predators will spot a moth against a contrasting background'. During post-industrialisation period, the tree trunks became dark due to industrial smoke and soots. Under this condition the white-winged moth did not survive due to predators, dark-winged or melanised moth survived. Before industrialisation set in, thick growth of almost white-coloured lichen covered the trees - in that background the white winged moth survived but the dark-coloured moth were picked out by predators. Do you know that lichens can be used as industrial pollution indicators? They will not grow in areas that are polluted. Hence, moths that were able to camouflage themselves, i.e., hide in the background, survived (Figure 6.4). This understanding is supported by the fact that in areas where industrialisation did not occur e.g., in rural areas, the count of melanic moths was low. This showed that in a mixed population, those that can better-adapt, survive and increase in population size. Remember that no variant is completely wiped out.
 
 Similarly, excess use of herbicides, pesticides, etc., has only resulted in selection of resistant varieties in a much lesser time scale. This is also true for microbes against which we employ antibiotics or drugs against eukaryotic organisms/cell. Hence, resistant organisms/cells are appearing in a time scale of months or years and not centuries. These are examples of evolution by anthropogenic action. This also tells us that evolution is not a directed process in the sense of determinism. It is a stochastic process based on chance events in nature and chance mutation in the organisms.
 
-## 6.4 WHAT IS ADAPTIVE RADIATION?
+116
+
+### 6.4 WHAT IS ADAPTIVE RADIATION?
 
 During his journey Darwin went to Galapagos Islands. There he observed an amazing diversity of creatures. Of particular interest, small black birds later called Darwin's Finches amazed him. He realised that there were many
-
-116
 
 Reprint 2026-27
 
 EVOLUTION
+
+![img-8.jpeg](img-8.jpeg)
 
 ![img-9.jpeg](img-9.jpeg)
 
@@ -138,13 +138,11 @@ EVOLUTION
 
 ![img-11.jpeg](img-11.jpeg)
 
-![img-12.jpeg](img-12.jpeg)
-
 Figure 6.5 Variety of beaks of finches that Darwin found in Galapagos Island
 
 varieties of finches in the same island. All the varieties, he conjectured, evolved on the island itself. From the original seed-eating features, many other forms with altered beaks arose, enabling them to become insectivorous and vegetarian finches (Figure 6.5). This process of evolution of different species in a given geographical area starting from a point and literally radiating to other areas of geography (habitats) is called adaptive radiation. Darwin's finches represent one of the best examples of this phenomenon. Another example is Australian marsupials. A number of marsupials, each different from the other (Figure 6.6) evolved from an ancestral stock, but all within the Australian island continent. When more than one adaptive radiation appeared to have occurred in an isolated geographical area (representing
 
-![img-13.jpeg](img-13.jpeg)
+![img-12.jpeg](img-12.jpeg)
 
 Figure 6.6 Adaptive radiation of marsupials of Australia
 
@@ -191,7 +189,7 @@ organs. He gave the examples of Giraffes who in an attempt to forage leaves on t
 
 Is evolution a process or the result of a process? The world we see, inanimate and animate, is only the success stories of evolution. When we describe the story of this world we describe evolution as a process. On the other hand when we describe the story of life on earth, we treat evolution as a consequence of a process called natural selection. We are still not very clear whether to regard evolution and natural selection as processes or end result of unknown processes.
 
-It is possible that the work of Thomas Malthus on populations influenced Darwin. Natural selection is based on certain observations which are factual. For example, natural resources are limited, populations are stable in size except for seasonal fluctuation, members of a population vary in characteristics (in fact no two individuals are alike) even though they look superficially similar, most of variations are inherited etc. The fact that theoretically population size will grow exponentially if everybody reproduced maximally (this fact can be seen in a growing bacterial population) and the fact that population sizes in reality are limited, means that there had been competition for resources. Only some survived and grew at the cost of others that could not flourish. The novelty and brilliant insight of Darwin was this: he asserted that variations, which are heritable and which make resource utilisation better for few (adapted to habitat better) will enable only those to reproduce and leave more progeny. Hence for a period of time, over many generations, survivors will leave more progeny and there would be a change in population characteristic and hence new forms appear to arise.
+It is possible that the work of Thomas Malthus on populations influenced Darwin. Natural selection is based on certain observations which are factual. For example, natural resources are limited, populations are stable in size except for seasonal fluctuation, members of a population vary in characteristics (infact no two individuals are alike) even though they look superficially similar, most of variations are inherited etc. The fact that theoretically population size will grow exponentially if everybody reproduced maximally (this fact can be seen in a growing bacterial population) and the fact that population sizes in reality are limited, means that there had been competition for resources. Only some survived and grew at the cost of others that could not flourish. The novelty and brilliant insight of Darwin was this: he asserted that variations, which are heritable and which make resource utilisation better for few (adapted to habitat better) will enable only those to reproduce and leave more progeny. Hence for a period of time, over many generations, survivors will leave more progeny and there would be a change in population characteristic and hence new forms appear to arise.
 
 ## 6.6 MECHANISM OF EVOLUTION
 
@@ -209,7 +207,7 @@ In a given population one can find out the frequency of occurrence of alleles of
 
 This principle says that allele frequencies in a population are stable and is constant from generation to generation. The gene pool (total genes and their alleles in a population) remains a constant. This is called genetic equilibrium. Sum total of all the allelic frequencies is 1. Individual
 
-![img-14.jpeg](img-14.jpeg)
+![img-13.jpeg](img-13.jpeg)
 
 Figure 6.8 Diagrammatic representation of the operation of natural selection on different traits : (a) Stabilising (b) Directional and (c) Disruptive
 
@@ -235,7 +233,7 @@ Reprint 2026-27
 
 BIOLOGY
 
-![img-15.jpeg](img-15.jpeg)
+![img-14.jpeg](img-14.jpeg)
 
 Figure 6.9 A sketch of the evolution of plant forms through geological periods
 
@@ -247,9 +245,9 @@ Reprint 2026-27
 
 EVOLUTION
 
-![img-16.jpeg](img-16.jpeg)
+![img-15.jpeg](img-15.jpeg)
 
-![img-17.jpeg](img-17.jpeg)
+![img-16.jpeg](img-16.jpeg)
 
 Figure 6.10 Representative evolutionary history of vertebrates through geological periods
 
@@ -259,7 +257,7 @@ first amphibians that lived on both land and water. There are no specimens of th
 
 Reprint 2026-27
 
-![img-18.jpeg](img-18.jpeg)
+![img-17.jpeg](img-17.jpeg)
 
 BIOLOGY
 
@@ -281,9 +279,9 @@ Reprint 2026-27
 
 EVOLUTION
 
-![img-19.jpeg](img-19.jpeg)
+![img-18.jpeg](img-18.jpeg)
 
-![img-20.jpeg](img-20.jpeg)
+![img-19.jpeg](img-19.jpeg)
 
 **Figure 6.11** A comparison of the skulls of adult modern human being, baby chimpanzee and adult chimpanzee. The skull of baby chimpanzee is more like adult human skull than adult chimpanzee skull
 

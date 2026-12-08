@@ -116,9 +116,9 @@ Figure 2.5 Diagrammatic sectional view of a seminiferous tubule (enlarged)
 
 Reprint 2026-27
 
-BIOLOGY
-
 ![img-9.jpeg](img-9.jpeg)
+
+![img-10.jpeg](img-10.jpeg)
 
 Figure 2.6 Structure of a sperm
 
@@ -144,11 +144,11 @@ secondary oocyte retains bulk of the nutrient rich cytoplasm of the primary oocy
 
 spermatogenesis and oogenesis? A diagrammatic representation of spermatogenesis and oogenesis is given below (Figure 2.8).
 
-![img-10.jpeg](img-10.jpeg)
+![img-11.jpeg](img-11.jpeg)
 
 Figure 2.7 Diagrammatic Section view of ovary
 
-![img-11.jpeg](img-11.jpeg)
+![img-12.jpeg](img-12.jpeg)
 
 Figure 2.8 Schematic representation of (a) Spermatogenesis; (b) Oogenesis
 
@@ -162,7 +162,7 @@ Reprint 2026-27
 
 BIOLOGY
 
-![img-12.jpeg](img-12.jpeg)
+![img-13.jpeg](img-13.jpeg)
 
 Figure 2.9 Diagrammatic presentation of various events during a menstrual cycle
 
@@ -174,7 +174,7 @@ Reprint 2026-27
 
 HUMAN REPRODUCTION
 
-![img-13.jpeg](img-13.jpeg)
+![img-14.jpeg](img-14.jpeg)
 
 gonadotropins (LH and FSH) increases gradually during the follicular phase, and stimulates follicular development as well as secretion of estrogens by the growing follicles. Both LH and FSH attain a peak level in the middle of cycle (about 14th day). Rapid secretion of LH leading to its maximum level during the mid-cycle called LH surge induces rupture of Graafian follicle and thereby the release of ovum (**ovulation**). The ovulation (ovulatory phase) is followed by the luteal phase during which the remaining parts of the Graafian follicle transform as the **corpus luteum** (Figure 2.9). The corpus luteum secretes large amounts of progesterone which is essential for maintenance of the endometrium. Such an endometrium is necessary for implantation of the fertilised ovum and other events of pregnancy. During pregnancy all events of the menstrual cycle stop and there is no menstruation. In the absence of fertilisation, the corpus luteum degenerates. This causes disintegration of the endometrium leading to menstruation, marking a new cycle. In human beings, menstrual cycles ceases around 50 years of age; that is termed as **menopause**. Cyclic menstruation is an indicator of normal reproductive phase and extends between menarche and menopause.
 
@@ -188,7 +188,7 @@ The process of fusion of a sperm with an ovum is called **fertilisation**. Durin
 
 Maintenance of hygiene and sanitation during menstruation is very important. Take bath and clean yourself regularly. Use sanitary napkins or clean homemade pads. Change sanitary napkins or homemade pads after every 4–5 hrs as per the requirement. Dispose of the used sanitary napkins properly wrapping it with a used paper. Do not throw the used napkins in the drainpipe of toilets or in the open area. After handling the napkin wash hands with soap.
 
-![img-14.jpeg](img-14.jpeg)
+![img-15.jpeg](img-15.jpeg)
 
 Figure 2.10 Ovum surrounded by few sperms
 
@@ -204,7 +204,7 @@ One has to remember that the sex of the baby has been decided at this stage itse
 
 The mitotic division starts as the zygote moves through the isthmus of the oviduct called **cleavage** towards the uterus (Figure 2.11) and forms 2, 4, 8, 16 daughter cells called **blastomeres**. The embryo with 8 to 16
 
-![img-15.jpeg](img-15.jpeg)
+![img-16.jpeg](img-16.jpeg)
 
 Figure 2.11 Transport of ovum, fertilisation and passage of growing embryo through fallopian tube
 
@@ -226,7 +226,7 @@ the ovary. Let us remember that hCG, hPL and relaxin are produced in women only 
 
 Immediately after implantation, the inner cell mass (embryo) differentiates
 
-![img-16.jpeg](img-16.jpeg)
+![img-17.jpeg](img-17.jpeg)
 
 Figure 2.12 The human foetus within the uterus
 
@@ -252,7 +252,7 @@ Reprint 2026-27
 
 HUMAN REPRODUCTION
 
-![img-17.jpeg](img-17.jpeg)
+![img-18.jpeg](img-18.jpeg)
 
 ## SUMMARY
 
@@ -275,16 +275,16 @@ Spermatogenesis results in the formation of sperms that are transported by the m
 
 Reprint 2026-27
 
-![img-18.jpeg](img-18.jpeg)
+![img-19.jpeg](img-19.jpeg)
 
 BIOLOGY
 
-(f) The process of release of ovum from a mature follicle is called ______
-(g) Ovulation is induced by a hormone called ______
-(h) The fusion of male and female gametes is called ______
-(i) Fertilisation takes place in ______
-(j) Zygote divides to form ______ which is implanted in uterus.
-(k) The structure which provides vascular connection between foetus and uterus is called ______
+(f) The process of release of ovum from a mature follicle is called ________
+(g) Ovulation is induced by a hormone called ________
+(h) The fusion of male and female gametes is called ________
+(i) Fertilisation takes place in ________
+(j) Zygote divides to form ________ which is implanted in uterus.
+(k) The structure which provides vascular connection between foetus and uterus is called ________
 2. Draw a labelled diagram of male reproductive system.
 3. Draw a labelled diagram of female reproductive system.
 4. Write two major functions each of testis and ovary.

@@ -52,21 +52,19 @@ An ideal contraceptive should be user-friendly, easily available, effective and 
 
 Reprint 2026-27
 
-![img-3.jpeg](img-3.jpeg)
-
 BIOLOGY
 
 Natural methods work on the principle of avoiding chances of ovum and sperms meeting. Periodic abstinence is one such method in which the couples avoid or abstain from coitus from day 10 to 17 of the menstrual cycle when ovulation could be expected. As chances of fertilisation are very high during this period, it is called the fertile period. Therefore, by
 
-![img-4.jpeg](img-4.jpeg)
+![img-3.jpeg](img-3.jpeg)
 
 Figure 3.1(a) Condom for male
 
-![img-5.jpeg](img-5.jpeg)
+![img-4.jpeg](img-4.jpeg)
 
 Figure 3.1(b) Condom for female
 
-![img-6.jpeg](img-6.jpeg)
+![img-5.jpeg](img-5.jpeg)
 
 Figure 3.2. Copper T (CuT)
 
@@ -92,15 +90,15 @@ Progestogens alone or in combination with estrogen can also be used by females a
 
 Surgical methods, also called **sterilisation**, are generally advised for the male/female partner as a terminal method to prevent any more
 
-![img-7.jpeg](img-7.jpeg)
+![img-6.jpeg](img-6.jpeg)
 
 Figure 3.3 Implants
 
-![img-8.jpeg](img-8.jpeg)
+![img-7.jpeg](img-7.jpeg)
 
 Figure 3.4 (a) Vasectomy
 
-![img-9.jpeg](img-9.jpeg)
+![img-8.jpeg](img-8.jpeg)
 
 Figure 3.4 (b) Tubectomy
 
@@ -153,7 +151,7 @@ A discussion on reproductive health is incomplete without a mention of infertili
 
 Reprint 2026-27
 
-![img-10.jpeg](img-10.jpeg)
+![img-9.jpeg](img-9.jpeg)
 
 BIOLOGY
 
@@ -189,7 +187,7 @@ Inability to conceive or produce children even after 2 years of unprotected sexu
 
 Reprint 2026-27
 
-![img-11.jpeg](img-11.jpeg)
+![img-10.jpeg](img-10.jpeg)
 
 BIOLOGY
 

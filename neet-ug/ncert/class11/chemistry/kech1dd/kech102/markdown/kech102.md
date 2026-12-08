@@ -243,37 +243,39 @@ CHEMISTRY
 
 ### Problem 2.1
 
-Calculate the number of protons, neutrons and electrons in $^{80}_{35}\text{Br}$.
+Calculate the number of protons, neutrons and electrons in $$^{80}_{35}\text{Br}$$.
 
-#### Solution
+### Solution
 
-In this case, $^{80}_{35}\text{Br}$, $Z = 35$, $A = 80$, species is neutral
+In this case, $$^{80}_{35}\text{Br}$$, Z = 35, A = 80, species is neutral
 
-Number of protons = number of electrons = $Z = 35$
+Number of protons = number of electrons = Z = 35
 
-Number of neutrons = $80 - 35 = 45$, (equation 2.4)
+Number of neutrons = 80 - 35 = 45, (equation 2.4)
 
 ### Problem 2.2
 
 The number of electrons, protons and neutrons in a species are equal to 18, 16 and 16 respectively. Assign the proper symbol to the species.
 
-#### Solution
+### Solution
 
 The atomic number is equal to number of protons = 16. The element is sulphur (S).
 
-Atomic mass number = number of protons + number of neutrons = $16 + 16 = 32$
+Atomic mass number = number of protons + number of neutrons = 16 + 16 = 32
 
-Species is not neutral as the number of protons is not equal to electrons. It is anion (negatively charged) with charge equal to excess electrons = $18 - 16 = 2$. Symbol is $^{32}_{16}\text{S}^{2-}$.
+Species is not neutral as the number of protons is not equal to electrons. It is anion (negatively charged) with charge equal to excess electrons = 18 - 16 = 2. Symbol is $$^{32}_{16}\text{S}^{2-}$$.
 
-**Note :** Before using the notation $^{A}_{Z}X$, find out whether the species is a neutral atom, a cation or an anion. If it is a neutral atom, equation (2.3) is valid, i.e., number of protons = number of electrons = atomic number. If the species is an ion, determine whether the number of protons are larger (cation, positive ion) or smaller (anion, negative ion) than the number of electrons. Number of neutrons is always given by A–Z, whether the species is neutral or ion.
+Note : Before using the notation $$^{A}_{Z}X$$, find out whether the species is a neutral atom, a cation or an anion. If it is a neutral atom, equation (2.3) is valid, i.e., number of protons = number of electrons = atomic number. If the species is an ion, determine whether the number of protons are larger (cation, positive ion) or smaller (anion, negative ion) than the number of electrons. Number of neutrons is always given by A-Z, whether the species is neutral or ion.
 
 ### 2.2.5 Drawbacks of Rutherford Model
 
 As you have learnt above, Rutherford nuclear model of an atom is like a small scale solar system with the nucleus playing the role
 
-of the massive sun and the electrons being similar to the lighter planets. When classical mechanics* is applied to the solar system, it shows that the planets describe well-defined orbits around the sun. The gravitational force between the planets is given by the expression $\left(G, \frac{m_1 m_2}{r^2}\right)$ where $m_1$ and $m_2$ are the masses, $r$ is the distance of separation of the masses and $G$ is the gravitational constant. The theory can also calculate precisely the planetary orbits and these are in agreement with the experimental measurements.
+of the massive sun and the electrons being similar to the lighter planets. When classical mechanics* is applied to the solar system, it shows that the planets describe well-defined orbits around the sun. The gravitational force between the planets is given by the expression
 
-The similarity between the solar system and nuclear model suggests that electrons should move around the nucleus in well defined orbits. Further, the coulomb force ($kq_1q_2/r^2$ where $q_1$ and $q_2$ are the charges, $r$ is the distance of separation of the charges and $k$ is the proportionality constant) between electron and the nucleus is mathematically similar to the gravitational force. However, when a body is moving in an orbit, it undergoes acceleration even if it is moving with a constant speed in an orbit because of changing direction. So an electron in the nuclear model describing planet like orbits is under acceleration. According to the electromagnetic theory of Maxwell, charged particles when accelerated should emit electromagnetic radiation (This feature does not exist for planets since they are uncharged). Therefore, an electron in an orbit will emit radiation, the energy carried by radiation comes from electronic motion. The orbit will thus continue to shrink. Calculations show that it should take an electron only $10^{-6}$ s to spiral into the nucleus. But this does not happen. Thus, the Rutherford model cannot explain the stability of an atom. If the motion of an electron is described on the basis of the classical mechanics and electromagnetic theory, you may ask that since the motion of electrons in orbits is leading to the instability of the atom, then why not consider electrons as stationary
+$$\left(\text{G} \cdot \frac{m_1 m_2}{r^2}\right)$$ where $$m_1$$ and $$m_2$$ are the masses, r is the distance of separation of the masses and G is the gravitational constant. The theory can also calculate precisely the planetary orbits and these are in agreement with the experimental measurements.
+
+The similarity between the solar system and nuclear model suggests that electrons should move around the nucleus in well defined orbits. Further, the coulomb force ($$kq_1q_2/r^2$$ where $$q_1$$ and $$q_2$$ are the charges, r is the distance of separation of the charges and k is the proportionality constant) between electron and the nucleus is mathematically similar to the gravitational force. However, when a body is moving in an orbit, it undergoes acceleration even if it is moving with a constant speed in an orbit because of changing direction. So an electron in the nuclear model describing planet like orbits is under acceleration. According to the electromagnetic theory of Maxwell, charged particles when accelerated should emit electromagnetic radiation (This feature does not exist for planets since they are uncharged). Therefore, an electron in an orbit will emit radiation, the energy carried by radiation comes from electronic motion. The orbit will thus continue to shrink. Calculations show that it should take an electron only $$10^{-6}$$ s to spiral into the nucleus. But this does not happen. Thus, the Rutherford model cannot explain the stability of an atom. If the motion of an electron is described on the basis of the classical mechanics and electromagnetic theory, you may ask that since the motion of electrons in orbits is leading to the instability of the atom, then why not consider electrons as stationary
 
 * Classical mechanics is a theoretical science based on Newton's laws of motion. It specifies the laws of motion of macroscopic objects.
 
@@ -515,11 +517,11 @@ STRUCTURE OF ATOM
 
 ### Problem 2.6
 
-Calculate energy of one mole of photons of radiation whose frequency is $5 \times 10^{14}$ Hz.
+Calculate energy of one mole of photons of radiation whose frequency is 5 × 10¹⁴ Hz.
 
 ### Solution
 
-Energy ($E$) of one photon is given by the expression
+Energy (E) of one photon is given by the expression
 
 $$E = h\nu$$
 
@@ -527,15 +529,11 @@ $$h = 6.626 \times 10^{-34} \text{ J s}$$
 
 $$\nu = 5 \times 10^{14} \text{ s}^{-1} \text{ (given)}$$
 
-$$E = (6.626 \times 10^{-34} \text{ J s}) \times (5 \times 10^{14} \text{ s}^{-1})$$
-
-$$= 3.313 \times 10^{-19} \text{ J}$$
+$$\begin{array}{l} E = (6.626 \times 10^{-34} \text{ J s}) \times (5 \times 10^{14} \text{ s}^{-1}) \\ = 3.313 \times 10^{-19} \text{ J} \end{array}$$
 
 Energy of one mole of photons
 
-$$= (3.313 \times 10^{-19} \text{ J}) \times (6.022 \times 10^{23} \text{ mol}^{-1})$$
-
-$$= 199.51 \text{ kJ mol}^{-1}$$
+$$\begin{array}{l} = (3.313 \times 10^{-19} \text{ J}) \times (6.022 \times 10^{23} \text{ mol}^{-1}) \\ = 199.51 \text{ kJ mol}^{-1} \end{array}$$
 
 ### Problem 2.7
 
@@ -547,11 +545,9 @@ Power of the bulb = 100 watt
 
 $$= 100 \text{ J s}^{-1}$$
 
-Energy of one photon $E = h\nu = hc/\lambda$
+Energy of one photon E = hν = hc/λ
 
-$$= \frac{6.626 \times 10^{-34} \text{ J s} \times 3 \times 10^8 \text{ m s}^{-1}}{400 \times 10^{-9} \text{ m}}$$
-
-$$= 4.969 \times 10^{-19} \text{ J}$$
+$$\begin{array}{l} = \frac{6.626 \times 10^{-34} \text{ J s} \times 3 \times 10^8 \text{ m s}^{-1}}{400 \times 10^{-9} \text{ m}} \\ = 4.969 \times 10^{-19} \text{ J} \end{array}$$
 
 Number of photons emitted
 
@@ -559,63 +555,41 @@ $$\frac{100 \text{ J s}^{-1}}{4.969 \times 10^{-19} \text{ J}} = 2.012 \times 10
 
 ### Problem 2.8
 
-When electromagnetic radiation of wavelength 300 nm falls on the surface of sodium, electrons are emitted with a kinetic energy of $1.68 \times 10^5 \text{ J mol}^{-1}$. What is the minimum energy needed to remove an electron from sodium? What is the maximum wavelength that will cause a photoelectron to be emitted?
+When electromagnetic radiation of wavelength 300 nm falls on the surface of sodium, electrons are emitted with a kinetic energy of 1.68 × 10⁵ J mol⁻¹. What is the minimum energy needed to remove an electron from sodium? What is the maximum wavelength that will cause a photoelectron to be emitted?
 
 ### Solution
 
-The energy ($E$) of a 300 nm photon is given by
+The energy (E) of a 300 nm photon is given by
 
-$$h\nu = hc/\lambda$$
-
-$$= \frac{6.626 \times 10^{-34} \text{ J s} \times 3.0 \times 10^8 \text{ m s}^{-1}}{300 \times 10^{-9} \text{ m}}$$
-
-$$= 6.626 \times 10^{-19} \text{ J}$$
+$$\begin{array}{l} h\nu = hc/\lambda \\ = \frac{6.626 \times 10^{-34} \text{ J s} \times 3.0 \times 10^8 \text{ m s}^{-1}}{300 \times 10^{-9} \text{ m}} \\ = 6.626 \times 10^{-19} \text{ J} \end{array}$$
 
 The energy of one mole of photons
 
-$$= 6.626 \times 10^{-19} \text{ J} \times 6.022 \times 10^{23} \text{ mol}^{-1}$$
-
-$$= 3.99 \times 10^5 \text{ J mol}^{-1}$$
+$$\begin{array}{l} = 6.626 \times 10^{-19} \text{ J} \times 6.022 \times 10^{23} \text{ mol}^{-1} \\ = 3.99 \times 10^5 \text{ J mol}^{-1} \end{array}$$
 
 The minimum energy needed to remove one mole of electrons from sodium
 
-$$= (3.99 - 1.68) 10^5 \text{ J mol}^{-1}$$
-
-$$= 2.31 \times 10^5 \text{ J mol}^{-1}$$
+$$\begin{array}{l} = (3.99 - 1.68) 10^5 \text{ J mol}^{-1} \\ = 2.31 \times 10^5 \text{ J mol}^{-1} \end{array}$$
 
 The minimum energy for one electron
 
-$$= \frac{2.31 \times 10^5 \text{ J mol}^{-1}}{6.022 \times 10^{23} \text{ electrons mol}^{-1}}$$
-
-$$= 3.84 \times 10^{-19} \text{ J}$$
+$$\begin{array}{l} = \frac{2.31 \times 10^5 \text{ J mol}^{-1}}{6.022 \times 10^{23} \text{ electrons mol}^{-1}} \\ = 3.84 \times 10^{-19} \text{ J} \end{array}$$
 
 This corresponds to the wavelength
 
-$$\therefore \lambda = \frac{hc}{E}$$
-
-$$= \frac{6.626 \times 10^{-34} \text{ J s} \times 3.0 \times 10^8 \text{ m s}^{-1}}{3.84 \times 10^{-19} \text{ J}}$$
-
-$$= 517 \text{ nm}$$
+$$\begin{array}{l} \therefore \lambda = \frac{hc}{E} \\ = \frac{6.626 \times 10^{-34} \text{ J s} \times 3.0 \times 10^8 \text{ m s}^{-1}}{3.84 \times 10^{-19} \text{ J}} \\ = 517 \text{ nm} \end{array}$$
 
 (This corresponds to green light)
 
 ### Problem 2.9
 
-The threshold frequency $\nu_0$ for a metal is $7.0 \times 10^{14} \text{ s}^{-1}$. Calculate the kinetic energy of an electron emitted when radiation of frequency $\nu = 1.0 \times 10^{15} \text{ s}^{-1}$ hits the metal.
+The threshold frequency ν₀ for a metal is 7.0 × 10¹⁴ s⁻¹. Calculate the kinetic energy of an electron emitted when radiation of frequency ν = 1.0 × 10¹⁵ s⁻¹ hits the metal.
 
 ### Solution
 
 According to Einstein's equation
 
-$$\text{Kinetic energy} = \frac{1}{2} m_s \nu^2 = h(\nu - \nu_0)$$
-
-$$= (6.626 \times 10^{-34} \text{ J s}) (1.0 \times 10^{15} \text{ s}^{-1} - 7.0 \times 10^{14} \text{ s}^{-1})$$
-
-$$= (6.626 \times 10^{-34} \text{ J s}) (10.0 \times 10^{14} \text{ s}^{-1} - 7.0 \times 10^{14} \text{ s}^{-1})$$
-
-$$= (6.626 \times 10^{-34} \text{ J s}) \times (3.0 \times 10^{14} \text{ s}^{-1})$$
-
-$$= 1.988 \times 10^{-19} \text{ J}$$
+$$\begin{array}{l} \text{Kinetic energy} = \frac{1}{2} m_s v^2 = h(\nu - \nu_0) \\ = (6.626 \times 10^{-34} \text{ J s}) (1.0 \times 10^{15} \text{ s}^{-1} - 7.0 \times 10^{14} \text{ s}^{-1}) \\ = (6.626 \times 10^{-34} \text{ J s}) (10.0 \times 10^{14} \text{ s}^{-1} - 7.0 \times 10^{14} \text{ s}^{-1}) \\ = (6.626 \times 10^{-34} \text{ J s}) \times (3.0 \times 10^{14} \text{ s}^{-1}) \\ = 1.988 \times 10^{-19} \text{ J} \end{array}$$
 
 Reprint 2026-27
 
@@ -767,7 +741,7 @@ $$\text{be : } E_2 = -2.18 \times 10^{-18} \text{ J } \left( \frac{1}{2^2} \righ
 
 ![img-17.jpeg](img-17.jpeg)
 
-# **Niels Bohr**
+**Niels Bohr**
 **(1885–1962)**
 
 Niels Bohr, a Danish physicist received his Ph.D. from the University of Copenhagen in 1911. He then spent a year with J.J. Thomson and Ernest Rutherford in England. In 1913,
@@ -778,7 +752,7 @@ Fig. 2.11 depicts the energies of different stationary states or energy levels o
 
 When the electron is free from the influence of nucleus, the energy is taken as zero. The electron in this situation is associated with the stationary state of Principal Quantum number $= n = \infty$ and is called as ionized hydrogen atom. When the electron is attracted by the nucleus and is present in orbit n, the energy is emitted and its energy is lowered. That is the reason
 
-# **What does the negative electronic energy ($E_n$) for hydrogen atom mean?**
+### What does the negative electronic energy ($E_n$) for hydrogen atom mean?
 
 The energy of the electron in a hydrogen atom has a negative sign for all possible orbits (eq. 2.13). What does this negative sign convey? This negative sign means that the energy of the electron in the atom is lower than the energy of a free electron at rest. A free electron at rest is an electron that is infinitely far away from the nucleus and is assigned the energy value of zero. Mathematically, this corresponds to setting n equal to infinity in the equation (2.13) so that $E_n=0$. As the electron gets closer to the nucleus (as n decreases), $E_n$ becomes larger in absolute value and more and more negative. The most negative energy value is given by $n=1$ which corresponds to the most stable orbit. We call this the ground state.
 
@@ -851,7 +825,11 @@ It is an emission energy
 The frequency of the photon (taking energy in terms of magnitude) is given by
 
 \[
-\begin{array}{l} \nu = \frac {\Delta E}{h} \\ = \frac {4 . 5 8 \times 1 0 ^ {- 1 9} \mathrm{J}}{6 . 6 2 6 \times 1 0 ^ {- 3 4} \mathrm{Js}} \\ = 6. 9 1 \times 1 0 ^ {1 4} \mathrm{Hz} \\ \lambda = \frac {c}{v} = \frac {3 . 0 \times 1 0 ^ {8} \mathrm{ms} ^ {- 1}}{6 . 9 1 \times 1 0 ^ {1 4} \mathrm{Hz}} = 4 3 4 \mathrm{nm} \\ \end{array}
+\begin{array}{l} \nu = \frac {\Delta E}{h} \\ = \frac {4 . 5 8 \times 1 0 ^ {- 1 9} \mathrm{J}}{6 . 6 2 6 \times 1 0 ^ {- 3 4} \mathrm{Js}} \\ = 6. 9 1 \times 1 0 ^ {1 4} \mathrm{Hz} \\ \end{array}
+\]
+
+\[
+\lambda = \frac {c}{v} = \frac {3 . 0 \times 1 0 ^ {8} \mathrm{ms} ^ {- 1}}{6 . 9 1 \times 1 0 ^ {1 4} \mathrm{Hz}} = 4 3 4 \mathrm{nm}
 \]
 
 ### Problem 2.11
@@ -981,13 +959,13 @@ momentum photons of such light ($p=\frac{h}{\lambda}$) would change the energy o
 
 ### Significance of Uncertainty Principle
 
-One of the important implications of the Heisenberg Uncertainty Principle is that it rules out existence of definite paths or trajectories of electrons and other similar particles. The trajectory of an object is determined by its location and velocity at various moments. If we know where a body is at a particular instant and if we also know its velocity and the forces acting on it at that instant, we can tell where the body would be sometime later. We, therefore, conclude that the position of an object and its velocity fix its trajectory. Since for a sub-atomic object such as an electron, it is not possible simultaneously to determine the position and velocity at any given instant to an arbitrary degree of precision, it is not possible to talk of the trajectory of an electron.
+One of the important implications of the Heisenberg Uncertainty Principle is that **it rules out existence of definite paths or trajectories of electrons and other similar particles**. The trajectory of an object is determined by its location and velocity at various moments. If we know where a body is at a particular instant and if we also know its velocity and the forces acting on it at that instant, we can tell where the body would be sometime later. We, therefore, conclude that the position of an object and its velocity fix its trajectory. Since for a sub-atomic object such as an electron, it is not possible simultaneously to determine the position and velocity at any given instant to an arbitrary degree of precision, it is not possible to talk of the trajectory of an electron.
 
-The effect of Heisenberg Uncertainty Principle is significant only for motion of microscopic objects and is negligible for that of macroscopic objects. This can be seen from the following examples.
+**The effect of Heisenberg Uncertainty Principle is significant only for motion of microscopic objects and is negligible for that of macroscopic objects.** This can be seen from the following examples.
 
 If uncertainty principle is applied to an object of mass, say about a milligram ($10^{-6}$ kg), then
 
-$$\begin{array}{l} \Delta v.\Delta x = \frac{h}{4\pi.m} \\ = \frac{6.626 \times 10^{-34} \text{ J s}}{4 \times 3.1416 \times 10^{-6} \text{ kg}} = 10^{-28} \text{ m}^2 \text{ s}^{-1} \end{array}$$
+$$\Delta v \cdot \Delta x = \frac{h}{4\pi m} = \frac{6.626 \times 10^{-34} \text{ J s}}{4 \times 3.1416 \times 10^{-6} \text{ kg}} = 10^{-28} \text{ m}^2 \text{ s}^{-1}$$
 
 Werner Heisenberg (1901–1976) Werner Heisenberg (1901–1976) received his Ph.D. in physics from the University of Munich in 1923. He then spent a year working with Max Born at Gottingen and three years with Niels Bohr in Copenhagen. He was professor of physics at the University of Leipzig from 1927 to 1941. During World War II, Heisenberg was in charge of German research on the atomic bomb. After the war he was named director of Max Planck Institute for physics in Gottingen. He was also accomplished mountain climber. Heisenberg was awarded the Nobel Prize in Physics in 1932.
 
@@ -1118,7 +1096,7 @@ Shell = K L M N ...
 
 Size of an orbital increases with increase of principal quantum number 'n'. In other words the electron will be located away from the nucleus. Since energy is required in shifting away the negatively charged electron from the positively charged nucleus, the energy of the orbital will increase with increase of n.
 
-Azimuthal quantum number. 'l' is also known as orbital angular momentum or subsidiary quantum number. It defines the three-dimensional shape of the orbital. For a given value of n, l can have n values ranging from 0 to n - 1, that is, for a given value of n, the possible value of l are : l = 0, 1, 2, ... (n-1)
+Azimuthal quantum number. 'l' is also known as orbital angular momentum or subsidiary quantum number. It defines the three-dimensional shape of the orbital. For a given value of n, l can have n values ranging from 0 to n-1, that is, for a given value of n, the possible value of l are : l = 0, 1, 2, ... (n-1)
 
 For example, when n = 1, value of l is only 0. For n = 2, the possible value of l can be 0 and 1. For n = 3, the possible l values are 0, 1 and 2.
 
@@ -1337,24 +1315,23 @@ CHEMISTRY
 filling up of orbitals with electrons. The principle states : **In the ground state of the atoms, the orbitals are filled in order of their increasing energies.** In other words, electrons first occupy the lowest energy orbital available to them and enter into higher energy orbitals only after the lower energy orbitals are filled. As you have learnt above, energy of a given orbital depends upon effective nuclear charge and different type of orbitals are affected to different extent. Thus, there is no single ordering of energies of orbitals which will be universally correct for all atoms.
 
 However, following order of energies of the orbitals is extremely useful:
-
 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s...
 
 The order may be remembered by using the method given in Fig. 2.17. Starting from
 
-the top, the direction of the arrows gives the order of filling of orbitals, that is starting from right top to bottom left. With respect to placement of outermost valence electrons, it is remarkably accurate for all atoms. For example, valence electron in potassium must choose between 3d and 4s orbitals and as predicted by this sequence, it is found in 4s orbital. The above order should be assumed to be a rough guide to the filling of energy levels. In many cases, the orbitals are similar in energy and small changes in atomic structure may bring about a change in the order of filling. Even then, the above series is a useful guide to the building of the electronic structure of an atom provided that it is remembered that exceptions may occur.
-
-### Pauli Exclusion Principle
-
-The number of electrons to be filled in various orbitals is restricted by the exclusion principle, given by the Austrian scientist Wolfgang Pauli (1926). According to this principle : **No two electrons in an atom can have the same set of four quantum numbers.** Pauli exclusion principle can also be stated as : **“Only two electrons may exist in the same orbital and these electrons must have opposite spin.”** This means that the two electrons can have the same value of three quantum numbers $n$, $l$ and $m$, but must have the opposite spin quantum number. The restriction imposed by Pauli’s exclusion principle on the number of electrons in an orbital helps in calculating the capacity of electrons to be present in any subshell. For example, subshell 1s comprises one orbital and thus the maximum number of electrons present in 1s subshell can be two, in $p$ and $d$ subshells, the maximum number of electrons can be 6 and 10 and so on. This can be summed up as : **the maximum number of electrons in the shell with principal quantum number $n$ is equal to $2n^2$.**
-
-### Hund’s Rule of Maximum Multiplicity
-
-This rule deals with the filling of electrons into the orbitals belonging to the same subshell (that is, orbitals of equal energy, called **degenerate orbitals**). It states : **pairing of**
-
 ![img-26.jpeg](img-26.jpeg)
 
-Fig.2.17 Order of filling of orbitals
+**Fig.2.17** Order of filling of orbitals
+
+the top, the direction of the arrows gives the order of filling of orbitals, that is starting from right top to bottom left. With respect to placement of outermost valence electrons, it is remarkably accurate for all atoms. For example, valence electron in potassium must choose between 3d and 4s orbitals and as predicted by this sequence, it is found in 4s orbital. The above order should be assumed to be a rough guide to the filling of energy levels. In many cases, the orbitals are similar in energy and small changes in atomic structure may bring about a change in the order of filling. Even then, the above series is a useful guide to the building of the electronic structure of an atom provided that it is remembered that exceptions may occur.
+
+### **Pauli Exclusion Principle**
+
+The number of electrons to be filled in various orbitals is restricted by the exclusion principle, given by the Austrian scientist Wolfgang Pauli (1926). According to this principle : **No two electrons in an atom can have the same set of four quantum numbers.** Pauli exclusion principle can also be stated as : **“Only two electrons may exist in the same orbital and these electrons must have opposite spin.”** This means that the two electrons can have the same value of three quantum numbers $n$, $l$ and $m_l$, but must have the opposite spin quantum number. The restriction imposed by Pauli’s exclusion principle on the number of electrons in an orbital helps in calculating the capacity of electrons to be present in any subshell. For example, subshell 1s comprises one orbital and thus the maximum number of electrons present in 1s subshell can be two, in $p$ and $d$ subshells, the maximum number of electrons can be 6 and 10 and so on. This can be summed up as : **the maximum number of electrons in the shell with principal quantum number $n$ is equal to $2n^2$.**
+
+### **Hund’s Rule of Maximum Multiplicity**
+
+This rule deals with the filling of electrons into the orbitals belonging to the same subshell (that is, orbitals of equal energy, called **degenerate orbitals**). It states : **pairing of**
 
 Reprint 2026-27
 
@@ -1590,13 +1567,13 @@ CHEMISTRY
 
 # SUMMARY
 
-**Atoms** are the building blocks of elements. They are the smallest parts of an element that chemically react. The first atomic theory, proposed by John Dalton in 1808, regarded atom as the ultimate indivisible particle of matter. Towards the end of the nineteenth century, it was proved experimentally that atoms are divisible and consist of three fundamental particles: **electrons**, **protons** and **neutrons**. The discovery of sub-atomic particles led to the proposal of various atomic models to explain the structure of atom.
+Atoms are the building blocks of elements. They are the smallest parts of an element that chemically react. The first atomic theory, proposed by John Dalton in 1808, regarded atom as the ultimate indivisible particle of matter. Towards the end of the nineteenth century, it was proved experimentally that atoms are divisible and consist of three fundamental particles: electrons, protons and neutrons. The discovery of sub-atomic particles led to the proposal of various atomic models to explain the structure of atom.
 
-Thomson in 1898 proposed that an atom consists of uniform sphere of positive electricity with electrons embedded into it. This model in which mass of the atom is considered to be evenly spread over the atom was proved wrong by Rutherford's famous alpha-particle scattering experiment in 1909. Rutherford concluded that atom is made of a tiny positively charged **nucleus**, at its centre with electrons revolving around it in **circular orbits**. **Rutherford model**, which resembles the solar system, was no doubt an improvement over **Thomson model** but it could not account for the stability of the atom i.e., why the electron does not fall into the nucleus. Further, it was also silent about the electronic structure of atoms i.e., about the distribution and relative energies of electrons around the nucleus. The difficulties of the Rutherford model were overcome by Niels Bohr in 1913 in his model of the hydrogen atom. Bohr postulated that electron moves around the nucleus in circular orbits. Only certain orbits can exist and each orbit corresponds to a specific energy. Bohr calculated the energy of electron in various orbits and for each orbit predicted the distance between the electron and nucleus. **Bohr model**, though offering a satisfactory model for explaining the spectra of the hydrogen atom, could not explain the spectra of multi-electron atoms. The reason for this was soon discovered. In Bohr model, an electron is regarded as a charged particle moving in a well defined circular orbit about the nucleus. The wave character of the electron is ignored in Bohr's theory. An orbit is a clearly defined path and this path can completely be defined only if both the exact position and the exact velocity of the electron at the same time are known. This is not possible according to the Heisenberg uncertainty principle. Bohr model of the hydrogen atom, therefore, not only ignores the dual behaviour of electron but also contradicts **Heisenberg uncertainty principle**.
+Thomson in 1898 proposed that an atom consists of uniform sphere of positive electricity with electrons embedded into it. This model in which mass of the atom is considered to be evenly spread over the atom was proved wrong by Rutherford's famous alpha-particle scattering experiment in 1909. Rutherford concluded that atom is made of a tiny positively charged nucleus, at its centre with electrons revolving around it in circular orbits. Rutherford model, which resembles the solar system, was no doubt an improvement over Thomson model but it could not account for the stability of the atom i.e., why the electron does not fall into the nucleus. Further, it was also silent about the electronic structure of atoms i.e., about the distribution and relative energies of electrons around the nucleus. The difficulties of the Rutherford model were overcome by Niels Bohr in 1913 in his model of the hydrogen atom. Bohr postulated that electron moves around the nucleus in circular orbits. Only certain orbits can exist and each orbit corresponds to a specific energy. Bohr calculated the energy of electron in various orbits and for each orbit predicted the distance between the electron and nucleus. Bohr model, though offering a satisfactory model for explaining the spectra of the hydrogen atom, could not explain the spectra of multi-electron atoms. The reason for this was soon discovered. In Bohr model, an electron is regarded as a charged particle moving in a well defined circular orbit about the nucleus. The wave character of the electron is ignored in Bohr's theory. An orbit is a clearly defined path and this path can completely be defined only if both the exact position and the exact velocity of the electron at the same time are known. This is not possible according to the Heisenberg uncertainty principle. Bohr model of the hydrogen atom, therefore, not only ignores the dual behaviour of electron but also contradicts Heisenberg uncertainty principle.
 
-Erwin Schrödinger, in 1926, proposed an equation called Schrödinger equation to describe the electron distributions in space and the allowed energy levels in atoms. This equation incorporates de Broglie's concept of **wave-particle duality** and is consistent with Heisenberg uncertainty principle. When Schrödinger equation is solved for the electron in a hydrogen atom, the solution gives the possible energy states the electron can occupy [and the corresponding wave function(s) ($\psi$) (which in fact are the mathematical functions) of the electron associated with each energy state]. These quantized energy states and corresponding wave functions which are characterized by a set of three quantum numbers (**principal quantum number** $n$, **azimuthal quantum number** $l$ and **magnetic quantum number** $m_l$) arise as a natural consequence in the solution of the Schrödinger equation. The restrictions on the values of these three quantum numbers also come naturally from this solution. The quantum mechanical model of the hydrogen atom successfully predicts all aspects of the hydrogen atom spectrum including some phenomena that could not be explained by the Bohr model.
+Erwin Schrödinger, in 1926, proposed an equation called Schrödinger equation to describe the electron distributions in space and the allowed energy levels in atoms. This equation incorporates de Broglie's concept of wave-particle duality and is consistent with Heisenberg uncertainty principle. When Schrödinger equation is solved for the electron in a hydrogen atom, the solution gives the possible energy states the electron can occupy [and the corresponding wave function(s) (ψ) (which in fact are the mathematical functions) of the electron associated with each energy state]. These quantized energy states and corresponding wave functions which are characterized by a set of three quantum numbers (principal quantum number n, azimuthal quantum number l and magnetic quantum number m) arise as a natural consequence in the solution of the Schrödinger equation. The restrictions on the values of these three quantum numbers also come naturally from this solution. The quantum mechanical model of the hydrogen atom successfully predicts all aspects of the hydrogen atom spectrum including some phenomena that could not be explained by the Bohr model.
 
-According to the quantum mechanical model of the atom, the electron distribution of an atom containing a number of electrons is divided into **shells**. The shells, in turn, are thought to consist of one or more **subshells** and subshells are assumed to be composed of one or more orbitals, which the electrons occupy. While for hydrogen and hydrogen like systems (such as He$^+$, Li$^{2+}$ etc.) all the orbitals within a given shell have same energy, the energy of the orbitals in a multi-electron atom depends upon the values of $n$ and $l$: The lower the value of ($n + l$) for an orbital, the lower is its energy. If two orbitals have the same ($n + l$) value, the orbital with lower value of $n$ has the lower energy. In an atom many such orbitals are
+According to the quantum mechanical model of the atom, the electron distribution of an atom containing a number of electrons is divided into shells. The shells, in turn, are thought to consist of one or more subshells and subshells are assumed to be composed of one or more orbitals, which the electrons occupy. While for hydrogen and hydrogen like systems (such as He+, Li2+ etc.) all the orbitals within a given shell have same energy, the energy of the orbitals in a multi-electron atom depends upon the values of n and l: The lower the value of (n + l) for an orbital, the lower is its energy. If two orbitals have the same (n + l) value, the orbital with lower value of n has the lower energy. In an atom many such orbitals are
 
 Reprint 2026-27
 
@@ -1788,10 +1765,10 @@ STRUCTURE OF ATOM
 
 73
 
-3. $n = 4$, $l = 1$, $m_l = 0$, $m_s = +1/2$
-4. $n = 3$, $l = 2$, $m_l = -2$, $m_s = -1/2$
-5. $n = 3$, $l = 1$, $m_l = -1$, $m_s = +1/2$
-6. $n = 4$, $l = 1$, $m_l = 0$, $m_s = +1/2$
+3. $n = 4, l = 1, m_l = 0, m_s = +1/2$
+4. $n = 3, l = 2, m_l = -2, m_s = -1/2$
+5. $n = 3, l = 1, m_l = -1, m_s = +1/2$
+6. $n = 4, l = 1, m_l = 0, m_s = +1/2$
 2.63 The bromine atom possesses 35 electrons. It contains 6 electrons in $2p$ orbital, 6 electrons in $3p$ orbital and 5 electron in $4p$ orbital. Which of these electron experiences the lowest effective nuclear charge?
 2.64 Among the following pairs of orbitals which orbital will experience the larger effective nuclear charge? (i) $2s$ and $3s$, (ii) $4d$ and $4f$, (iii) $3d$ and $3p$.
 2.65 The unpaired electrons in Al and Si are present in $3p$ orbital. Which electrons will experience more effective nuclear charge from the nucleus?
